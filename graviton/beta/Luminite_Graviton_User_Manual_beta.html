@@ -1661,7 +1661,15 @@ are disabled while locked to an external source (in <strong>Auto</strong> mode t
 re-enable automatically when no external clock is present).</li>
 <li>The status line above the BPM shows the link state (<strong>WAITING</strong>,
 <strong>FOLLOWING</strong>, <strong>PHASE</strong>, <strong>AUTO INT</strong>, <strong>AUTO</strong>, or <strong>LOST</strong>) and the
-active source (<strong>DIN</strong>, <strong>USB</strong>, or <strong>BLE</strong>).</li>
+active source (<strong>DIN</strong>, <strong>USB</strong>, or <strong>BLE</strong>), plus <strong><code>/2</code></strong> or <strong><code>x2</code></strong>
+when incoming <strong>Clock Scale</strong> is active.</li>
+<li><strong>Incoming Clock Scale (<code>/2</code>, <code>x1</code>, <code>x2</code>):</strong> Assign <strong>Control → Main
+Actions → Clock → Clock Scale</strong> (<strong>Half Toggle</strong>, <strong>Double Toggle</strong>,
+<strong>Half (/2)</strong>, <strong>Normal (x1)</strong>, or <strong>Double (x2)</strong>) to any button to
+halve or double an incoming external clock on the fly (for example,
+dropping a 120 BPM double-time clock down to 60 BPM for a slow song).
+Applies to incoming external clock only and stays active across song
+changes until changed or toggled off.</li>
 </ul>
 <h3>Using Slave / Sync with Through</h3>
 <p><a href="#_midi_routing_through">Through</a> in <strong>MIDI Routing</strong> forwards incoming
@@ -3815,12 +3823,13 @@ messages directly to any button or EC knob without needing a Preset:
   - <strong>SysEx</strong>
   - <strong>Keystroke</strong>
   - <strong>More</strong> → <strong>Switch</strong>, <strong>Assign Expression</strong>, <strong>Song Position</strong>
-- <strong>Clock</strong> (category, 1st Tap / Hold only) →
+- <strong>Clock</strong> (category) →
   - <strong>Tap Tempo</strong>: set global BPM from taps.
   - <strong>MIDI Clock</strong>: start/stop or set BPM.
-  - <strong>BPM +</strong> / <strong>BPM −</strong>: nudge global BPM up or down.
-  - <strong>Transport</strong> → <strong>Start</strong>, <strong>Stop</strong>, <strong>Continue</strong>.
   - <strong>Analog Clock</strong>: toggle Analog Clock output.
+  - <strong>BPM</strong> → <strong>BPM +</strong>, <strong>BPM −</strong>: nudge global BPM up or down.
+  - <strong>Transport</strong> → <strong>Start</strong>, <strong>Stop</strong>, <strong>Continue</strong>.
+  - <strong>Clock Scale</strong> → <strong>Half Toggle</strong> (<code>x1 ↔ /2</code>), <strong>Double Toggle</strong> (<code>x1 ↔ x2</code>), <strong>Half (/2)</strong>, <strong>Normal (x1)</strong>, <strong>Double (x2)</strong>: scale incoming external MIDI Clock.
 - <strong>More</strong> (category) →
   - <strong>View</strong> →
 - <strong>View Jump</strong> → jump to a chosen screen (<strong>Preset Editor</strong>,
