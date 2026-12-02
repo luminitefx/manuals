@@ -1662,16 +1662,62 @@ re-enable automatically when no external clock is present).</li>
 <li>The status line above the BPM shows the link state (<strong>WAITING</strong>,
 <strong>FOLLOWING</strong>, <strong>PHASE</strong>, <strong>AUTO INT</strong>, <strong>AUTO</strong>, or <strong>LOST</strong>) and the
 active source (<strong>DIN</strong>, <strong>USB</strong>, or <strong>BLE</strong>), plus <strong><code>/2</code></strong> or <strong><code>x2</code></strong>
-when incoming <strong>Clock Scale</strong> is active.</li>
-<li><strong>Clock Scale (<code>/2</code>, <code>x1</code>, <code>x2</code>):</strong> Assign <strong>Control → Main Actions →
-Clock → Clock Scale</strong> (<strong>Half Toggle</strong>, <strong>Double Toggle</strong>, <strong>Half (/2)</strong>,
-<strong>Normal (x1)</strong>, or <strong>Double (x2)</strong>) to any button to halve or double the
-tempo on the fly in <strong>Master</strong>, <strong>Slave</strong>, <strong>Sync</strong>, or <strong>Auto</strong> mode (for
-example, dropping a 120 BPM double-time external clock down to 60 BPM for a
-slow song, or stomping half-time during a bridge). Effective BPM is clamped
-to <strong>40–300 BPM</strong>, and toggling back to <strong>x1</strong> restores your original
-unclamped tempo. Stays active across song changes until changed or toggled
-off.</li>
+when <a href="#_clock_scale">Clock Scale</a> is active. In <strong>Master</strong> the line reads
+<strong>HALF /2</strong> or <strong>DOUBLE x2</strong>.</li>
+</ul>
+<h3 id="_clock_scale">Clock Scale</h3>
+<p>Halve or double the tempo on the fly — for example when a DAW or drum
+machine sends a double-time clock (<strong>120 BPM</strong> instead of <strong>60 BPM</strong>) and
+your delay doubles up on a slow song. Works in <strong>Master</strong>, <strong>Slave</strong>,
+<strong>Sync</strong>, and <strong>Auto</strong>.</p>
+<p>Use it two ways:</p>
+<ul>
+<li><strong>Button Action</strong> — <strong>Control → any controller → Assign Action → Main
+Actions → Clock → Clock Scale</strong>.</li>
+<li><strong>Preset message</strong> — <strong>Preset Editor → Select a Type → More → Clock →
+Clock Scale</strong>, then tap <strong>Scale</strong> to pick the mode. It runs whenever the
+Preset recalls, so a slow song's Preset can drop the clock to half time
+automatically.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Half Toggle</strong></td>
+<td>Flip between <strong>x1</strong> and <strong>/2</strong> (one stomp for slow, again for normal)</td>
+</tr>
+<tr>
+<td><strong>Double Toggle</strong></td>
+<td>Flip between <strong>x1</strong> and <strong>x2</strong></td>
+</tr>
+<tr>
+<td><strong>Half (/2)</strong></td>
+<td>Set half tempo (<strong>120 → 60 BPM</strong>)</td>
+</tr>
+<tr>
+<td><strong>Normal (x1)</strong></td>
+<td>Back to the original tempo</td>
+</tr>
+<tr>
+<td><strong>Double (x2)</strong></td>
+<td>Set double tempo (<strong>60 → 120 BPM</strong>)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>The scaled BPM is limited to <strong>40–300 BPM</strong>. Going back to <strong>x1</strong>
+restores your original tempo, even if the scaled value was clamped.</li>
+<li>In <strong>Sync</strong> / <strong>Auto</strong>, <strong>/2</strong> drops every other incoming clock tick, so
+Graviton's outgoing clock stays phase-locked at half time.</li>
+<li>The setting stays active across Songs and Presets until you change it
+or toggle it off. It resets to <strong>x1</strong> on power-up.</li>
+<li>The Clock screen shows <strong>/2</strong> or <strong>x2</strong> next to the status line while
+a scale is active.</li>
 </ul>
 <h3>Using Slave / Sync with Through</h3>
 <p><a href="#_midi_routing_through">Through</a> in <strong>MIDI Routing</strong> forwards incoming
@@ -2030,7 +2076,7 @@ message. On any button's <strong>1st Tap</strong> or <strong>Hold</strong> (and 
 <strong>SysEx</strong>, <strong>Keystroke</strong>, <strong>Switch</strong> (Relay), <strong>Assign Expression</strong>, or
 <strong>Song Position</strong>.</li>
 <li><strong>Clock</strong> — <strong>Tap Tempo</strong>, <strong>MIDI Clock</strong>, <strong>BPM + / −</strong>, <strong>Transport</strong>
-(<strong>Start / Stop / Continue</strong>), or <strong>Analog Clock</strong>.</li>
+(<strong>Start / Stop / Continue</strong>), <strong>Analog Clock</strong>, or <strong>Clock Scale</strong>.</li>
 <li><strong>More → LFO</strong> — start, stop, toggle, hold, reset, or nudge any LFO
 engine.</li>
 </ul>
@@ -3694,9 +3740,10 @@ the continuous MIDI Clock tick stream).</li>
 <strong>Continuous</strong> or <strong>1–11</strong> s.</li>
 <li><strong>Analog Clock</strong>: Tap-tempo pulses at a BPM (<strong>General › TRS</strong> → <strong>Switch
 Out</strong>; <strong>Analog Tap Clock Cycle</strong> in <strong>Clock Options → General</strong>).</li>
-<li><strong>Clock Scale</strong>: Halve or double tempo (<strong>Half Toggle</strong>, <strong>Double Toggle</strong>,
-<strong>Half (/2)</strong>, <strong>Normal (x1)</strong>, or <strong>Double (x2)</strong>) in Master, Slave, Sync, or
-Auto mode (clamped to 40–300 BPM).</li>
+<li><strong>Clock Scale</strong>: Halve or double tempo. Tap <strong>Scale</strong> to choose <strong>Half
+Toggle</strong>, <strong>Double Toggle</strong>, <strong>Half (/2)</strong>, <strong>Normal (x1)</strong>, or <strong>Double
+(x2)</strong>. Works in Master, Slave, Sync, or Auto; clamped to 40–300 BPM. See
+<a href="#_clock_scale">Clock Scale</a>.</li>
 </ul>
 </li>
 <li><strong>Song</strong> (category, <strong>MIDI Song Type</strong>) →<ul>
@@ -3834,7 +3881,7 @@ messages directly to any button or EC knob without needing a Preset:
   - <strong>Analog Clock</strong>: toggle Analog Clock output.
   - <strong>BPM</strong> → <strong>BPM +</strong>, <strong>BPM −</strong>: nudge global BPM up or down.
   - <strong>Transport</strong> → <strong>Start</strong>, <strong>Stop</strong>, <strong>Continue</strong>.
-  - <strong>Clock Scale</strong> → <strong>Half Toggle</strong> (<code>x1 ↔ /2</code>), <strong>Double Toggle</strong> (<code>x1 ↔ x2</code>), <strong>Half (/2)</strong>, <strong>Normal (x1)</strong>, <strong>Double (x2)</strong>: halve or double tempo in Master, Slave, Sync, or Auto mode (clamped to 40–300 BPM).
+  - <strong>Clock Scale</strong> → <strong>Half Toggle</strong> (<code>x1 ↔ /2</code>), <strong>Double Toggle</strong> (<code>x1 ↔ x2</code>), <strong>Half (/2)</strong>, <strong>Normal (x1)</strong>, <strong>Double (x2)</strong>: halve or double tempo in Master, Slave, Sync, or Auto mode (clamped to 40–300 BPM). See <a href="#_clock_scale">Clock Scale</a>.
 - <strong>More</strong> (category) →
   - <strong>View</strong> →
 - <strong>View Jump</strong> → jump to a chosen screen (<strong>Preset Editor</strong>,
