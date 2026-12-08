@@ -1844,9 +1844,10 @@ Switching between **Router Wi-Fi** and **Direct Wi-Fi** restarts Graviton into t
 You can use Graviton's touchscreen normally while **Remote Control** is
 connected:
 
-- Tap the **Back** (**<**) arrow at the top left of the **Remote
-  Control** screen to open **Select a View** and use any screen on the
-  pedal. A small blue **Remote** label stays in the title bar while
+- Tap **Continue** on the **Remote Control** screen to close the
+  instructions and return to the pedal screen, or tap the **Back**
+  (**<**) arrow at the top left to open **Select a View** and jump to
+  any screen. A small blue **Remote** label stays in the title bar while
   **Remote Control** is running.
 - To check the connection address again or switch Wi-Fi modes, open
   **Select a View → Utilities → Remote Control**.
