@@ -4,7 +4,7 @@ midi controller
 
 # User Manual (Beta)
 
-*For use with Graviton M1/M2 Software 5.6.8 Beta*
+*For use with Graviton M1/M2 Software 5.7.0 Beta*
 
 [www.luminitefx.com](http://www.luminitefx.com)
 
@@ -1783,6 +1783,7 @@ Save all your data — **Presets**, **Songs**, **Setlists**,
     back — switch between rigs in seconds. Loading from another Graviton
     model (e.g. M1 onto M2) asks for an extra confirm; **all Graviton M2
     units count as the same device** for backups.
+- **Auto Backup**: By default, Graviton automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** — without overwriting any other backup (if an **Auto Backup** slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). You can toggle this in **Settings → General → Reset → Auto Backup**.
 - **IMPORT / EXPORT** (top-right of **Backup**): Reboots into Wi-Fi Import / Export mode (connects to your saved Wi-Fi or scans for one; tap **CHANGE WI-FI** at the top right for **Saved Wi-Fi** or **Scan for Wi-Fi**). From your browser under **Utilities › Backup**, you can **Save**, **Load**, **Export (.bak)**, **Import (.bak)**, **Rename**, or **Delete** backup slots. Tap **Back** (**<**) on the instructions screen to exit back to normal mode and reopen **Select a View → Utilities**.
 
 ## Utilities › Remote Control
@@ -1812,9 +1813,9 @@ Your rig stays live while **Remote Control** is open. When you change a
 Bank, Preset, Song, or Clock tempo on the pedal or any connected browser,
 the others update to match. Edits sync live and save automatically.
 
-If the browser loses connection with the pedal, the blue **Remote** label
-in the browser's title bar changes to a pulsing red **Offline**
-indicator until the connection is restored.
+If the browser loses connection with the pedal, the blue **Wi-Fi** logo
+in the browser's title bar turns gray and pulses until the connection is
+restored.
 
 ### Two ways to connect
 
@@ -1847,8 +1848,9 @@ connected:
 - Tap **Continue** on the **Remote Control** screen to close the
   instructions and return to the pedal screen, or tap the **Back**
   (**<**) arrow at the top left to open **Select a View** and jump to
-  any screen. A small blue **Remote** label stays in the title bar while
-  **Remote Control** is running.
+  any screen.
+
+> **Title bar status icons (Wi-Fi & Bluetooth):** While **Remote Control** is running, a **Wi-Fi** logo appears in the title bar — **gray** when waiting for a browser to connect, and **light blue** once a browser is connected. When a Bluetooth MIDI device is connected, a **light blue Bluetooth** logo appears next to it (before any wireless controller battery percentage).
 - To check the connection address again or switch Wi-Fi modes, open
   **Select a View → Utilities → Remote Control**.
 - When you are done, tap **Exit Remote** on the **Remote Control**
@@ -1997,7 +1999,8 @@ versa.) A Peripheral broadcasts its presence (advertising); a Central
 scans for advertising Peripherals and starts the connection (pairing).
 
 The M1/M2 reconnects automatically after a power cycle in both roles,
-as long as the other device supports it too.
+as long as the other device supports it too. When a Bluetooth MIDI device
+is connected, a light blue **Bluetooth** logo appears in the title bar.
 
 - **Mode**: **Off** / **Peripheral** / **Central**. **Off** disables
 BLE (**Restart to take effect ?**).
@@ -2147,6 +2150,7 @@ Export** are in [Utilities › Backup & Import Export](#_utilities_backup).
 | **Settings** | Reset Settings to Default — everything else preserved | Presets, Songs, Setlists, Actions, Backups, and footswitch / expression calibration |
 | **All** | Reset All — Backups will be preserved | **Backups only** — everything else is erased |
 
+- **Auto Backup** (**On** by default / **Off**): Automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **Update / Rollback** firmware update — without overwriting any other backup. If an **Auto Backup** slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped).
 - **Hardware factory reset** (pin hole on the unit): Restores the
 factory firmware and **erases Backups** too. Use it only as a last
 resort — **Reset All** is enough in most cases. See [Graviton
