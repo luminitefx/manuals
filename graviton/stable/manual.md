@@ -1783,7 +1783,7 @@ Save all your data — **Presets**, **Songs**, **Setlists**,
     back — switch between rigs in seconds. Loading from another Graviton
     model (e.g. M1 onto M2) asks for an extra confirm; **all Graviton M2
     units count as the same device** for backups.
-- **Auto Backup**: By default, Graviton automatically saves a backup named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** (updating an existing **Auto Backup** slot or using the first empty slot; skipped if all 10 slots are full). You can toggle this in **Settings → General → Reset → Auto Backup**.
+- **Auto Backup**: By default, Graviton automatically saves all unsaved data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** — never overwriting any other backup (if an **Auto Backup** slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). You can toggle this in **Settings → General → Reset → Auto Backup**.
 - **IMPORT / EXPORT** (top-right of **Backup**): Reboots into Wi-Fi Import / Export mode (connects to your saved Wi-Fi or scans for one; tap **CHANGE WI-FI** at the top right for **Saved Wi-Fi** or **Scan for Wi-Fi**). From your browser under **Utilities › Backup**, you can **Save**, **Load**, **Export (.bak)**, **Import (.bak)**, **Rename**, or **Delete** backup slots. Tap **Back** (**<**) on the instructions screen to exit back to normal mode and reopen **Select a View → Utilities**.
 
 ## Utilities › Remote Control
@@ -2150,7 +2150,7 @@ Export** are in [Utilities › Backup & Import Export](#_utilities_backup).
 | **Settings** | Reset Settings to Default — everything else preserved | Presets, Songs, Setlists, Actions, Backups, and footswitch / expression calibration |
 | **All** | Reset All — Backups will be preserved | **Backups only** — everything else is erased |
 
-- **Auto Backup** (**On** by default / **Off**): Automatically saves your current rig to a backup slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **Update / Rollback** firmware update. If an **Auto Backup** slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped without overwriting them).
+- **Auto Backup** (**On** by default / **Off**): Automatically saves all unsaved data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **Update / Rollback** firmware update — never overwriting any other backup. If an **Auto Backup** slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped).
 - **Hardware factory reset** (pin hole on the unit): Restores the
 factory firmware and **erases Backups** too. Use it only as a last
 resort — **Reset All** is enough in most cases. See [Graviton

@@ -3020,7 +3020,7 @@ model (e.g. M1 onto M2) asks for an extra confirm; <strong>all Graviton M2
 units count as the same device</strong> for backups.</li>
 </ul>
 </li>
-<li><strong>Auto Backup</strong>: By default, Graviton automatically saves a backup named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>OTA firmware update</strong> (updating an existing <strong>Auto Backup</strong> slot or using the first empty slot; skipped if all 10 slots are full). You can toggle this in <strong>Settings → General → Reset → Auto Backup</strong>.</li>
+<li><strong>Auto Backup</strong>: By default, Graviton automatically saves all unsaved data into a free slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>OTA firmware update</strong> — never overwriting any other backup (if an <strong>Auto Backup</strong> slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). You can toggle this in <strong>Settings → General → Reset → Auto Backup</strong>.</li>
 <li><strong>IMPORT / EXPORT</strong> (top-right of <strong>Backup</strong>): Reboots into Wi-Fi Import / Export mode (connects to your saved Wi-Fi or scans for one; tap <strong>CHANGE WI-FI</strong> at the top right for <strong>Saved Wi-Fi</strong> or <strong>Scan for Wi-Fi</strong>). From your browser under <strong>Utilities › Backup</strong>, you can <strong>Save</strong>, <strong>Load</strong>, <strong>Export (.bak)</strong>, <strong>Import (.bak)</strong>, <strong>Rename</strong>, or <strong>Delete</strong> backup slots. Tap <strong>Back</strong> (<strong>&lt;</strong>) on the instructions screen to exit back to normal mode and reopen <strong>Select a View → Utilities</strong>.</li>
 </ul>
 <h2 id="_utilities_web_editor">Utilities › Remote Control</h2>
@@ -3436,7 +3436,7 @@ Export</strong> are in <a href="#_utilities_backup">Utilities › Backup &amp; I
 </tbody>
 </table>
 <ul>
-<li><strong>Auto Backup</strong> (<strong>On</strong> by default / <strong>Off</strong>): Automatically saves your current rig to a backup slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>Update / Rollback</strong> firmware update. If an <strong>Auto Backup</strong> slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped without overwriting them).</li>
+<li><strong>Auto Backup</strong> (<strong>On</strong> by default / <strong>Off</strong>): Automatically saves all unsaved data into a free slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>Update / Rollback</strong> firmware update — never overwriting any other backup. If an <strong>Auto Backup</strong> slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped).</li>
 <li><strong>Hardware factory reset</strong> (pin hole on the unit): Restores the
 factory firmware and <strong>erases Backups</strong> too. Use it only as a last
 resort — <strong>Reset All</strong> is enough in most cases. See <a href="#_kjru78ytccq5">Graviton
