@@ -3020,6 +3020,7 @@ model (e.g. M1 onto M2) asks for an extra confirm; <strong>all Graviton M2
 units count as the same device</strong> for backups.</li>
 </ul>
 </li>
+<li><strong>Auto Backup</strong>: By default, Graviton automatically saves a backup named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>OTA firmware update</strong> (updating an existing <strong>Auto Backup</strong> slot or using the first empty slot; skipped if all 10 slots are full). You can toggle this in <strong>Settings → General → Reset → Auto Backup</strong>.</li>
 <li><strong>IMPORT / EXPORT</strong> (top-right of <strong>Backup</strong>): Reboots into Wi-Fi Import / Export mode (connects to your saved Wi-Fi or scans for one; tap <strong>CHANGE WI-FI</strong> at the top right for <strong>Saved Wi-Fi</strong> or <strong>Scan for Wi-Fi</strong>). From your browser under <strong>Utilities › Backup</strong>, you can <strong>Save</strong>, <strong>Load</strong>, <strong>Export (.bak)</strong>, <strong>Import (.bak)</strong>, <strong>Rename</strong>, or <strong>Delete</strong> backup slots. Tap <strong>Back</strong> (<strong>&lt;</strong>) on the instructions screen to exit back to normal mode and reopen <strong>Select a View → Utilities</strong>.</li>
 </ul>
 <h2 id="_utilities_web_editor">Utilities › Remote Control</h2>
@@ -3044,9 +3045,9 @@ to replace the oldest connected browser session.</p>
 <p>Your rig stays live while <strong>Remote Control</strong> is open. When you change a
 Bank, Preset, Song, or Clock tempo on the pedal or any connected browser,
 the others update to match. Edits sync live and save automatically.</p>
-<p>If the browser loses connection with the pedal, the blue <strong>Remote</strong> label
-in the browser's title bar changes to a pulsing red <strong>Offline</strong>
-indicator until the connection is restored.</p>
+<p>If the browser loses connection with the pedal, the blue <strong>Wi-Fi</strong> logo
+in the browser's title bar turns gray and pulses until the connection is
+restored.</p>
 <h3>Two ways to connect</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_utilities-web-editor.png"></p>
 <p>When you open <strong>Remote Control</strong>, Graviton restarts using your last
@@ -3091,14 +3092,16 @@ connected:</p>
 <li>Tap <strong>Continue</strong> on the <strong>Remote Control</strong> screen to close the
   instructions and return to the pedal screen, or tap the <strong>Back</strong>
   (<strong>&lt;</strong>) arrow at the top left to open <strong>Select a View</strong> and jump to
-  any screen. A small blue <strong>Remote</strong> label stays in the title bar while
-  <strong>Remote Control</strong> is running.</li>
-<li>To check the connection address again or switch Wi-Fi modes, open
-  <strong>Select a View → Utilities → Remote Control</strong>.</li>
-<li>When you are done, tap <strong>Exit Remote</strong> on the <strong>Remote Control</strong>
-  screen — Graviton restarts back into normal mode and reopens <strong>Select
-  a View → Utilities</strong>.</li>
+  any screen.</li>
 </ul>
+<blockquote>
+<p><strong>Title bar status icons (Wi-Fi &amp; Bluetooth):</strong> While <strong>Remote Control</strong> is running, a <strong>Wi-Fi</strong> logo appears in the title bar — <strong>gray</strong> when waiting for a browser to connect, and <strong>light blue</strong> once a browser is connected. When a Bluetooth MIDI device is connected, a <strong>light blue Bluetooth</strong> logo appears next to it (before any wireless controller battery percentage).
+- To check the connection address again or switch Wi-Fi modes, open
+  <strong>Select a View → Utilities → Remote Control</strong>.
+- When you are done, tap <strong>Exit Remote</strong> on the <strong>Remote Control</strong>
+  screen — Graviton restarts back into normal mode and reopens <strong>Select
+  a View → Utilities</strong>.</p>
+</blockquote>
 <h2 id="_yrudxxsdsi5i">Settings</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_select-a-view-settings-general.png"></p>
 <p>System-wide configuration for hardware ports, wireless pairing, MIDI
@@ -3261,7 +3264,8 @@ set the USB mode to match.</em></p>
 versa.) A Peripheral broadcasts its presence (advertising); a Central
 scans for advertising Peripherals and starts the connection (pairing).</p>
 <p>The M1/M2 reconnects automatically after a power cycle in both roles,
-as long as the other device supports it too.</p>
+as long as the other device supports it too. When a Bluetooth MIDI device
+is connected, a light blue <strong>Bluetooth</strong> logo appears in the title bar.</p>
 <ul>
 <li><strong>Mode</strong>: <strong>Off</strong> / <strong>Peripheral</strong> / <strong>Central</strong>. <strong>Off</strong> disables
 BLE (<strong>Restart to take effect ?</strong>).</li>
@@ -3432,6 +3436,7 @@ Export</strong> are in <a href="#_utilities_backup">Utilities › Backup &amp; I
 </tbody>
 </table>
 <ul>
+<li><strong>Auto Backup</strong> (<strong>On</strong> by default / <strong>Off</strong>): Automatically saves your current rig to a backup slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>Update / Rollback</strong> firmware update. If an <strong>Auto Backup</strong> slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped without overwriting them).</li>
 <li><strong>Hardware factory reset</strong> (pin hole on the unit): Restores the
 factory firmware and <strong>erases Backups</strong> too. Use it only as a last
 resort — <strong>Reset All</strong> is enough in most cases. See <a href="#_kjru78ytccq5">Graviton
