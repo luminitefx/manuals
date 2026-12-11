@@ -4,7 +4,7 @@ midi controller
 
 # User Manual (Beta)
 
-*For use with Graviton M1/M2 Software 5.7.0 Beta*
+*For use with Graviton M1/M2 Software 5.8.0 Beta*
 
 [www.luminitefx.com](http://www.luminitefx.com)
 
