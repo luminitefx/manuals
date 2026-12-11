@@ -852,9 +852,9 @@ MIDI out (Type A / Type B / Tip Active / Ring Active). No footswitch or
 expression pedal on this jack.</li>
 <li><strong>USB:</strong> MIDI to and from a computer over a Type-C cable (the M1 can
 be USB bus powered).</li>
-<li><strong>USB Host:</strong> MIDI to and from other USB MIDI devices. It can also
-power other devices, or charge <strong>XY/EC Controllers</strong> and <strong>F6W/F10W</strong>
-footswitches.</li>
+<li><strong>USB Host:</strong> MIDI to and from other USB MIDI devices (supports up to
+6 devices simultaneously via a USB hub). It can also power other devices,
+or charge <strong>XY/EC Controllers</strong> and <strong>F6W/F10W</strong> footswitches.</li>
 </ul>
 <blockquote>
 <p>⚠️ <strong><em>Note:</em>* Use </strong>either<strong> USB MIDI </strong>or*<em> USB Host MIDI — not
@@ -898,9 +898,9 @@ expression inputs of synths and pedals, with a 1/4-inch (6.35mm)
 stereo cable.</li>
 <li><strong>USB:</strong> MIDI to and from a computer over a Type-C cable (the M2 can
 be USB bus powered).</li>
-<li><strong>USB Host:</strong> MIDI to and from other USB MIDI devices. It can also
-power other devices, or charge <strong>XY/EC Controllers</strong> and <strong>F6W/F10W</strong>
-footswitches.</li>
+<li><strong>USB Host:</strong> MIDI to and from other USB MIDI devices (supports up to
+6 devices simultaneously via a USB hub). It can also power other devices,
+or charge <strong>XY/EC Controllers</strong> and <strong>F6W/F10W</strong> footswitches.</li>
 </ul>
 <blockquote>
 <p>⚠️ <strong><em>Note:</em>* Use </strong>either<strong> USB MIDI </strong>or*<em> USB Host MIDI — not
@@ -1014,7 +1014,7 @@ change).</p>
 </tr>
 <tr>
 <td><strong>USB Host</strong></td>
-<td>USB-A cable, <strong>USB-A</strong> port → device (Graviton needs its own 9V DC power)</td>
+<td>USB-A cable, <strong>USB-A</strong> port → device or USB hub (up to 6 devices; Graviton needs its own 9V DC power)</td>
 <td><strong>USB</strong> → <strong>Host</strong></td>
 </tr>
 <tr>
@@ -3246,12 +3246,14 @@ custom USB device name (the unit restarts). When <strong>On</strong>, tap <stron
 again to turn custom naming off and restore the default name. Useful when
 several Graviton M1/M2 units connect through a USB hub.</li>
 <li><strong>Host</strong> (USB Type-A port): Connect other USB MIDI devices (e.g.
-pedals, MIDI controllers).</li>
+pedals, MIDI controllers) — supports up to <strong>6 USB MIDI devices</strong>
+simultaneously via a USB hub.</li>
 </ul>
 <blockquote>
-<p>Host mode needs the M1/M2 powered from 9V. It can also power the
-connected device through its USB-A port, so make sure the 9V adapter
-can supply enough current for both.</p>
+<p>Host mode needs the M1/M2 powered from 9V. It can also power connected
+devices through its USB-A port, so make sure the 9V adapter can supply
+enough current — use an externally powered USB hub when connecting
+multiple bus-powered devices.</p>
 </blockquote>
 <p><em>⚠️ </em><em>Note</em><em>: USB MIDI doesn't work with both the </em><em>USB</em><em> (Type-C) and
 </em><em>USB Host</em><em> (Type-A) ports plugged in. Connect only one at a time and
@@ -4319,7 +4321,7 @@ Only</strong> jacks; same four MIDI Out types)</li>
 <li><strong>3.5mm TRS MIDI In</strong> — M2 only (Type A); use <strong>either</strong> this
 <strong>or</strong> 5-pin DIN MIDI In, not both</li>
 <li><strong>USB MIDI</strong> (Bus-powered)</li>
-<li><strong>USB Host MIDI</strong> (can power external devices)</li>
+<li><strong>USB Host MIDI</strong> (supports up to 6 devices via a USB hub; can power external devices)</li>
 <li><strong>Bluetooth LE MIDI</strong></li>
 </ul>
 <h3>Connectivity &amp; Updates</h3>
@@ -4365,8 +4367,8 @@ Only</strong> jacks; same four MIDI Out types)</li>
 </tr>
 <tr>
 <td><strong>Powering via USB Host</strong></td>
-<td>9VDC powers both the M1 and the connected device</td>
-<td>9VDC powers both the M2 and the connected device</td>
+<td>9VDC powers the M1 and connected USB device(s); use a powered hub for multiple bus-powered devices</td>
+<td>9VDC powers the M2 and connected USB device(s); use a powered hub for multiple bus-powered devices</td>
 </tr>
 <tr>
 <td><strong>Finish</strong></td>

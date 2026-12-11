@@ -132,9 +132,9 @@ MIDI out (Type A / Type B / Tip Active / Ring Active). No footswitch or
 expression pedal on this jack.
 - **USB:** MIDI to and from a computer over a Type-C cable (the M1 can
 be USB bus powered).
-- **USB Host:** MIDI to and from other USB MIDI devices. It can also
-power other devices, or charge **XY/EC Controllers** and **F6W/F10W**
-footswitches.
+- **USB Host:** MIDI to and from other USB MIDI devices (supports up to
+6 devices simultaneously via a USB hub). It can also power other devices,
+or charge **XY/EC Controllers** and **F6W/F10W** footswitches.
 
 > ⚠️ ***Note:** Use **either** USB MIDI **or** USB Host MIDI — not
 > both at the same time.*
@@ -174,9 +174,9 @@ expression inputs of synths and pedals, with a 1/4-inch (6.35mm)
 stereo cable.
 - **USB:** MIDI to and from a computer over a Type-C cable (the M2 can
 be USB bus powered).
-- **USB Host:** MIDI to and from other USB MIDI devices. It can also
-power other devices, or charge **XY/EC Controllers** and **F6W/F10W**
-footswitches.
+- **USB Host:** MIDI to and from other USB MIDI devices (supports up to
+6 devices simultaneously via a USB hub). It can also power other devices,
+or charge **XY/EC Controllers** and **F6W/F10W** footswitches.
 
 > ⚠️ ***Note:** Use **either** USB MIDI **or** USB Host MIDI — not
 > both at the same time.*
@@ -279,7 +279,7 @@ change).
 | **5-pin MIDI** | Standard 5-pin MIDI cable, **MIDI Out** port → receiving device            | —                                                           |
 | **TRS Jack**   | Stereo TRS cable, jack → receiving device                                  | **TRS** → that jack → **Mode: MIDI Out**, **Type** to match |
 | **USB**        | USB-C cable, **USB-C** port → computer / iOS device (also powers Graviton) | **USB** → **Device**                                        |
-| **USB Host**   | USB-A cable, **USB-A** port → device (Graviton needs its own 9V DC power)  | **USB** → **Host**                                          |
+| **USB Host**   | USB-A cable, **USB-A** port → device or USB hub (up to 6 devices; Graviton needs its own 9V DC power) | **USB** → **Host**                                          |
 | **Bluetooth**  | Wireless, no cable                                                         | **Bluetooth** → pair                                        |
 
 > ⚠️ ***Note**: Either the USB MIDI **or** USB Host MIDI port can
@@ -1981,11 +1981,13 @@ custom USB device name (the unit restarts). When **On**, tap **Rename**
 again to turn custom naming off and restore the default name. Useful when
 several Graviton M1/M2 units connect through a USB hub.
 - **Host** (USB Type-A port): Connect other USB MIDI devices (e.g.
-pedals, MIDI controllers).
+pedals, MIDI controllers) — supports up to **6 USB MIDI devices**
+simultaneously via a USB hub.
 
-> Host mode needs the M1/M2 powered from 9V. It can also power the
-> connected device through its USB-A port, so make sure the 9V adapter
-> can supply enough current for both.
+> Host mode needs the M1/M2 powered from 9V. It can also power connected
+> devices through its USB-A port, so make sure the 9V adapter can supply
+> enough current — use an externally powered USB hub when connecting
+> multiple bus-powered devices.
 
 *⚠️ **Note**: USB MIDI doesn't work with both the **USB** (Type-C) and
 **USB Host** (Type-A) ports plugged in. Connect only one at a time and
@@ -2914,7 +2916,7 @@ Only** jacks; same four MIDI Out types)
 - **3.5mm TRS MIDI In** — M2 only (Type A); use **either** this
 **or** 5-pin DIN MIDI In, not both
 - **USB MIDI** (Bus-powered)
-- **USB Host MIDI** (can power external devices)
+- **USB Host MIDI** (supports up to 6 devices via a USB hub; can power external devices)
 - **Bluetooth LE MIDI**
 
 ### Connectivity & Updates
@@ -2932,7 +2934,7 @@ Only** jacks; same four MIDI Out types)
 | **Built-in footswitches** | —                                                   | 6 soft-touch                                        |
 | **Power input**           | 9VDC center negative / USB Type-C                   | 9VDC center negative / USB Type-C                   |
 | **Power consumption**     | 9V 250mA typical (9V 500mA+ supply recommended) or 5V 500mA typical (1A+ USB port recommended) | 9V 250mA typical (9V 500mA+ supply recommended) or 5V 500mA typical (1A+ USB port recommended) |
-| **Powering via USB Host** | 9VDC powers both the M1 and the connected device    | 9VDC powers both the M2 and the connected device    |
+| **Powering via USB Host** | 9VDC powers the M1 and connected USB device(s); use a powered hub for multiple bus-powered devices | 9VDC powers the M2 and connected USB device(s); use a powered hub for multiple bus-powered devices |
 | **Finish**                | Premium brushed stainless steel                     | Premium brushed stainless steel                     |
 | **W × D × H**             | 3.74 × 3 × 1.38 in (95 × 76 × 35 mm)                | 5.9 × 4.52 × 2.4 in (150 × 115 × 63 mm)             |
 | **Weight**                | 9 oz (250 g)                                        | 22.5 oz (640 g)                                     |
