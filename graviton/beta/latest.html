@@ -1135,6 +1135,7 @@ edit Presets in <strong>Home → Preset Editor</strong> — see
 <li><strong>Single touch</strong> — select, send, or open an editor (like a left click). By default in <strong><a href="#_settings_gestures">Settings › Gestures</a></strong>, a single touch on <strong>Preset Library</strong>, <strong>Control</strong> screens, and <strong>Playing Song</strong> opens <strong>Preset Editor</strong>. On <strong>Song Library</strong>, <strong>Playing Setlist</strong>, and <strong>Setlist Library</strong> it opens that Song or Setlist. Switch a row to <strong>Send</strong> or <strong>Select</strong> when you want a single touch to play or load instead.</li>
 <li><strong>Double touch</strong> — opens the editor (or the Song / Setlist) when that screen's single touch is set to <strong>Send</strong> or <strong>Select</strong> (and opens the hex editor when picking a SysEx slot from <strong>Preset Editor</strong>).</li>
 <li><strong>Long touch</strong> — extra options (like a right click): assign, rename, copy, swap, reset, change color, and more.</li>
+<li><strong>Performance bottom bar</strong> — on performance and controller screens, the bottom bar displays the live <strong>BPM</strong> (tap it for quick <strong>Clock</strong> access) alongside active <strong>Stomp</strong> status at a glance.</li>
 </ul>
 <p><em>📝 </em><em>Note:</em><em> M1 and M2 share the same software, except M2 has more configuration for the extra ports.</em></p>
 <h3>Select a View</h3>
@@ -1200,7 +1201,13 @@ Good for rehearsals or looser sets.</li>
 many Songs, and the same Song in many Setlists. Edit one, and every
 place it's used updates.</p>
 <p><em>📝 </em><em>Note:</em><em> Controller settings are stored separately for </em><em>Bank
-Mode</em><em> and </em><em>Song Mode</em>*, so each mode can be set up its own way.</p>
+Mode</em><em> and </em><em>Song Mode</em><em>, so each mode can be set up its own way.</em></p>
+<h3>Stage Lock (Touch &amp; Save)</h3>
+<p>The bottom half of the <strong>Playing Mode</strong> popup gives quick stage protection toggles without leaving your performance flow:</p>
+<ul>
+<li><strong>Touch</strong> — turns <strong>Touch Lock</strong> on or off to guard the touchscreen against accidental taps on stage (uses the timeout configured in <strong>Settings › General › Display › Touch Lock</strong>, defaulting to <strong>10 s</strong>; double-tap the red <strong>Back (<code>&lt;</code>)</strong> button to unlock).</li>
+<li><strong>Save</strong> — turns <strong>Save Lock</strong> on or off to prevent accidental edits or overwrites during a gig.</li>
+</ul>
 <h2 id="_home_views">Home Views</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_select-a-view-home.png"></p>
 <p>The <strong>Home</strong> tab is where your Presets, libraries, tempo, and stage display live.</p>
@@ -3290,7 +3297,7 @@ from unpaired devices.</li>
 a custom advertising name (the unit restarts). When <strong>On</strong>, tap
 <strong>Rename</strong> again to turn custom naming off and restore the default
 name.</li>
-<li><strong>Devices › Manage:</strong> Lists bonded hosts (iPhone, iPad, Mac, and
+<li><strong>Paired › Manage:</strong> Lists bonded hosts (iPhone, iPad, Mac, and
 similar) by name. Tap one to <strong>Forget</strong> it — for example a stale
 iPhone link that keeps stalling on "Connecting…". Also choose
 <strong>Forget This Device</strong> on the iPad or Mac when needed.</li>
@@ -3305,7 +3312,10 @@ Peripheral role).</p>
 <ul>
 <li><strong>Search › Start</strong>: Scan for nearby advertising Bluetooth MIDI
 devices, then tap a name in the scanned list to connect.</li>
-<li><strong>Devices › Manage:</strong> Lists paired peripherals (up to 3). Tap one
+<li><strong>Reconnect</strong> (<strong>On</strong> by default / <strong>Off</strong>): Automatically reconnect
+to paired Bluetooth MIDI peripherals when powered on or back in range.
+Turn <strong>Off</strong> when you prefer to connect manually.</li>
+<li><strong>Paired › Manage:</strong> Lists paired peripherals (up to 3). Tap one
 to <strong>Connect</strong> or <strong>Disconnect</strong> temporarily, or <strong>Unpair</strong> it. See
 <a href="#_ble_central_pin">PIN code</a> below when a device needs a pairing
 PIN.</li>
@@ -3315,7 +3325,7 @@ PIN.</li>
 pairing. If so, the <strong>PIN Code</strong> keypad pops up while <strong>Connecting...</strong> —
 enter the 6 digits shown on the device. You only need it once; after that
 the device reconnects on its own.</p>
-<p>If that device later forgets the pairing, its row under <strong>Devices</strong> shows
+<p>If that device later forgets the pairing, its row under <strong>Paired</strong> shows
 a yellow <strong>PIN</strong>. Tap it → <strong>Enter PIN</strong> to pair again.</p>
 <blockquote>
 <p>The M1/M2 remembers the devices in this list and reconnects to them
@@ -3395,17 +3405,22 @@ slot, choose the type if asked, and follow the on-screen steps.</p>
 <ul>
 <li><strong>XY / EC</strong>: Up to 10 XY/EC Controllers (shared slots) — tap an empty slot → choose <strong>XY Controller</strong> or <strong>EC Controller</strong> → on <strong>XY</strong>, hold upright and push <strong>both switches UP</strong>; on <strong>EC</strong>, <strong>push down both knobs</strong> together for a few seconds.</li>
 <li><strong>F10W / F6W</strong>: Up to 10 wireless footswitches. Tap an empty slot →
-<strong>Pair a new Wireless Footswitch</strong> → choose <strong>F6W Footswitch</strong> or
-<strong>F10W Footswitch</strong> → <strong>press and hold the leftmost top and bottom
+<strong>Pair New Footswitch</strong> → choose <strong>F10W Footswitch</strong> or
+<strong>F6W Footswitch</strong> → <strong>press and hold the leftmost top and bottom
 footswitches</strong> together as prompted → <strong>Paired Successfully</strong>.</li>
 <li><strong>Rename / Unpair</strong>: Tap any paired <strong>XY / EC</strong> or <strong>F10W / F6W</strong> slot
 and choose <strong>Rename</strong> to give it a custom name (shown in the <strong>Control</strong>
 bottom selector pill and Pairing list; save a blank name to restore the
 default), or <strong>Unpair</strong> to remove it.</li>
-<li><strong>Channel › Change</strong>: If interference causes wireless dropouts, try
+<li><strong>Channel</strong> (shows current channel, e.g. <strong>Ch 1</strong>): If interference causes wireless dropouts, tap to pick
 another channel (<strong>Change Pairing Channel</strong>). <strong>All</strong> paired XY/EC
 Controllers and wireless footswitches must be re-paired after a
 channel change.</li>
+<li><strong>Share › Setup (Wireless Pair Sharing)</strong>: Control multiple Graviton units simultaneously with the same paired wireless controllers (<strong>F10W</strong>, <strong>F6W</strong>, <strong>XY</strong>, or <strong>EC</strong>) without re-pairing each unit — ideal for dual-unit, multi-rig, or backup stage setups.<ul>
+<li>Open <strong>Settings › General › Pairing › Share › Setup</strong> on both units, tap <strong>Send Pairs</strong> on your main Graviton, and tap <strong>Receive Pairs</strong> on each additional Graviton.</li>
+<li>Once linked, a receiving unit shows its mirrored channel and controller counts along with <strong>Re-Sync</strong> (pull updated pairings from the main unit) and <strong>Unlink</strong> (restore its factory wireless ID; mirrored controllers stop working).</li>
+</ul>
+</li>
 </ul>
 <p>Double-tap, Hold, and touch settings are in <a href="#_settings_gestures">Settings ›
 Gestures</a>. Footswitch debounce and calibration are
