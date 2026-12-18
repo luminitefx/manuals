@@ -914,9 +914,11 @@ Tap **Options** to choose what each area of the screen shows:
 | Area              | Choices                                                         |
 | ----------------- | --------------------------------------------------------------- |
 | **Center**        | **Preset**, **Bank**, **BPM**, **Stomp Preset** (+ **Song**, **Setlist** in **Song Mode**) |
-| **Top Center**    | Same as **Center**                                              |
-| **Top Right**     | Same as **Center**                                              |
+| **Top Center**    | Same as **Center**, plus **Remote** (Remote Control Wi-Fi status icon) and **Bluetooth** (Bluetooth MIDI status icon) |
+| **Top Right**     | Same as **Top Center**                                          |
 | **EC/EXP Slider** | **While Active** (only while the EC knob or Expression Pedal moves) or **Always On** |
+
+The **Remote** and **Bluetooth** icons are state-colored so you can check link status at a glance from across the stage — dim gray when off, light gray when on and waiting, and blue when connected.
 
 Tap **RESET** to go back to the defaults. **Bank Mode** and **Song
 Mode** each keep their own Live Options.
