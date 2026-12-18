@@ -1140,6 +1140,36 @@ edit Presets in <strong>Home → Preset Editor</strong> — see
 <p><em>📝 </em><em>Note:</em><em> M1 and M2 share the same software, except M2 has more configuration for the extra ports.</em></p>
 <h3>Select a View</h3>
 <p>From any screen, tap <strong>Back (<code>&lt;</code>)</strong> in the top-left corner to open <strong>Select a View</strong>, or tap <strong>BANK MODE</strong> / <strong>SONG MODE</strong> at the top right to switch playing modes.</p>
+<table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>What it's for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Home</strong></td>
+<td>Build, organize, and play your Presets, SysEx, Expression Presets, Clock, and Live view.</td>
+</tr>
+<tr>
+<td><strong>Songs</strong></td>
+<td>Build Songs and Setlists, and play through them live.</td>
+</tr>
+<tr>
+<td><strong>Control</strong></td>
+<td>Program and play with buttons, pedals, knobs, MIDI In, and Kemper Link.</td>
+</tr>
+<tr>
+<td><strong>Utilities</strong></td>
+<td>Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), and wireless Remote Control.</td>
+</tr>
+<tr>
+<td><strong>Settings</strong></td>
+<td>Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, and the 16-color palette.</td>
+</tr>
+</tbody>
+</table>
 <h2 id="_vfw8bygyzoyd">Bank Mode / Song Mode</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-playing-mode.png"></p>
 <p>Graviton has two ways to play your Presets. Pick the one that fits the
@@ -1180,9 +1210,50 @@ Mode</em><em> and </em><em>Song Mode</em><em>, so each mode can be set up its ow
 </ul>
 <h2 id="_home_views">Home Views</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_select-a-view-home.png"></p>
+<table>
+<thead>
+<tr>
+<th>View</th>
+<th>Shows</th>
+<th>Use it to…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Preset Editor</strong></td>
+<td>The MIDI messages in the current Preset</td>
+<td>Build and edit a Preset</td>
+</tr>
+<tr>
+<td><strong>Preset Library</strong></td>
+<td>All 1,200 Presets (120 Banks × 10)</td>
+<td>Send, copy, swap, and organize Presets</td>
+</tr>
+<tr>
+<td><strong>SysEx Library</strong></td>
+<td>Stored SysEx messages (up to 64 bytes each)</td>
+<td>Capture, edit, and organize SysEx dumps</td>
+</tr>
+<tr>
+<td><strong>Expression Library</strong></td>
+<td>All 10 Expression Presets</td>
+<td>Build and organize expression pedal sweeps</td>
+</tr>
+<tr>
+<td><strong>Clock</strong></td>
+<td>One global BPM, extra large</td>
+<td>Set tempo, or follow another device's clock</td>
+</tr>
+<tr>
+<td><strong>Live</strong></td>
+<td>The current Preset name, extra large</td>
+<td>Play on stage without accidental touches</td>
+</tr>
+</tbody>
+</table>
 <p><em>📝 </em><em>Note:</em><em> The </em><em>Preset Library</em><em> is one shared pool of 1,200 Presets (120 Banks × 10). Every controller and every Song recalls Presets from here, so an edit in </em><em>Preset Editor</em><em> updates everywhere that Preset is used.</em></p>
 <h2 id="_lajp1mp9cohn">Home › Preset Editor</h2>
-<p>Build a Preset with up to <strong>16 Messages</strong> sent in sequence when triggered.</p>
+<p>Build a Preset with up to <strong>16 Messages</strong> sent in sequence when triggered. <strong>Long-touch</strong> any message block for the message menu (move, swap, insert, disable, delete, send); <strong>Delete</strong> in the bottom bar removes the <strong>last</strong> message.</p>
 <p><img class="ui-shot" alt="" src="assets/ui_home-preset-editor-grid.png"></p>
 <p><img class="ui-shot" alt="" src="assets/ui_home-preset-editor-list.png"></p>
 <p><img class="ui-shot" alt="" src="assets/ui_keyboard-rename-preset.png"></p>
@@ -1400,7 +1471,7 @@ with Graviton leading the rig (<strong>Master</strong>), following an external c
 </tbody>
 </table>
 <p><img class="ui-shot" alt="" src="assets/ui_keypad-global-bpm.png"></p>
-<p>Tap the BPM number to type <strong>40–300</strong> (starts <strong>MIDI Clock</strong>), enter <strong>0</strong> to stop all clocks, or use <strong>.00</strong> / <strong>.25</strong> / <strong>.50</strong> / <strong>.75</strong> for quarter-BPM precision.</p>
+<p>Tap the BPM number to type <strong>40–300</strong> (starts <strong>MIDI Clock</strong>), enter <strong>0</strong> to stop all clocks, or use <strong>.00</strong> / <strong>.25</strong> / <strong>.50</strong> / <strong>.75</strong> for quarter-BPM precision. Tapping <strong>Tap Tempo</strong> two or more times sets the BPM by hand and turns <strong>MIDI Clock</strong> on automatically.</p>
 <p><em>⚠️ </em><em>Tip:</em><em> Want a specific Preset to jump to its own tempo? Add a
 </em><em>MIDI Clock</em><em> or </em><em>Analog Clock</em><em> message inside that Preset — recalling
 it overrides the global BPM.</em></p>
@@ -2193,6 +2264,42 @@ Kemper or </em><em>(Offline)</em><em> if no response is heard. Changing </em><em
 </em><em>Channel</em><em>, or </em><em>Model</em><em> restarts the link automatically.</em></p>
 <h2 id="_utilities_views">Utilities Views</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_select-a-view-utilities.png"></p>
+<table>
+<thead>
+<tr>
+<th>View</th>
+<th>Shows</th>
+<th>Use it to…</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LFO</strong></td>
+<td>Ten global LFO engines</td>
+<td>Sweep a CC, CC14, NRPN, or PC automatically</td>
+</tr>
+<tr>
+<td><strong>Tracking</strong></td>
+<td>Live PC and CC values of your gear</td>
+<td>Watch where your gear is set and tweak it on screen</td>
+</tr>
+<tr>
+<td><strong>MIDI Monitor</strong></td>
+<td>Live log of incoming MIDI</td>
+<td>Troubleshoot connections and verify messages</td>
+</tr>
+<tr>
+<td><strong>Backup</strong></td>
+<td>10 on-device backup slots</td>
+<td>Save, load, rename, delete, or Wi-Fi Import / Export full rig backups</td>
+</tr>
+<tr>
+<td><strong>Remote Control</strong></td>
+<td>Wi-Fi connection setup for browser control &amp; editing</td>
+<td>Edit and play Graviton wirelessly from a phone, tablet, or computer</td>
+</tr>
+</tbody>
+</table>
 <h2 id="_utilities_lfo">Utilities › LFO</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_utilities-lfo-library.png"></p>
 <p>Want a filter sweep, tremolo, or delay-mix swell that keeps breathing
@@ -2205,6 +2312,7 @@ it — including whether it was running.</p>
 <p>The blue LED at the top left — and any connected footswitch LEDs — can <strong>Flash</strong> on the beat, <strong>Follow</strong> the output level, or stay <strong>Off</strong> (set via an <strong>LFO</strong> step's <strong>LED Mode</strong>). The status line below the live waveform shows the timing state (<strong>Free-run (Hz)</strong>, <strong>Internal clock</strong>, <strong>Synced to external clock</strong>, <strong>Following external tempo</strong>, <strong>Waiting for external clock</strong>, <strong>Source lost</strong>, <strong>Held</strong>, <strong>Stopped - waiting for Start</strong>, or <strong>Off</strong>).</p>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-lfo-shape.png"></p>
 <ul>
+<li><strong>Shape:</strong> <strong>Sine</strong>, <strong>Tri</strong>, <strong>Saw+</strong>, <strong>Saw-</strong>, <strong>Square</strong>, <strong>Rand</strong>, or <strong>S&amp;H</strong>.</li>
 <li><strong>Rate — HZ MODE vs. SYNC MODE</strong> (switch at top right):<ul>
 <li><strong>HZ MODE (free-running):</strong> <strong>0.01</strong> to <strong>20.00 Hz</strong> (e.g. <strong>0.10 Hz</strong> for an ambient swell, <strong>5 Hz</strong> for tremolo).</li>
 <li><strong>SYNC MODE (clock-locked):</strong> Musical divisions from <strong>1/64</strong> to <strong>32 bars</strong> (<strong>Straight</strong>, <strong>Dotted</strong>, or <strong>Triplet</strong>), following Graviton's <a href="#_home_clock">Clock</a>.</li>
@@ -2459,6 +2567,36 @@ brief BLE latency.</p>
 </blockquote>
 <h2 id="_yrudxxsdsi5i">Settings</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_select-a-view-settings-general.png"></p>
+<table>
+<thead>
+<tr>
+<th>Screen</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>General</strong></td>
+<td><strong>Display</strong>, <strong>TRS</strong>, <strong>Pedals</strong>, <strong>USB</strong> (page 1); <strong>Bluetooth</strong>, <strong>Pairing</strong>, <strong>Reset</strong>, <strong>Update</strong> (page 2)</td>
+</tr>
+<tr>
+<td><strong>MIDI</strong></td>
+<td>Page 1: <strong>MIDI Options</strong> (<strong>Message Delay</strong>, <strong>PC Offset</strong>, <strong>Redundant PC</strong>, <strong>Exp / LFO Rate</strong>, <strong>Exp on Switch</strong>). Page 2: <strong>Port Routing</strong> (<strong>Out</strong> / <strong>In</strong> / <strong>Through</strong> / <strong>Clock</strong>). Page 3: <strong>Thru Filter</strong>. Page 4: <strong>Channel Filter</strong></td>
+</tr>
+<tr>
+<td><strong>Gestures</strong></td>
+<td><strong>Touch</strong> (library/control tap mode), <strong>Double</strong> (double-tap timing, delayed 1st tap, hide tile), and <strong>Hold</strong> (hold/repeat timing, hide tile)</td>
+</tr>
+<tr>
+<td><strong>Songs</strong></td>
+<td>Song Mode behavior at the end of a Song or Setlist and Preset self-reset on Song change</td>
+</tr>
+<tr>
+<td><strong>Colors</strong></td>
+<td>Customize the <strong>16-color palette</strong> (RGB/HSL sliders, Hex entry, and per-slot factory Reset)</td>
+</tr>
+</tbody>
+</table>
 <h3 id="_settings_general">General</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-general.png"></p>
 <h4>Display</h4>
@@ -3183,6 +3321,47 @@ or ⅛” sizes.</li>
 </ul>
 <h2>Preset Messages</h2>
 <p>Available message types under <strong>Preset Editor → Select a Type</strong> (<strong>Page 1</strong> and <strong>Page 2</strong>):</p>
+<table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Tab</th>
+<th>Choices on that tab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>MIDI</strong></td>
+<td><strong>CC</strong>, <strong>PC</strong>, <strong>CC</strong> (category), <strong>PC</strong> (category), <strong>Note</strong> (category), <strong>SysEx</strong></td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>More</strong></td>
+<td><strong>Clock</strong> (category), <strong>Song</strong> (category), <strong>Preset Chain</strong> (category), <strong>Special</strong> (category), <strong>Switch</strong>, <strong>Control Voltage</strong></td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>EXP EC</strong></td>
+<td><strong>Expression</strong> (category), <strong>Toe/Heel</strong> (category), <strong>Assign Expression</strong>, <strong>Encoder</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Bank</strong></td>
+<td><strong>Bank</strong> + / <strong>−</strong>, <strong>Preset</strong> + / <strong>−</strong>, <strong>Bank Jump</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Song</strong></td>
+<td><strong>Song Preset</strong> (category), <strong>Setlist Library</strong> (category), <strong>Song Library</strong> (category), <strong>Song Jump</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Tap Marker View</strong></td>
+<td><strong>Tap Marker</strong>, <strong>View Jump</strong></td>
+</tr>
+</tbody>
+</table>
 <h3>Page 1 — MIDI, More, EXP EC</h3>
 <h4>MIDI (tab)</h4>
 <ul>

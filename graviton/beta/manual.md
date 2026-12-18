@@ -417,6 +417,14 @@ There's no separate Edit mode and Play mode — almost every screen lets you pro
 
 From any screen, tap **Back (`<`)** in the top-left corner to open **Select a View**, or tap **BANK MODE** / **SONG MODE** at the top right to switch playing modes.
 
+| Tab | What it's for |
+| --- | --- |
+| **Home** | Build, organize, and play your Presets, SysEx, Expression Presets, Clock, and Live view. |
+| **Songs** | Build Songs and Setlists, and play through them live. |
+| **Control** | Program and play with buttons, pedals, knobs, MIDI In, and Kemper Link. |
+| **Utilities** | Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), and wireless Remote Control. |
+| **Settings** | Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, and the 16-color palette. |
+
 ## Bank Mode / Song Mode
 
 Graviton has two ways to play your Presets. Pick the one that fits the
@@ -464,11 +472,20 @@ The bottom half of the **Playing Mode** popup gives quick stage protection toggl
 
 ## Home Views
 
+| View                   | Shows                                        | Use it to…                                   |
+| ---------------------- | -------------------------------------------- | -------------------------------------------- |
+| **Preset Editor**      | The MIDI messages in the current Preset      | Build and edit a Preset                      |
+| **Preset Library**     | All 1,200 Presets (120 Banks × 10)           | Send, copy, swap, and organize Presets       |
+| **SysEx Library**      | Stored SysEx messages (up to 64 bytes each)  | Capture, edit, and organize SysEx dumps      |
+| **Expression Library** | All 10 Expression Presets                    | Build and organize expression pedal sweeps   |
+| **Clock**              | One global BPM, extra large                  | Set tempo, or follow another device's clock  |
+| **Live**               | The current Preset name, extra large         | Play on stage without accidental touches     |
+
 *📝 **Note:** The **Preset Library** is one shared pool of 1,200 Presets (120 Banks × 10). Every controller and every Song recalls Presets from here, so an edit in **Preset Editor** updates everywhere that Preset is used.*
 
 ## Home › Preset Editor
 
-Build a Preset with up to **16 Messages** sent in sequence when triggered.
+Build a Preset with up to **16 Messages** sent in sequence when triggered. **Long-touch** any message block for the message menu (move, swap, insert, disable, delete, send); **Delete** in the bottom bar removes the **last** message.
 
 ### Editing a Message
 
@@ -647,7 +664,7 @@ The large number in the center is the **global BPM**. Its color tells you who is
 | **Analog Clock** | Tap-tempo pulses for pedals with a tap input (M1: TRS 1–2 Tip/Ring; M2: TRS 1–4 + Relay Tip/Ring) | Set the jack to **Switch Out** in **Settings → General → TRS** first, then pick jacks under **Analog Clock** |
 | **CC Clock** | A CC pulse on the beat for pedals that take tempo via CC | Set Channel, CC Number, Value, Rate, and Ports in **Clock Options → CC Clock** |
 
-Tap the BPM number to type **40–300** (starts **MIDI Clock**), enter **0** to stop all clocks, or use **.00** / **.25** / **.50** / **.75** for quarter-BPM precision.
+Tap the BPM number to type **40–300** (starts **MIDI Clock**), enter **0** to stop all clocks, or use **.00** / **.25** / **.50** / **.75** for quarter-BPM precision. Tapping **Tap Tempo** two or more times sets the BPM by hand and turns **MIDI Clock** on automatically.
 
 *⚠️ **Tip:** Want a specific Preset to jump to its own tempo? Add a
 **MIDI Clock** or **Analog Clock** message inside that Preset — recalling
@@ -1249,6 +1266,14 @@ Kemper or **(Offline)** if no response is heard. Changing **Port**,
 
 ## Utilities Views
 
+| View | Shows | Use it to… |
+| --- | --- | --- |
+| **LFO** | Ten global LFO engines | Sweep a CC, CC14, NRPN, or PC automatically |
+| **Tracking** | Live PC and CC values of your gear | Watch where your gear is set and tweak it on screen |
+| **MIDI Monitor** | Live log of incoming MIDI | Troubleshoot connections and verify messages |
+| **Backup** | 10 on-device backup slots | Save, load, rename, delete, or Wi-Fi Import / Export full rig backups |
+| **Remote Control** | Wi-Fi connection setup for browser control & editing | Edit and play Graviton wirelessly from a phone, tablet, or computer |
+
 ## Utilities › LFO
 
 Want a filter sweep, tremolo, or delay-mix swell that keeps breathing
@@ -1261,6 +1286,7 @@ it — including whether it was running.
 
 The blue LED at the top left — and any connected footswitch LEDs — can **Flash** on the beat, **Follow** the output level, or stay **Off** (set via an **LFO** step's **LED Mode**). The status line below the live waveform shows the timing state (**Free-run (Hz)**, **Internal clock**, **Synced to external clock**, **Following external tempo**, **Waiting for external clock**, **Source lost**, **Held**, **Stopped - waiting for Start**, or **Off**).
 
+- **Shape:** **Sine**, **Tri**, **Saw+**, **Saw-**, **Square**, **Rand**, or **S&H**.
 - **Rate — HZ MODE vs. SYNC MODE** (switch at top right):
     - **HZ MODE (free-running):** **0.01** to **20.00 Hz** (e.g. **0.10 Hz** for an ambient swell, **5 Hz** for tremolo).
     - **SYNC MODE (clock-locked):** Musical divisions from **1/64** to **32 bars** (**Straight**, **Dotted**, or **Triplet**), following Graviton's [Clock](#_home_clock).
@@ -1470,6 +1496,14 @@ Graviton's touchscreen stays fully usable while **Remote Control** is running. R
 > **Title bar status icons (Wi-Fi & Bluetooth):** While **Remote Control** is running, a **Wi-Fi** logo appears in the title bar — **gray** when waiting for a browser to connect, and **light blue** once a browser is connected. When a Bluetooth MIDI device is connected, a **light blue Bluetooth** logo appears next to it (before any wireless controller battery percentage).
 
 ## Settings
+
+| Screen | What it covers |
+| --- | --- |
+| **General** | **Display**, **TRS**, **Pedals**, **USB** (page 1); **Bluetooth**, **Pairing**, **Reset**, **Update** (page 2) |
+| **MIDI** | Page 1: **MIDI Options** (**Message Delay**, **PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**). Page 2: **Port Routing** (**Out** / **In** / **Through** / **Clock**). Page 3: **Thru Filter**. Page 4: **Channel Filter** |
+| **Gestures** | **Touch** (library/control tap mode), **Double** (double-tap timing, delayed 1st tap, hide tile), and **Hold** (hold/repeat timing, hide tile) |
+| **Songs** | Song Mode behavior at the end of a Song or Setlist and Preset self-reset on Song change |
+| **Colors** | Customize the **16-color palette** (RGB/HSL sliders, Hex entry, and per-slot factory Reset) |
 
 ### General
 
@@ -2124,6 +2158,15 @@ or ⅛” sizes.
 ## Preset Messages
 
 Available message types under **Preset Editor → Select a Type** (**Page 1** and **Page 2**):
+
+| Page  | Tab                 | Choices on that tab                                                                                                             |
+| ----- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| **1** | **MIDI**            | **CC**, **PC**, **CC** (category), **PC** (category), **Note** (category), **SysEx**                                            |
+| **1** | **More**            | **Clock** (category), **Song** (category), **Preset Chain** (category), **Special** (category), **Switch**, **Control Voltage** |
+| **1** | **EXP EC**          | **Expression** (category), **Toe/Heel** (category), **Assign Expression**, **Encoder**                                          |
+| **2** | **Bank**            | **Bank** + / **−**, **Preset** + / **−**, **Bank Jump**                                                                         |
+| **2** | **Song**            | **Song Preset** (category), **Setlist Library** (category), **Song Library** (category), **Song Jump**                          |
+| **2** | **Tap Marker View** | **Tap Marker**, **View Jump**                                                                                                   |
 
 ### Page 1 — MIDI, More, EXP EC
 
