@@ -490,8 +490,11 @@ Build a Preset with up to **16 Messages** sent in sequence when triggered. **Lon
 ### Editing a Message
 
 - **Labels (List picker):** For **CC**, **PC**, **Counter CC/PC**, and **Note**, switch to **List** (top right) to attach up to **255** custom labels, filter with **Labels Only**, or **Swap Labels** between MIDI channels.
+
 - **Value colors & sliders:** **White** values are fixed; **yellow** values are dynamic (**Counter CC/PC** or **Expression**). **CC**, **Counter CC**, **CV**, and **Pitch Bend** support drag sliders (toggle in **Options → Value Sliders**).
+
 - **Channel options:** Tap **CHANNEL OPTIONS** in the channel picker to rename a MIDI channel or set its color (disable channel colors in **Options → Monochrome**).
+
 - **Editor Options:** Switch **Layout** (**Grid** | **List**), **Value Sliders**, and **Monochrome** from **Options** in the bottom bar.
 
 ### Toggle Mode
