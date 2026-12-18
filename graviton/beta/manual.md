@@ -415,15 +415,7 @@ There's no separate Edit mode and Play mode — almost every screen lets you pro
 
 ### Select a View
 
-From any screen, tap the **Back (`<`)** button in the top-left corner to open **Select a View** (where you can also switch between **BANK MODE** and **SONG MODE** at the top right).
-
-| Tab | What it's for |
-| --- | --- |
-| **Home** | Build, organize, and play your Presets, SysEx, Expression Presets, Clock, and Live view. |
-| **Songs** | Build Songs and Setlists, and play through them live. |
-| **Control** | Program and play with buttons, pedals, knobs, MIDI In, and Kemper Link. |
-| **Utilities** | Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), and wireless Remote Control. |
-| **Settings** | Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, and the 16-color palette. |
+From any screen, tap **Back (`<`)** in the top-left corner to open **Select a View**, or tap **BANK MODE** / **SONG MODE** at the top right to switch playing modes.
 
 ## Bank Mode / Song Mode
 
@@ -472,93 +464,18 @@ The bottom half of the **Playing Mode** popup gives quick stage protection toggl
 
 ## Home Views
 
-The **Home** tab is where your Presets, libraries, tempo, and stage display live.
-
-| View                   | Shows                                        | Use it to…                                   |
-| ---------------------- | -------------------------------------------- | -------------------------------------------- |
-| **Preset Editor**      | The MIDI messages in the current Preset      | Build and edit a Preset                      |
-| **Preset Library**     | All 1,200 Presets (120 Banks × 10)           | Send, copy, swap, and organize Presets       |
-| **SysEx Library**      | Stored SysEx messages (up to 64 bytes each)  | Capture, edit, and organize SysEx dumps      |
-| **Expression Library** | All 10 Expression Presets                    | Build and organize expression pedal sweeps   |
-| **Clock**              | One global BPM, extra large                  | Set tempo, or follow another device's clock  |
-| **Live**               | The current Preset name, extra large         | Play on stage without accidental touches     |
-
-*📝 **Note:** The **Preset Library** is the one shared pool of Presets.
-Every controller and every Song recalls Presets from here, so an edit
-in **Preset Editor** shows up everywhere that Preset is used.*
+*📝 **Note:** The **Preset Library** is one shared pool of 1,200 Presets (120 Banks × 10). Every controller and every Song recalls Presets from here, so an edit in **Preset Editor** updates everywhere that Preset is used.*
 
 ## Home › Preset Editor
 
-Where you build a Preset: the MIDI messages it sends and how it behaves
-when you press it.
+Build a Preset with up to **16 Messages** sent in sequence when triggered.
 
-### Quick Start
+### Editing a Message
 
-#### Programming a preset is very simple
-
-- Go to **Home → Preset Editor**.
-- Tap **“+”** to add a **Message** (up to **16** per Preset).
-- When the Preset is triggered by an Action, all messages are sent **in
-sequence**.
-
-#### From the top
-
-- **Preset Name:** Tap to rename.
-- **Clock LED / BPM**: Blinks in sync with the BPM when Clock is running.
-- **Bank**: Tap to switch Banks.
-
-#### Messages grid
-
-- **Message Blocks**:
-    - **Single Touch**: Edit the **Message**.
-    - **Long Touch**: Message menu (move, swap, insert, disable, delete,
-    send).
-
-### Opening a message for editing
-
-- **Type**: Tap to change the **Message** type.
-
-- **Number / Note / BPM / Name** (depending on the selected **Type**) :
-Tap to input a number by keypad.
-    - If the type is **CC/PC/Counter CC/PC
-
-or Note**, you can switch to the “**List**” picker (top right corner),
-where you can view the list with attached **Labels** (Up to 255).
-        - **Add / Change / Remove Label**
-        - **Swap Labels** — copy/swap *all* labels from the current MIDI channel
-to another channel (**Swap all Labels: Channel N › Channel:** →
-confirm)
-        - **Labels Only** — show only numbered entries that already have names
-
-- **Value / Velocity**: Tap to input a value number by keypad.
-    - **Slider**: If the Type is **CC, Counter CC, CV or Pitch Bend** a slider control
-    will be shown, allowing you to drag and change the value by touch.
-    - If the values are **Counter CC/PC** or **CC/Clock Expression** values,
-    their colors will be yellow (changing values) instead of white (fixed
-    values).
-
-- **Channel**: Tap to change to another **MIDI Channel** (1 to 16). In
-the same screen, tap **CHANNEL OPTIONS** in the title bar for
-**Rename** or **Change Color** (when channel colors are enabled in
-**Editor Options**).
-- **Channel Name**: Tap to rename the current **MIDI Channel**.
-
-- ► : Send this **Message**.
-
-### Bottom menu bar
-
-- **Toggle Mode** — per-Preset **Toggle** / **Momentary** / **Rotation** status.
-See **Toggle Mode** below.
-- **Stomp On/Off** toggle for this Preset (sends
-without becoming the main Current Preset). See **Stomp Mode**.
-- ► — send / play this **Preset**.
-- **MIDI Out** — per-Preset port mask. See **MIDI Out (per Preset)** below.
-- **Options** — opens **Editor Options**:
-    - **Layout** — **Grid** | **List**
-    - **Value Sliders** — **On** / **Off** (change Values with touch instead of keypad)
-    - **Monochrome** — **On** / **Off** (On = grayscale message
-    backgrounds instead of channel colors)
-- **Delete** — remove the last message.
+- **Labels (List picker):** For **CC**, **PC**, **Counter CC/PC**, and **Note**, switch to **List** (top right) to attach up to **255** custom labels, filter with **Labels Only**, or **Swap Labels** between MIDI channels.
+- **Value colors & sliders:** **White** values are fixed; **yellow** values are dynamic (**Counter CC/PC** or **Expression**). **CC**, **Counter CC**, **CV**, and **Pitch Bend** support drag sliders (toggle in **Options → Value Sliders**).
+- **Channel options:** Tap **CHANNEL OPTIONS** in the channel picker to rename a MIDI channel or set its color (disable channel colors in **Options → Monochrome**).
+- **Editor Options:** Switch **Layout** (**Grid** | **List**), **Value Sliders**, and **Monochrome** from **Options** in the bottom bar.
 
 ### Toggle Mode
 
@@ -685,19 +602,10 @@ allowed for that pedal (0-3.3V, 0-5V, or 0-9V).
 
 ## Home › Preset Library
 
-The Preset Library holds all **1,200 Presets** (120 Banks × 10). It's one
-shared pool: every controller (XY, EC, footswitch pedals, **MIDI In**)
-recalls Presets from here, in both **Bank Mode** and **Song Mode**.
+The Preset Library holds all **1,200 Presets** (120 Banks × 10), shared across every controller and Song in both **Bank Mode** and **Song Mode**.
 
-- **Preset Name** — tap to rename.
-- **Bank** — tap the Bank number at the top right to switch Banks or manage them (see [Bank Management](#_bank_management) below).
-- **Preset blocks** (configurable in [Settings › Gestures](#_settings_gestures)):
-    - **Single touch** — opens the Preset in **Home → Preset Editor** (default), or sends the Preset when **Preset Library** touch is set to **Send**.
-    - **Double touch** — opens the Preset in **Home → Preset Editor** when **Single touch** is set to **Send**.
-    - **Long touch** — Preset menu (edit, rename, copy, swap, reset,
-    change color).
-- **Toggle LED** — shows **On** / **Off** for **Toggle On** and
-**Momentary On** Presets, or the current step for **Rotation On**.
+- **Toggle LED** — shows **On** / **Off** for **Toggle On** and **Momentary On** Presets, or the current step for **Rotation On**.
+- Tap the Bank number at the top right for [Bank Management](#_bank_management).
 
 > Example: to start Bank 2 with the same clean tone as Bank 1,
 > long-touch Preset 1 → **Copy Preset** → Preset 11, then adjust only
@@ -705,43 +613,11 @@ recalls Presets from here, in both **Bank Mode** and **Song Mode**.
 
 ### Bank Management
 
-Organize whole banks of 10 Presets at once — name a bank after a guitar,
-amp, or gig, duplicate a bank as a template, reorder banks, or wipe a
-bank clean.
-
-- **Keypad / List:** Type a bank number (**1–120**) on the keypad, or tap **SHOW LIST** / **SHOW KEYPAD** to toggle the bank grid (saved automatically).
-- **Bank tiles (1–120 across 10 pages):** Tap any bank to select and switch to it. From
-**Preset Library**, the picker stays open so you can run a bottom-bar
-action on that bank; tap **Back** (**<**) to return to **Preset
-Library**.
-- **Rename Bank:** Give the selected bank a custom name. Custom bank
-names appear on bank tiles across bank pickers; clear the text to remove
-the name.
-- **Copy Bank:** Copies all 10 Presets (messages, names, colors, MIDI
-Out, and Stomp settings) and the bank name to another bank — tap the
-destination bank (**Copy to Bank**), then **Confirm**.
-- **Swap Bank:** Exchanges all 10 Presets and bank names between two
-banks — tap the second bank (**Swap with Bank**), then **Confirm**.
-- **Reset Bank:** Resets all 10 Presets in the selected bank back to
-defaults and clears its custom name (**Confirm**).
+Organize whole banks of 10 Presets at once (**Rename**, **Copy**, **Swap**, or **Reset**). Toggle between the numeric keypad and the 120-bank grid with **SHOW LIST** / **SHOW KEYPAD** (remembered automatically). **Copy Bank** and **Swap Bank** include all 10 Presets (messages, names, colors, MIDI Out, and Stomp settings) plus custom bank names; clear a bank's text in **Rename Bank** to remove its custom name.
 
 ## Home › SysEx Library
 
-Stores up to **120 SysEx messages** across **12 Pages**. You can open
-it directly from **Home → SysEx Library**, or from a **SysEx** message
-in **Preset Editor** by tapping its Message / Value field.
-
-From the top:
-
-- **SysEx Name** — tap to rename.
-- **Page** — tap to switch Pages.
-- **SysEx 1–120**:
-    - **From Home → SysEx Library**: **Single touch** opens the hex
-    editor directly (up to **64 bytes**).
-    - **From Preset Editor**: **Single touch** picks that SysEx message
-    for the Preset you're editing; **Double touch** opens the hex
-    editor.
-    - **Long touch** — edit, rename, copy, swap, or delete.
+Stores up to **120 SysEx messages** (up to **64 bytes** each) across **12 Pages**. From **Home → SysEx Library**, single touch opens the hex editor; when opened from a **SysEx** step in **Preset Editor**, single touch selects the slot and **double touch** opens the hex editor.
 
 *📝 **Note:** For messages longer than 64 bytes, split them into
 several SysEx entries — the first starting with **F0**, the last ending
@@ -749,23 +625,11 @@ with **F7** — and add them to the Preset in order.*
 
 ## Home › Expression Library
 
-Stores **10 Expression Presets** — shared across all expression pedals in
-both **Bank Mode** and **Song Mode** — for reusable pedal sweeps that stay
-the same no matter which Preset is active.
-
-- **Expression Presets 1–10**:
-    - **Single touch** — opens that Expression Preset in the
-    **Expression Preset Editor** (and assigns it to the current pedal
-    if you came from **Control → Expression Pedal**).
-    - **Long touch** — Expression Preset menu (edit, rename, copy, swap,
-    **Reset Preset** to clear it, change color).
+Stores **10 Expression Presets** — shared across all expression pedals in both **Bank Mode** and **Song Mode** — for reusable pedal sweeps that stay the same no matter which Preset is active.
 
 ### Expression Preset Editor
 
-Works like the **Preset Editor**, but only holds Expression messages.
-Tap **x / 10** at the top right to jump back to the **Expression
-Library**. See [Control › Expression Pedal](#_ikk1piy6wlsp) for
-assigning Expression Presets to TRS jacks.
+Works like **Preset Editor**, holding up to 6 Expression messages. See [Control › Expression Pedal](#_ikk1piy6wlsp) for assigning Expression Presets to TRS jacks.
 
 ## Home › Clock
 
@@ -773,38 +637,17 @@ Keep your delays, loopers, and drum machines locked to one tempo — either
 with Graviton leading the rig (**Master**), following an external clock
 (**Slave** / **Sync**), or switching between them automatically (**Auto**).
 
-The large number in the center is the **global BPM**:
-
-- **Tap the number** to type an exact BPM on the keypad.
-- **−** / **+** on the left and right edges nudge the BPM by 1.
-- The color tells you who is in charge: **yellow** = **Master** (or **Auto**
-running on internal tempo), **blue** = **Slave** (following an external
-tempo), **red** = **Sync** (or **Auto** locked to an external beat),
-**gray** = clocks stopped.
+The large number in the center is the **global BPM**. Its color tells you who is in charge: **yellow** = **Master** (or **Auto** on internal tempo), **blue** = **Slave** (following external tempo), **red** = **Sync** (or **Auto** locked to an external beat), **gray** = clocks stopped.
 
 ### Three ways to send tempo
 
 | Type | Sends tempo as… | Where to configure |
 | --- | --- | --- |
 | **MIDI Clock** | Standard MIDI Clock over 5-pin, TRS MIDI, USB, and Bluetooth | Choose output ports in **Settings → MIDI → Port Routing** (**Clock** row) |
-| **Analog Clock** | Tap-tempo pulses for pedals with a tap input | TRS Tip/Ring (**M2** also Relay Tip/Ring). Set the jack to **Switch Out** in **Settings → General → TRS** first |
+| **Analog Clock** | Tap-tempo pulses for pedals with a tap input (M1: TRS 1–2 Tip/Ring; M2: TRS 1–4 + Relay Tip/Ring) | Set the jack to **Switch Out** in **Settings → General → TRS** first, then pick jacks under **Analog Clock** |
 | **CC Clock** | A CC pulse on the beat for pedals that take tempo via CC | Set Channel, CC Number, Value, Rate, and Ports in **Clock Options → CC Clock** |
 
-### Bottom bar
-
-| Button | What it does |
-| --- | --- |
-| **▶** | Pause or resume all active clocks (lit while running) |
-| **MIDI Clock** | Turn MIDI Clock output on or off |
-| **Analog Clock** | Pick which jacks send Analog Clock pulses (M1: TRS 1–2 Tip/Ring; M2: TRS 1–4 Tip/Ring + Relay Tip/Ring) |
-| **CC Clock** | Turn CC Clock output on or off |
-| **Clock Options** | Open **Mode**, **General**, and **CC Clock** settings |
-| **Tap Tempo** | Tap two or more times to set the BPM by hand (turns MIDI Clock on) |
-
-- Enter **40–300** to set the BPM and start **MIDI Clock**.
-- Enter **0** to stop all clocks.
-- Use **.00** / **.25** / **.50** / **.75** on the bottom row for
-quarter-BPM precision.
+Tap the BPM number to type **40–300** (starts **MIDI Clock**), enter **0** to stop all clocks, or use **.00** / **.25** / **.50** / **.75** for quarter-BPM precision.
 
 *⚠️ **Tip:** Want a specific Preset to jump to its own tempo? Add a
 **MIDI Clock** or **Analog Clock** message inside that Preset — recalling
@@ -943,20 +786,6 @@ Playing on stage
 ⬆ Presets come from
 **Preset Library** (Home tab · 1,200 Presets)
 
-| View                | Holds                        | Single touch opens    | Use it to…                                  |
-| ------------------- | ---------------------------- | --------------------- | ------------------------------------------- |
-| **Setlist Library** | Up to 120 Setlists           | **Playing Setlist**   | Store and organize your Setlists            |
-| **Playing Setlist** | Up to 30 Songs, in order     | **Playing Song**      | Pick the next Song during the set           |
-| **Song Library**    | Up to 240 Songs              | **Playing Song**      | Store Songs, or play one without a Setlist  |
-| **Playing Song**    | Up to 20 Song Presets        | — (sends the Preset)  | Play the Song's Presets                     |
-
-Two ways into **Playing Song**:
-
-- **With a Setlist:** **Setlist Library** → **Playing Setlist** →
-**Playing Song** — for gigs with a fixed order.
-- **Without a Setlist:** **Song Library** → **Playing Song** — for
-rehearsals or looser sets.
-
 *📝 **Note:** Nothing is copied. A Setlist points to Songs in the **Song
 Library**, and a Song points to Presets in the **Preset Library** — edit
 one and every Setlist or Song using it updates.*
@@ -969,35 +798,15 @@ of **1/3** ends, Graviton moves straight on to **2/3**.*
 
 ## Songs › Playing Song
 
-The main view while performing in **Song Mode**: the current Song's
-Presets, in the order you'll use them (intro → verse → chorus → solo).
-Every tile shows its **1–20** position in the Song (including empty
-**+** slots).
+The main performance view in **Song Mode**: up to **20** Song Presets in order (intro → verse → chorus → solo).
 
-- **Song Name** — tap to rename.
-- **Song Presets 1–20** — pick how they are arranged from **Song Options → Layout**:
-    - **Grid** / **List** — 2 pages of 10 (**Page 1 / 2** in the top-right slot; tap it to switch pages).
-    - **Stage List** — scrolling all song presets from top to bottom; the active Preset stays in the middle, with the previous and next Presets above and below it.
-- **Tile touches & indicators:**
-    - **Single touch** — opens **Preset Editor** (default), or sends when **Playing Song** in **[Settings › Gestures](#_settings_gestures)** is **Send** (in **Stage List**, tapping an inactive row always activates it and scrolls).
-    - **Double touch** — opens it in **Preset Editor** when single touch is **Send**.
-    - **Long touch** — Song Preset menu (**Edit**, **Rename**, **Change**, **Insert Before**, **Swap**, **Remove**, **Preset Tag**), or adds a Preset on an empty slot.
-    - **Toggle LED** — shows **On** / **Off** for **Toggle On** and
-    **Momentary On** Presets, or the current step for **Rotation On**.
-    - A **Stomp On** Preset doesn't move the highlight — stomping a
-    delay on top leaves the Song Preset you're on selected.
-- **Bottom bar** — shows your current position (**Song N / T** in a
-Setlist, skipping empty slots, or song number out of **240** in Song
-Library mode) with touch **<** / **>** controls for previous / next
-Song.
+- **Layouts** (**Song Options → Layout**): **Grid** / **List** (2 pages of 10), or **Stage List** (scrolling list with the active Preset centered; tapping an inactive row always activates and scrolls to it).
+- **Indicators:** **Toggle LED** shows **On** / **Off** or **Rotation** step; a **Stomp On** Preset fires without moving the active Song Preset highlight.
+- **Long touch** opens the Song Preset menu (**Edit**, **Rename**, **Change**, **Insert Before**, **Swap**, **Remove**, **Preset Tag**).
 
 ### Preset Tag
 
-Optional short labels (up to 8 characters — **Intro**, **Verse**, **Chorus**, **Bridge**, **Solo**) shown on **Playing Song** tiles (**Grid**, **List**, and **Stage List**) to mark song sections.
-
-- **Assign or create** — long-touch a Song Preset tile → **Preset Tag** (**127** shared tags across **11** pages). Tap an existing tag to assign it, or tap an empty **#N** slot to type a new one.
-- **Bottom bar** — **Rename** edits the active tag, **Clear** removes the tag from this Song Preset without deleting it from the pool, and **▲** / **▼** flip pages.
-- **Tap badge** — if a Preset also has a Per-Preset Tap Marker, triggering it briefly flashes the tap badge in place of the tag.
+Optional short labels (up to 8 characters — **Intro**, **Verse**, **Chorus**, **Bridge**, **Solo**) shown on **Playing Song** tiles (**Grid**, **List**, and **Stage List**). Up to **127** shared tags are stored in a common pool (**Clear** removes the tag from this slot without deleting it from the pool). If a Preset also has a Per-Preset Tap Marker, triggering it briefly flashes the tap badge in place of the tag.
 
 ### Song Options
 
@@ -1018,13 +827,7 @@ are supported.
 
 ## Songs › Playing Setlist
 
-The current Setlist, with its Songs in running order. Tap a Song to
-open it in **Playing Song**.
-
-- **Setlist Name** — tap to rename.
-- **Songs 1–30** (3 pages of 10):
-    - **Single touch** — opens the Song in **Playing Song** (default **Edit**), or loads it in place when **Song/Setlist Library** in **[Settings › Gestures](#_settings_gestures)** is **Select** (double touch to open).
-    - **Long touch** — Song menu (**Open**, **Rename**, **Change**, **Insert Before**, **Swap**, **Remove**).
+The current Setlist, holding up to **30 Songs** (3 pages of 10) in running order. Long-touch any slot to **Open**, **Rename**, **Change**, **Insert Before**, **Swap**, or **Remove** a Song.
 
 > Example: the encore isn't on the Setlist. Long-touch the last slot →
 > **Change Song** and pick it from the **Song Library**.
@@ -1041,27 +844,14 @@ Songs** (**At Song Ends**, **At Setlist Ends**).
 
 ## Songs › Song Library
 
-Where all your Songs are stored, across **24 Pages**.
-
-- **Song Name** — tap to rename.
-- **Page** — tap to switch Pages.
-- **Songs 1–240**:
-    - **Single touch** — opens the Song in **Playing Song** (default **Edit**), or loads it in place when **Song/Setlist Library** in **[Settings › Gestures](#_settings_gestures)** is **Select** (double touch to open).
-    - **Long touch** — Song menu (open, rename, copy, swap, delete).
+Stores all **240 Songs** across **24 Pages**.
 
 *📝 **Note:** To add a Song to a Setlist, open the Setlist in **Playing
 Setlist** and long-touch a slot.*
 
 ## Songs › Setlist Library
 
-Where all your Setlists are stored, across **12 Pages** — e.g. one for
-a club gig, one for a festival, one for an acoustic set.
-
-- **Setlist Name** — tap to rename.
-- **Page** — tap to switch Pages.
-- **Setlists 1–120**:
-    - **Single touch** — opens the Setlist in **Playing Setlist** (default **Edit**), or loads it in place when **Song/Setlist Library** in **[Settings › Gestures](#_settings_gestures)** is **Select** (double touch to open).
-    - **Long touch** — Setlist menu (open, rename, copy, swap, delete).
+Stores all **120 Setlists** across **12 Pages** — e.g. one for a club gig, one for a festival, one for an acoustic set.
 
 ## Control Views
 
@@ -1096,21 +886,13 @@ and per-controller Bank and Focus options.
 
 ### Per Button
 
-Long-touch any button block (or single-touch an empty `+` block) to open this menu.
+Long-touch any button block (or tap an empty `+` block) to open **Action Settings**:
 
-- **Single touch** on a Preset tile opens that Preset in **Preset Editor** by default (or sends it when **Control Screens** in [Settings › Gestures](#_settings_gestures) is set to **Send**, in which case **Double touch** opens **Preset Editor**).
-- **Single touch** on a non-preset Action tile triggers that Action.
-- **Long touch** on any tile opens **Action Settings** below.
-- **Multi-tap badge (`1 2 3 H D R`)** in the bottom-right corner shows which tap layers are assigned to that button, with the active layer highlighted in **light blue** (see [Multi-Tap](#_f4t7cu3un3w4)).
-
-| Tab                     | What it does                                                                                                                              |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| **Edit**                | Jump to **Preset Editor** for whatever Preset this tap recalls (gray if the tap isn’t a Preset).                                          |
-| **Main Actions**        | Pick what this tap *does* — recall a scene, step banks, open a screen, and so on.                           |
-| **Song Actions**        | Pick what this tap *does* — Song Presets, setlists, song jumps. Only available in **Song Mode**                   |
-| **Focus**               | Choose whether pressing this controller moves the **display** to that Control view, stays put, or needs a second press.                   |
-| **Navigate**            | Assign “menu cursor” moves for **Playing Song** / **Playing Setlist** (scroll and confirm without a switch per line).                     |
-| **Learn** / **Trigger** | **Learn** teaches an unknown Universal footswitch step. **Trigger** (MIDI In only) sets which incoming message fires this virtual button. |
+- **Edit** jumps to **Preset Editor** when the tap recalls a Preset (gray otherwise).
+- **Song Actions** is only available in **Song Mode**.
+- **Navigate** assigns menu cursor moves for **Playing Song** / **Playing Setlist** (scroll and confirm without a dedicated switch per line).
+- **Learn** teaches an unknown Universal footswitch step; **Trigger** (MIDI In only) sets which incoming MIDI message fires that virtual button.
+- The **Multi-tap badge (`1 2 3 H D R`)** in the bottom-right corner shows assigned tap layers, with the active layer in **light blue** (see [Multi-Tap](#_f4t7cu3un3w4)).
 
 #### Direct Messages (No Preset Needed)
 
@@ -1138,14 +920,6 @@ can set its channel, number, value, and options just like a step in
 > state, **Stomp** behavior, or per-Preset **MIDI Out** routing.
 
 ### Per Controller
-
-| Setting               | What it does                                                                                   |
-| --------------------- | ---------------------------------------------------------------------------------------------- |
-| **Global Bank**       | Shares one bank with other controllers set to **On**, or keeps a separate bank when **Off**.   |
-| **Bank Min / Bank Max** | Sets the range of Banks this controller can reach.                                            |
-| **Bank Wrap**         | Decides whether going past **Bank Max** / **Bank Min** jumps to the other end or stops.        |
-| **Focus**             | Decides whether the screen jumps to this controller's view when you press one of its buttons. |
-| **1st Tap Reset**     | Decides whether a button waiting on its **2nd** / **3rd Tap** goes back to **1st Tap** when you press another button. |
 
 #### Global Bank
 
@@ -1218,17 +992,7 @@ Set separately for each controller (the popup title is **Reset to 1st Tap**).
 
 ## Control › XY Controller
 
-The buttons of your paired **XY Controllers** — up to **10** (shared with
-**EC Controllers**), each with its own view.
-
-From the bottom menu:
-
-- **Controller** — switch between paired XY Controllers.
-- **Layout** — **XY** (arranged like the controller itself), **Grid**,
-or **List**.
-
-Buttons are programmed and set up like everywhere else — see
-[Control › Button Settings](#_control_button_settings).
+The buttons of your paired **XY Controllers** — up to **10** (shared with **EC Controllers**), each with its own view and **Layout** (**XY**, **Grid**, or **List**). Buttons use the same settings as everywhere else — see [Control › Button Settings](#_control_button_settings).
 
 ## Control › EC Controller
 
@@ -1287,35 +1051,14 @@ An **Encoder** message can control the message right after it:
 - **Action** (Bank/Preset ±, jumps, Song Preset select, setlist/song/live navigation)
 - **LFO** — responds to **Rate Nudge** and **Param Nudge**; each click moves the value by this Encoder's **Step** (other LFO operations are ignored on turn). See [Utilities › LFO](#_utilities_lfo).
 
-**Quick Start (Encoder Mode):**
-
-1. Go to **Home → Preset Editor** and tap **+** to add a message.
-2. Change its **Type** to **Encoder**. Leave **Encoder Channel** on **All** for now.
-3. Tap **+** again and add a **CC** message right after it.
-4. Turn a knob — the CC value changes on screen and is sent.
-
 ### EC knobs settings
 
-Each knob has three blocks: **<** (turn counterclockwise), **+**
-(push), and **>** (turn clockwise).
-
-**Long-touch < or >** to set up that knob:
+Each knob has three blocks: **<** (counterclockwise), **+** (push-button — programmed like any button in [Control › Button Settings](#_control_button_settings)), and **>** (clockwise). Long-touch **<** or **>** to set:
 
 - **Adjustment** — **Increase** or **Decrease**.
 - **Encoder Channel** — **All** (default) or **1–20**.
-- **Run the Encoder messages in the:**
-    - **Active Preset** — the knob controls whatever the current Preset
-    contains. E.g. reverb mix in Preset 1, gain in Preset 2.
-    - **Global Preset** — the knob always controls one chosen Preset,
-    whatever Preset is active. Good for fixed jobs like master volume.
-- **Sync** tab (**<** only) — by default **<** mirrors **>** in the
-opposite direction. You can assign it a different Action instead.
-
-**Long-touch +** to assign an Action, like any other button — see
-[Control › Button Settings](#_control_button_settings).
-
-To switch between ECs, press any button on the EC you want, or use
-**Controller** in the bottom menu.
+- **Active Preset** vs **Global Preset** — control whatever Preset is currently active (e.g. reverb mix in Preset 1, gain in Preset 2) or always control one fixed Preset (e.g. master volume).
+- **Sync** tab (**<** only) — by default **<** mirrors **>** in the opposite direction, or you can assign it an independent Action.
 
 ### Encoder message settings
 
@@ -1367,28 +1110,14 @@ footswitch for **Increase** and another for **Decrease**.
 
 ## Control › Footswitch Pedal
 
-Everything on the floor: the M2's built-in footswitches, paired
-**F6W** / **F10W** pedals, and third-party pedals plugged into the TRS
-jacks.
+Everything on the floor: the M2's built-in footswitches, paired **F6W** / **F10W** pedals, and third-party TRS pedals. Buttons use the same [Control › Button Settings](#_control_button_settings) as everywhere else (teach Universal pedals with **Learn**).
 
-From the bottom menu:
+**Layout / Wiring options** (depend on pedal type):
 
-- **Pedal** — switch between footswitch pedals (e.g. **M2**,
-**TRS 1 : 3-button**, **F10W : 1**).
-- **Layout** — depends on the pedal:
-    - 10- and 6-button pedals: **Grid** or **List**.
-    - **Universal** (resistor-ladder) pedals: pick any grid shape
-    (5x2, 3x2, 2x2, …) to match the pedal.
-    - **2-button** TRS pedals: **Swap L/R** to flip the left and right switches.
-    - **3-button** TRS pedals: **Wiring** lets you pick from six
-    button-order maps (**Tip/Both/Ring**, **Ring/Both/Tip**,
-    **Tip/Ring/Both**, **Both/Tip/Ring**, **Both/Ring/Tip**,
-    **Ring/Tip/Both**). Each name lists left / middle / right — switch
-    maps if your pedal's switches land on the wrong tiles.
-
-Buttons are programmed and set up like everywhere else — see
-[Control › Button Settings](#_control_button_settings). Universal
-pedals are taught with **Learn** (see **Universal Footswitch Learn**).
+- **10- and 6-button pedals:** **Grid** or **List**.
+- **Universal (resistor-ladder) pedals:** pick any grid shape (**5x2** down to **1x1**) to match the pedal.
+- **2-button TRS pedals:** **Swap L/R** flips the left and right switches.
+- **3-button TRS pedals:** **Wiring** offers six left / middle / right maps (**Tip/Both/Ring**, **Ring/Both/Tip**, **Tip/Ring/Both**, **Both/Tip/Ring**, **Both/Ring/Tip**, **Ring/Tip/Both**) if your pedal's switches land on the wrong tiles.
 
 ### Universal Footswitch Custom Layouts
 
@@ -1421,30 +1150,10 @@ method per jack, or switch deliberately with **Assign Expression** (below).*
 
 ### Assigning an Expression Preset
 
-**Control → Expression Pedal** shows one tile per TRS jack set to
-**Expression**. There are two ways to assign an Expression Preset to a
-jack — use whichever you prefer:
+Long-touch a jack's tile → **Change Preset** to pick an Expression Preset from [Home › Expression Library](#_home_expression_library). To switch a jack's Expression Preset automatically on recall, add an **Assign Expression** message to any normal Preset and pick the **TRS jack** (1–2 on M1, 1–4 on M2) and target Expression Preset.
 
-- **From the Editor:** tap the jack's tile to open its current
-Expression Preset in the **Expression Preset Editor**, then tap the
-number at the top right to open the **Expression Library** and
-pick a different one.
-- **Directly:** long-touch the jack's tile → **Change Preset** to go
-straight to the **Expression Library** and pick one.
-(**Edit Preset** in the same menu does the same as tapping the tile.)
-
-To change it automatically, add an **Assign Expression** message to a
-normal Preset. Pick the **TRS jack** (1–2 on M1, 1–4 on M2) and the
-Expression Preset. When that Preset is sent, the jack switches to the
-new Expression Preset.
-
-To edit or organize all 10 Expression Presets directly, see [Home › Expression Library](#_home_expression_library).
-
-*📝 **Note:** When opened from **Control → Expression Pedal**, the
-Editor and Library work on the pedal you opened them from. Moving a
-different pedal makes it the current one, and the screen follows. To
-pick a pedal on purpose, go back to **Control → Expression Pedal** and
-tap its tile.*
+*📝 **Note:** When opened from **Control → Expression Pedal**, moving a
+different expression pedal switches the editor to that pedal automatically.*
 
 Good to know:
 
@@ -1530,43 +1239,15 @@ tuner, and Morph right on Graviton's screen.
 
    **Channel**, and **Model** (**Profiler** or **Player**).
 
-### What you see on screen
-
-- **Top bar:** The current **Rig** name in white, with the **Performance**
-number and name in yellow above it. Tap the rig name to jump straight
-to any Performance (**1–125**). **Slot** at the top right shows which
-slot (**1–5**) is active inside that Performance.
-- **Effect tiles (10 blocks):** Top row = **Effect 1–4** plus **Amp**;
-bottom row = **Effect 5–8** plus **Cab**. Once linked, each tile shows
-the actual effect name from the Kemper (e.g. **Wah Wah**, **Comp**,
-**Single Delay**) or **Empty** if unused. Tap any tile to toggle that
-block on or off — the tile LED stays in sync with the Kemper.
-
-### Bottom bar
-
-| Button | What it does |
-| --- | --- |
-| **<** / **>** | Previous / next Performance |
-| **Tuner** | Open the Kemper tuner on screen. The note sits in the center; **<** = flat, **>** = sharp. Tap Back to close and exit tuner mode on the Kemper |
-| **Morph** | Toggle between the rig's two Morph states. The rig name turns blue while morphed |
-| **Options** | Open **Kemper Options** (**Link**, **Port**, **Channel**, **Model**) |
+- **Performance jump:** Tap the rig name in the top bar to jump straight to any Performance (**1–125**).
+- **Effect tiles:** Top row = **Effect 1–4** + **Amp**; bottom row = **Effect 5–8** + **Cab**. Tile LEDs stay in sync with the Kemper.
+- **Morph & Tuner:** **Morph** toggles the rig's two Morph states (rig name turns blue while morphed); **Tuner** opens the Kemper tuner (`<` = flat, `>` = sharp; closing exits tuner mode on the Kemper).
 
 *📝 **Note:** **Link** shows **(Linked)** when Graviton is talking to the
 Kemper or **(Offline)** if no response is heard. Changing **Port**,
 **Channel**, or **Model** restarts the link automatically.*
 
 ## Utilities Views
-
-The **Utilities** tab holds tools that run alongside your Presets and
-controllers:
-
-| View | Shows | Use it to… |
-| --- | --- | --- |
-| **LFO** | Ten global LFO engines | Sweep a CC, CC14, NRPN, or PC automatically |
-| **Tracking** | Live PC and CC values of your gear | Watch where your gear is set and tweak it on screen |
-| **MIDI Monitor** | Live log of incoming MIDI | Troubleshoot connections and verify messages |
-| **Backup** | 10 on-device backup slots | Save, load, rename, delete, or Wi-Fi Import / Export full rig backups |
-| **Remote Control** | Wi-Fi connection setup for browser control & editing | Edit and play Graviton wirelessly from a phone, tablet, or computer |
 
 ## Utilities › LFO
 
@@ -1576,71 +1257,33 @@ LFO engines** (**LFO 1**–**LFO 10**) that run independently of your
 Presets. After a power cycle, each engine returns exactly as you left
 it — including whether it was running.
 
-In the LFO library, each tile shows the engine's name and its current
-waveform (**Sine**, **Tri**, etc.) in yellow along the bottom. Tap a
-tile to open its editor, or long-touch for **Edit LFO**, **Rename LFO**,
-**Copy LFO**, **Swap LFO**, **Reset LFO**, and **Change Color**.
-
 ### The LFO editor
 
-The center shows a live animated waveform that scrolls as the engine
-runs and updates immediately as you tweak parameters. The blue LED at
-the top left — and any connected footswitch LEDs — can **Flash** on the
-beat, **Follow** the output level, or be turned **Off** (configurable
-via an **LFO** step's **LED Mode**). The status line below the wave
-tells you how the engine is timed (**Free-run (Hz)**, **Internal clock**, **Synced
-to external clock**, **Following external tempo**, **Waiting for
-external clock**, **Source lost**, **Held**, **Stopped - waiting for
-Start**, or **Off**).
+The blue LED at the top left — and any connected footswitch LEDs — can **Flash** on the beat, **Follow** the output level, or stay **Off** (set via an **LFO** step's **LED Mode**). The status line below the live waveform shows the timing state (**Free-run (Hz)**, **Internal clock**, **Synced to external clock**, **Following external tempo**, **Waiting for external clock**, **Source lost**, **Held**, **Stopped - waiting for Start**, or **Off**).
 
-| Bottom button | What it does |
-| --- | --- |
-| **▶** | Start or stop this LFO engine |
-| **Shape** | **Sine**, **Tri**, **Saw+**, **Saw-**, **Square**, **Rand**, or **S&H** |
-| **Rate** | Set speed — tap title-right to switch between **HZ MODE** and **SYNC MODE** |
-| **Depth** | Sweep amount (**0–100**). At **100**, the wave spans each target's full **Min** to **Max** |
-| **Mod** | Let another LFO modulate this one's Rate, Depth, Skew, Offset, or Pulse Width |
-| **Target** | Choose what MIDI messages this engine drives (up to **8** targets) |
-| **Options** | **Mode**, **Hold**, and clock-quantize behavior |
-
-- **HZ MODE (free-running):** Type any speed from **0.01** to **20.00 Hz**
-(use **.** for decimals). Try around **0.10 Hz** for a slow ambient
-swell, or **5 Hz** for a brisk tremolo.
-- **SYNC MODE (clock-locked):** Pick a musical division from **1/64** up
-to **32 bars**, then **Straight**, **Dotted**, or **Triplet** on the
-bottom bar. Follows Graviton's [Clock](#_home_clock) (Master, Slave,
-or Sync).
+- **Rate — HZ MODE vs. SYNC MODE** (switch at top right):
+    - **HZ MODE (free-running):** **0.01** to **20.00 Hz** (e.g. **0.10 Hz** for an ambient swell, **5 Hz** for tremolo).
+    - **SYNC MODE (clock-locked):** Musical divisions from **1/64** to **32 bars** (**Straight**, **Dotted**, or **Triplet**), following Graviton's [Clock](#_home_clock).
+- **Depth (`0–100`):** At **100**, the wave spans each target's full **Min** to **Max**.
 - **Options:**
-    - **Mode** — **Loop** repeats continuously; **Once** and **Env** run
-    a single cycle and stop.
-    - **Hold** — freeze the waveform at its current value (**On** /
-    **Off**).
-    - **Qnt Start** — wait for the next beat before starting.
-    - **Qnt Bar** — wait for the next bar before starting.
-    - **Hld Stop** — freeze the waveform when MIDI Stop arrives instead
-    of stopping cold.
+    - **Mode** — **Loop** repeats continuously; **Once** and **Env** run a single cycle and stop.
+    - **Hold** — freeze the waveform at its current value (**On** / **Off**).
+    - **Qnt Start** / **Qnt Bar** — wait for the next beat or bar before starting.
+    - **Hld Stop** — freeze the waveform when MIDI Stop arrives instead of stopping cold.
 
-- **Mod (Advanced):** Each engine has two modulation slots. Pick a
-**Type** (**Off**, **Rate**, **Depth**, **Skew**, **Offset**, or
-**PW**), a **Source** (another LFO), and an **Amount** (**−100** to
-**+100 %**). If an engine is modulating another LFO, those links are
-shown beneath the waveform.
+- **Mod (Advanced):** Two modulation slots per engine — pick a **Type** (**Off**, **Rate**, **Depth**, **Skew**, **Offset**, or **PW**), a **Source** (another LFO), and an **Amount** (**−100** to **+100 %**). Active cross-LFO links appear beneath the waveform.
 
 ### Targets (what the LFO controls)
 
-Tap **Target** to open the **8 target slots** for this engine. Tap an
-existing slot to edit it, or tap **+** to add a new one.
+Each engine drives up to **8 targets** (**CC**, **CC14**, **NRPN**, or **PC**):
 
 | Field | What you set |
 | --- | --- |
-| **Output** | Which MIDI ports receive this target (**Off** mutes it; tap ports to toggle) |
+| **Output** | Which MIDI ports receive this target (**Off** mutes it) |
 | **Type** | **CC**, **CC14**, **NRPN**, or **PC** |
 | **Channel** | MIDI channel **1–16** |
-| **Number** | CC **0–127**, CC14 **0–31**, NRPN **0–16383** (**PC** shows **−**, since the wave itself sets the program number) |
+| **Number** | CC **0–127**, CC14 **0–31**, NRPN **0–16383** (**PC** shows **−**, since the wave sets the program number) |
 | **Min** / **Max** | Sweep range (**0–127** for CC/PC; **0–16383** for CC14/NRPN). Invert them to sweep backward |
-
-To delete a target, tap **REMOVE** at the top right, then tap **CONFIRM**
-(tapping anywhere else cancels).
 
 New targets default to the **DIN** port. **MIDI Routing** and **Channel
 Filter** still apply, while the active Preset's per-Preset **MIDI Out**
@@ -1711,26 +1354,9 @@ second cable from the device's MIDI Out to Graviton's MIDI In.*
 
 ### How it works
 
-Open **Select a View** → **Utilities** → **Tracking**.
-
-1. **Set up a Tracking Preset.** Add the PC and CC messages you want to
-
-   watch — just like programming a normal Preset. You can have up to
-       **10 Tracking Presets**; tap the number at the top right (e.g.
-       **1 / 10**) to switch between them.
-2. **Graviton watches all MIDI traffic in both directions:**
-    - **Outgoing** — anything Graviton sends, from any source (an XY or
-    FxW button, an EC knob, a Preset, …).
-        - **Incoming** — anything the device sends back, whether you pressed
-        something on the device or it sends automatic status updates
-        (often called **MIDI Feedback** or **Status Updates** in the
-        device's manual).
-3. **When a message matches, the screen updates:**
-    - **PC** — same channel → the PC **number** is shown.
-        - **CC** — same channel **and** CC number → the CC **value** is shown.
-
-Each PC and CC in a Tracking Preset is also a **control**: touch it to
-change the value and send it straight to the device.
+1. **Set up a Tracking Preset** (up to **10**): add the **PC** and **CC** messages you want to watch, just like a normal Preset.
+2. **Graviton watches MIDI in both directions:** outgoing messages from Graviton and incoming feedback/status updates from your gear.
+3. **Matching tiles update live:** same-channel **PC** updates the program number; same-channel + same-CC **CC** updates the value. Each tile is also a live control — touch it to change and send the value immediately.
 
 ### Example
 
@@ -1777,24 +1403,11 @@ message.
 
 ## Utilities › Backup & Import Export
 
-Save all your data — **Presets**, **Songs**, **Setlists**,
-**Settings**, and more — into a **Backup**. You can keep up to 10
-**Backups** (e.g. one per rig) and switch between them.
+Save all your data — **Presets**, **Songs**, **Setlists**, **Settings**, and more — into up to **10 Backup slots** (e.g. one per rig) and switch between them in seconds.
 
-- **10 Backup Slots**:
-    - **Tap** a slot to select it (highlight).
-    - **Long-touch** a slot that already has data: a gray info line shows
-    **Device** (e.g. **Graviton M2**), **Software Version**, and **Size**,
-    then **Save**, **Load**, **Rename**, and **Delete**. In **Import
-    Export** mode (Safe Boot), long-touch may offer only **Import /
-    Export** on an empty slot; when the slot has data you still get the
-    same info line plus **Import / Export**.
-    - **Save** / **Load**: Save everything into a slot, or load a slot
-    back — switch between rigs in seconds. Loading from another Graviton
-    model (e.g. M1 onto M2) asks for an extra confirm; **all Graviton M2
-    units count as the same device** for backups.
-- **Auto Backup**: By default, Graviton automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** — without overwriting any other backup (if an **Auto Backup** slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). You can toggle this in **Settings → General → Reset → Auto Backup**.
-- **IMPORT / EXPORT** (top-right of **Backup**): Reboots into Wi-Fi Import / Export mode (connects to your saved Wi-Fi or scans for one; tap **CHANGE WI-FI** at the top right for **Saved Wi-Fi** or **Scan for Wi-Fi**). From your browser under **Utilities › Backup**, you can **Save**, **Load**, **Export (.bak)**, **Import (.bak)**, **Rename**, or **Delete** backup slots. Tap **Back** (**<**) on the instructions screen to exit back to normal mode and reopen **Select a View → Utilities**.
+- **Slot info & cross-model loading:** Long-touching a populated slot shows its **Device**, **Software Version**, and **Size** alongside **Save**, **Load**, **Rename**, and **Delete**. Loading a backup from a different Graviton model (e.g. M1 onto M2) asks for an extra confirmation; **all Graviton M2 units count as the same device**.
+- **Auto Backup:** By default, Graviton automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** — without overwriting any other backup (if an **Auto Backup** slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). Toggle in **Settings → General → Reset → Auto Backup**.
+- **IMPORT / EXPORT:** Reboots into Wi-Fi Import / Export mode so you can **Save**, **Load**, **Export (.bak)**, **Import (.bak)**, **Rename**, or **Delete** backup slots from a browser under **Utilities › Backup**.
 
 ## Utilities › Remote Control
 
@@ -1850,36 +1463,13 @@ Switching between **Router Wi-Fi** and **Direct Wi-Fi** restarts Graviton into t
 > works, but heavy Wi-Fi activity (loading the page or backups) may add
 > brief BLE latency.
 
-### Using the Pedal Display & Exiting Remote Control
+### Status Icons & Exiting
 
-You can use Graviton's touchscreen normally while **Remote Control** is
-connected:
-
-- Tap **Continue** on the **Remote Control** screen to close the
-  instructions and return to the pedal screen, or tap the **Back**
-  (**<**) arrow at the top left to open **Select a View** and jump to
-  any screen.
+Graviton's touchscreen stays fully usable while **Remote Control** is running. Reopen **Utilities → Remote Control** any time to check the address, switch Wi-Fi modes, or tap **Exit Remote** to restart into normal mode.
 
 > **Title bar status icons (Wi-Fi & Bluetooth):** While **Remote Control** is running, a **Wi-Fi** logo appears in the title bar — **gray** when waiting for a browser to connect, and **light blue** once a browser is connected. When a Bluetooth MIDI device is connected, a **light blue Bluetooth** logo appears next to it (before any wireless controller battery percentage).
-- To check the connection address again or switch Wi-Fi modes, open
-  **Select a View → Utilities → Remote Control**.
-- When you are done, tap **Exit Remote** on the **Remote Control**
-  screen — Graviton restarts back into normal mode and reopens **Select
-  a View → Utilities**.
 
 ## Settings
-
-System-wide configuration for hardware ports, wireless pairing, MIDI
-routing and filters, touch and tap gestures, Song Mode behavior, and the
-16-color palette.
-
-| Screen | What it covers |
-| --- | --- |
-| **General** | **Display**, **TRS**, **Pedals**, **USB** (page 1); **Bluetooth**, **Pairing**, **Reset**, **Update** (page 2) |
-| **MIDI** | Page 1: **MIDI Options** (**Message Delay**, **PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**). Page 2: **Port Routing** (**Out** / **In** / **Through** / **Clock**). Page 3: **Thru Filter**. Page 4: **Channel Filter** |
-| **Gestures** | **Touch** (library/control tap mode), **Double** (double-tap timing, delayed 1st tap, hide tile), and **Hold** (hold/repeat timing, hide tile) |
-| **Songs** | Song Mode behavior at the end of a Song or Setlist and Preset self-reset on Song change |
-| **Colors** | Customize the **16-color palette** (RGB/HSL sliders, Hex entry, and per-slot factory Reset) |
 
 ### General
 
@@ -2207,10 +1797,7 @@ Wi-Fi reception. Try a different power source.
 
 ### MIDI
 
-The title stays **MIDI** across all four pages. Tap the page label at
-the top right (**MIDI OPTIONS**, **PORT ROUTING**, **THRU FILTER**, or
-**CHANNEL FILTER**) to jump between them. Opening **MIDI** from **Select
-a View** always starts on page 1 (**MIDI Options**).
+**MIDI** spans four pages (**MIDI OPTIONS**, **PORT ROUTING**, **THRU FILTER**, and **CHANNEL FILTER** — switch from the top-right page label).
 
 #### MIDI Options
 
@@ -2334,32 +1921,12 @@ to block it.
 
 #### Channel Filter
 
-Page 4 of **MIDI** (title-right **CHANNEL FILTER**).
-Choose which **MIDI channels (1–16)** each port may send (**Out**) and
-forward (**Thru** — the same as **Through** on [Port
-Routing](#_midi_routing)).
+Choose which **MIDI channels (1–16)** each port may send (**Out**) and forward (**Thru** — the same as **Through** on [Port Routing](#_midi_routing)), using the same port columns as **Port Routing**. **ALL** (top right) allows every channel; **In** is controlled from **Port Routing**.
 
 > Example: your amp on TRS 1 listens on channel 1 and your delay on
 > TRS 2 on channel 2. Allow only channel 1 on TRS 1 and only channel 2
 > on TRS 2, so each Program Change reaches only the device it's meant
 > for.
-
-Each column is a port, or a group of jacks that share one filter,
-listed left to right:
-
-| Model  | Columns |
-| ------ | ------- |
-| **M1** | **TRS 1**, **TRS 2**, **TRS 3 / DIN**, **USB**, **BLE** |
-| **M2** | **TRS 1, 2 / DIN / 3.5mm**, **TRS 3**, **TRS 4**, **USB**, **BLE** |
-
-On the **M2**, TRS 1, TRS 2, the 5-pin jack, and the 3.5mm jack share
-one filter.
-
-Tap **Out** or **Thru** on a port, then tap channel numbers (**1–16**)
-to allow or block them. **ALL** (top-right) allows every channel.
-
-**In** isn't set here — incoming MIDI is controlled from **Port
-Routing**.
 
 ### Gestures
 
@@ -2464,12 +2031,7 @@ Each Song's own **Song BPM** and **Startup Preset**, plus the **Playing Song** *
 
 ### Colors
 
-Customize Graviton's **16-color palette** (slots **1–16**) under **Select a View → Settings → Colors**.
-
-- **Palette Grid (1–16):** Tap any swatch to edit that color slot.
-
-- **Color Editor (`Color 1`–`Color 16`):** Adjust **RGB** (**0–255**) or **HSL** (**H 0–359**, **S/L 0–100**) sliders, tap the **Hex (`#RRGGBB`)** code to enter a 6-digit hex color, or tap **Reset** to restore factory default.
-- **Saving & live update:** Changes preview on the background, update every Preset/Channel/tile using that slot, and save when you tap **Back** (**<**) (or immediately in **Remote Control**).
+Customize Graviton's **16-color palette** (**Color 1**–**Color 16**) using **RGB** (**0–255**), **HSL** (**H 0–359**, **S/L 0–100**), or **Hex (`#RRGGBB`)** entry, or tap **Reset** to restore a slot's factory default. Changes preview live, update every Preset/Channel/tile using that slot, and save when you exit (or immediately in **Remote Control**).
 
 ## Safe Mode / Boot Issue
 
@@ -2561,17 +2123,7 @@ or ⅛” sizes.
 
 ## Preset Messages
 
-Tap **Type** in **Preset Editor** → **Select a Type**. Use **Page** **1** /
-**2** in the title bar.
-
-| Page  | Tab                 | Choices on that tab                                                                                                             |
-| ----- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **1** | **MIDI**            | **CC**, **PC**, **CC** (category), **PC** (category), **Note** (category), **SysEx**                                            |
-| **1** | **More**            | **Clock** (category), **Song** (category), **Preset Chain** (category), **Special** (category), **Switch**, **Control Voltage** |
-| **1** | **EXP EC**          | **Expression** (category), **Toe/Heel** (category), **Assign Expression**, **Encoder**                                          |
-| **2** | **Bank**            | **Bank** + / **−**, **Preset** + / **−**, **Bank Jump**                                                                         |
-| **2** | **Song**            | **Song Preset** (category), **Setlist Library** (category), **Song Library** (category), **Song Jump**                          |
-| **2** | **Tap Marker View** | **Tap Marker**, **View Jump**                                                                                                   |
+Available message types under **Preset Editor → Select a Type** (**Page 1** and **Page 2**):
 
 ### Page 1 — MIDI, More, EXP EC
 
