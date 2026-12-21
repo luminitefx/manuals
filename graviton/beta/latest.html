@@ -764,7 +764,7 @@ a {
 <li><a href="#_j701s11iqgx8">Footswitch Pedal</a></li>
 <li><a href="#_ikk1piy6wlsp">Expression Pedal</a></li>
 <li><a href="#_6863i4lrnsw6">MIDI In</a></li>
-<li><a href="#_control_kemper">Kemper</a></li>
+<li><a href="#_control_modeler">Modeler (Kemper, Fractal, Nano Cortex)</a></li>
 </ul>
 </li>
 <li><a href="#_utilities_views">Utilities Views</a><ul>
@@ -1158,7 +1158,7 @@ edit Presets in <strong>Home → Preset Editor</strong> — see
 </tr>
 <tr>
 <td><strong>Control</strong></td>
-<td>Program and play with buttons, pedals, knobs, MIDI In, and Kemper Link.</td>
+<td>Program and play with buttons, pedals, knobs, MIDI In, and Modeler control (Kemper, Fractal, Nano Cortex).</td>
 </tr>
 <tr>
 <td><strong>Utilities</strong></td>
@@ -1260,6 +1260,12 @@ Mode</em><em> and </em><em>Song Mode</em><em>, so each mode can be set up its ow
 <h3>Editing a Message</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_home-preset-editor-step.png"></p>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-select-type-main.png"></p>
+<ul>
+<li><strong>Built-in MIDI Gear Catalog (Gear tab):</strong> Pick your gear directly by <strong>Brand</strong>, <strong>Model</strong>, and <strong>Command</strong> without looking up MIDI CC/PC charts — over <strong>30,000 commands</strong> across <strong>185 brands</strong> and <strong>855 models</strong> (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more). Use <strong>Browse &gt;</strong> with the <strong>A–Z</strong> jump bar, or <strong>Search &gt;</strong> to find a brand or model by name.</li>
+</ul>
+<p><img class="ui-shot" alt="" src="assets/ui_popup-select-type-gear.png"></p>
+<p><img class="ui-shot" alt="" src="assets/ui_popup-select-brand.png"></p>
+<p><img class="ui-shot" alt="" src="assets/ui_home-preset-editor-step-gear.png"></p>
 <ul>
 <li><strong>Labels (List picker):</strong> For <strong>CC</strong>, <strong>PC</strong>, <strong>Counter CC/PC</strong>, and <strong>Note</strong>, switch to <strong>List</strong> (top right) to attach up to <strong>255</strong> custom labels, filter with <strong>Labels Only</strong>, or <strong>Swap Labels</strong> between MIDI channels.</li>
 </ul>
@@ -1531,7 +1537,7 @@ pulse <strong>Continuously</strong>.</li>
 <p>Use it two ways:</p>
 <ul>
 <li><strong>Button Action</strong> — <strong>Control → any controller → Assign Action → Main Actions → Clock → Clock Scale</strong>.</li>
-<li><strong>Preset message</strong> — <strong>Preset Editor → Select a Type → More → Clock → Clock Scale</strong> to switch tempo automatically when a Preset recalls.</li>
+<li><strong>Preset message</strong> — <strong>Preset Editor → Select a Type → Clock → Clock Scale</strong> to switch tempo automatically when a Preset recalls.</li>
 </ul>
 <table>
 <thead>
@@ -1795,8 +1801,7 @@ Buttons</a>).</li>
 <li><strong>Knobs</strong> — assign Actions or messages directly (Easy mode), or drive <strong>Encoder</strong> messages inside a Preset (Advanced mode). Pushing a knob works like a button and sends an Action.</li>
 <li><strong>Expression messages</strong> — sent as you sweep a pedal.</li>
 </ul>
-<p><strong>Kemper</strong> on the same tab is a dedicated two-way home screen for a
-Kemper Profiler or Kemper Player — see <a href="#_control_kemper">Control › Kemper</a>.</p>
+<p><strong>Modeler</strong> on the same tab opens the dedicated <strong>Modeler</strong> control screen for <strong>Kemper</strong>, <strong>Fractal Audio</strong>, or <strong>Neural DSP Nano Cortex</strong> — see <a href="#_control_modeler">Control › Modeler</a>.</p>
 <p><em>📝 </em><em>Note:</em><em> Buttons work the same in every view — the same Actions,
 Multi-Tap, and settings. See <a href="#_control_button_settings">Control › Button Settings</a>
 below; learn them once, use them everywhere.</em></p>
@@ -2243,23 +2248,24 @@ Value fires the Action, and the <strong>number received</strong> picks the targe
 </table>
 <p>Use <strong>Offset</strong> to fix off-by-one numbering between devices — e.g. if
 receiving 10 recalls Preset 11, set <strong>Offset</strong> to <strong>−1</strong>.</p>
-<h2 id="_control_kemper">Control › Kemper</h2>
+<h2 id="_control_modeler">Control › Modeler</h2>
+<p>Dedicated control screens for <strong>Kemper</strong> (Profiler / Player), <strong>Fractal Audio</strong> (Axe-Fx III / FM3 / FM9), and <strong>Neural DSP Nano Cortex</strong> (NanOS 2.1+). Tap the modeler name in the bottom-left corner (<strong>Kemper</strong>, <strong>Fractal</strong>, or <strong>Nano</strong>) at any time to switch between them via the <strong>Modeler</strong> picker — Graviton remembers your active modeler.</p>
+<h3 id="_control_kemper">Kemper (Profiler / Player)</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_control-kemper.png"></p>
 <p>Control a <strong>Kemper Profiler</strong> (Head, Rack, or Stage) or <strong>Kemper Player</strong>
 with live two-way feedback — rig names, effect names, bypass LEDs,
 tuner, and Morph right on Graviton's screen.</p>
-<h3>Before you start</h3>
 <ol>
-<li>Put your Kemper in <strong>Performance</strong> mode (Graviton does not read Browse</li>
+<li>Put your Kemper in <strong>Performance</strong> mode (Graviton does not read Browse
+   mode; Performance up/down buttons step the rig list if Browse is on).</li>
+<li>Connect MIDI <strong>both ways</strong> on the port you want to use (<strong>USB</strong>,
+   <strong>DIN</strong>, or <strong>BLE</strong>) and make sure both <strong>In</strong> and <strong>Out</strong> are enabled
+   for that port in <a href="#_midi_routing">MIDI Routing</a>.</li>
+<li>Tap <strong>Options</strong> → turn <strong>Link</strong> <strong>On</strong>, and match <strong>Port</strong>,
+   <strong>Channel</strong>, and <strong>Model</strong> (<strong>Profiler</strong> or <strong>Player</strong>). Set <strong>DLY/REV Tails</strong> to <strong>Keep</strong> or <strong>Cut</strong> to control delay and reverb spillover behavior.</li>
 </ol>
-<p>mode; Performance up/down buttons step the rig list if Browse is on).
-2. Connect MIDI <strong>both ways</strong> on the port you want to use (<strong>USB</strong>,</p>
-<p><strong>DIN</strong>, or <strong>BLE</strong>) and make sure both <strong>In</strong> and <strong>Out</strong> are enabled
-       for that port in <a href="#_midi_routing">MIDI Routing</a>.
-3. Tap <strong>Options</strong> → turn <strong>Link</strong> <strong>On</strong>, and match <strong>Port</strong>,</p>
-<p><strong>Channel</strong>, and <strong>Model</strong> (<strong>Profiler</strong> or <strong>Player</strong>).</p>
 <ul>
-<li><strong>Performance jump:</strong> Tap the rig name in the top bar to jump straight to any Performance (<strong>1–125</strong>).</li>
+<li><strong>Performance &amp; Slot:</strong> Tap the rig name in the top bar to jump straight to any Performance (<strong>1–125</strong>), or tap the slot badge on the top right to pick Slots <strong>1–5</strong>.</li>
 <li><strong>Effect tiles:</strong> Top row = <strong>Effect 1–4</strong> + <strong>Amp</strong>; bottom row = <strong>Effect 5–8</strong> + <strong>Cab</strong>. Tile LEDs stay in sync with the Kemper.</li>
 <li><strong>Morph &amp; Tuner:</strong> <strong>Morph</strong> toggles the rig's two Morph states (rig name turns blue while morphed); <strong>Tuner</strong> opens the Kemper tuner (<code>&lt;</code> = flat, <code>&gt;</code> = sharp; closing exits tuner mode on the Kemper).</li>
 </ul>
@@ -2268,6 +2274,27 @@ tuner, and Morph right on Graviton's screen.</p>
 <p><em>📝 </em><em>Note:</em><em> </em><em>Link</em><em> shows </em><em>(Linked)</em><em> when Graviton is talking to the
 Kemper or </em><em>(Offline)</em><em> if no response is heard. Changing </em><em>Port</em><em>,
 </em><em>Channel</em><em>, or </em><em>Model</em><em> restarts the link automatically.</em></p>
+<h3 id="_control_fractal">Fractal Audio (Axe-Fx III / FM3 / FM9)</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_control-fractal.png"></p>
+<p>Control a <strong>Fractal Audio Axe-Fx III</strong>, <strong>FM3</strong>, or <strong>FM9</strong> with live two-way feedback — preset and scene names, effect block states and channels, tap tempo, and tuner right on Graviton's screen.</p>
+<ol>
+<li>Connect MIDI <strong>both ways</strong> on the port you want to use (<strong>USB</strong>, <strong>DIN</strong>, or <strong>BLE</strong>) and enable both <strong>In</strong> and <strong>Out</strong> for that port in <a href="#_midi_routing">MIDI Routing</a>.</li>
+<li>Tap <strong>Options</strong> → turn <strong>Link</strong> <strong>On</strong>, and match <strong>Port</strong>, <strong>Channel</strong>, and <strong>Model</strong> (<strong>Axe-Fx III</strong>, <strong>FM3</strong>, or <strong>FM9</strong>).</li>
+</ol>
+<ul>
+<li><strong>Preset &amp; Scene:</strong> Tap the preset name in the top bar to jump to any Preset (<strong>0–1023</strong>), tap the scene badge on the top right to pick Scenes <strong>1–8</strong>, or use <strong><code>&lt;</code> / <code>&gt;</code></strong> in the bottom bar to step through Scenes.</li>
+<li><strong>Effect tiles:</strong> Up to 10 effect blocks are synced live. <strong>Tap</strong> a tile to toggle bypass; <strong>long-touch</strong> a tile to cycle its channel (<strong>A → B → C → D</strong>).</li>
+<li><strong>Tuner &amp; Tap:</strong> <strong>Tuner</strong> opens the live Fractal tuner (<code>&lt;</code> = flat, <code>&gt;</code> = sharp; closing exits tuner mode on the Fractal); <strong>Tap</strong> sends Fractal tap tempo.</li>
+</ul>
+<p><img class="ui-shot" alt="" src="assets/ui_popup-fractal-options.png"></p>
+<h3 id="_control_nano_cortex">Neural DSP Nano Cortex (NanOS 2.1+)</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_control-nano-cortex.png"></p>
+<p>Control a <strong>Neural DSP Nano Cortex</strong> (running <strong>NanOS 2.1+</strong>) over MIDI — toggle all 8 signal-chain blocks, step or jump across all 64 presets, tap tempo, and open the tuner.</p>
+<ul>
+<li><strong>Setup:</strong> Tap <strong>Options</strong> to match your Nano Cortex's <strong>MIDI Channel</strong> (1–16). Because Nano Cortex MIDI is one-way (TX-only), use <strong>Block Mirror → Reset</strong> in <strong>Options</strong> if on-screen block LEDs ever get out of sync with the pedal.</li>
+<li><strong>Presets:</strong> Use <strong><code>&lt;</code> / <code>&gt;</code></strong> in the bottom bar to step Presets, or tap the preset name in the top bar to jump straight to any Preset (<strong>1–64</strong>).</li>
+<li><strong>Block tiles:</strong> 8 tiles control <strong>Gate</strong>, <strong>Capture</strong>, <strong>Cab / IR</strong>, <strong>Pre FX 1–2</strong>, and <strong>Post FX 1–3</strong>, with <strong>Tuner</strong> and <strong>Tap</strong> in the bottom bar.</li>
+</ul>
 <h2 id="_utilities_views">Utilities Views</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_select-a-view-utilities.png"></p>
 <table>
@@ -2398,11 +2425,11 @@ time with the song — and keeps going even when you switch Presets.</p>
 Stop</strong> — <strong>Off</strong> / <strong>On</strong> / <strong>Toggle</strong>)</li>
 </ul>
 <h4>Inside a Preset</h4>
-<p>In <strong>Preset Editor</strong>, <strong>Select a Type</strong> → <strong>More</strong> → <strong>Special</strong> → <strong>LFO</strong>
+<p>In <strong>Preset Editor</strong>, <strong>Select a Type</strong> → <strong>Mod</strong> → <strong>LFO</strong>
 (same operations). Great for starting a chorus LFO automatically when you
 recall a clean Preset.</p>
 <h4>Expression pedal</h4>
-<p><strong>Select a Type</strong> → <strong>EXP EC</strong> → <strong>Expression</strong> → <strong>Expression LFO</strong>. Pick
+<p><strong>Select a Type</strong> → <strong>EXP</strong> → <strong>Expression &gt;</strong> → <strong>Expression LFO</strong>. Pick
 the engine and <strong>Parameter</strong> (<strong>Rate Hz</strong>, <strong>Rate Div</strong>, <strong>Depth</strong>,
 <strong>Offset</strong>, <strong>PW</strong>, or <strong>Skew</strong>), then set <strong>Heel</strong> and <strong>Toe</strong> (reverse
 them to invert). On a Bank Preset, also pick which <strong>TRS</strong> jack owns the
@@ -2524,8 +2551,8 @@ different screen at the same time. For example, you can:</p>
 to replace the oldest connected browser session.</p>
 <h3>Staying in sync</h3>
 <p>Your rig stays live while <strong>Remote Control</strong> is open. When you change a
-Bank, Preset, Song, or Clock tempo on the pedal or any connected browser,
-the others update to match. Edits sync live and save automatically.</p>
+Bank, Preset, Song, Modeler state, or Clock tempo on the pedal or any connected browser,
+the others update to match — including live <strong>BPM / Clock</strong> and <strong>LFO</strong> visual sync. Edits sync live and save automatically, and <strong>Search Gear</strong> is built directly into the popup title bar for fast keyboard search from a browser.</p>
 <p>If the browser loses connection with the pedal, the blue <strong>Wi-Fi</strong> logo
 in the browser's title bar turns gray and pulses until the connection is
 restored.</p>
@@ -3255,7 +3282,7 @@ failing and Safe Mode doesn't fix it.</p>
 <td>Change <strong>PC Offset</strong> between <strong><code>0 - 127</code></strong> and <strong><code>1 - 128</code></strong> in <strong>Settings › MIDI › MIDI Options</strong>. (For Relative MIDI In triggers, adjust <strong>Offset</strong>.)</td>
 </tr>
 <tr>
-<td><strong>MIDI In, Tracking, or Kemper Link not receiving</strong></td>
+<td><strong>MIDI In, Tracking, or Modeler Link not receiving</strong></td>
 <td>Enable <strong>In</strong> for that port (<strong>DIN</strong>, <strong>USB</strong>, or <strong>BLE</strong>) in <strong>Settings › MIDI › Port Routing</strong>; on <strong>M2</strong>, use either 5-pin <strong>or</strong> 3.5mm MIDI In (not both). Check incoming messages in <strong>Utilities › MIDI Monitor</strong>.</td>
 </tr>
 <tr>
@@ -3338,37 +3365,62 @@ or ⅛” sizes.</li>
 <tbody>
 <tr>
 <td><strong>1</strong></td>
+<td><strong>Gear</strong></td>
+<td><strong>Browse &gt;</strong>, <strong>Search &gt;</strong> (185 brands, 855 models, 30,000+ ready-made commands)</td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
 <td><strong>MIDI</strong></td>
-<td><strong>CC</strong>, <strong>PC</strong>, <strong>CC</strong> (category), <strong>PC</strong> (category), <strong>Note</strong> (category), <strong>SysEx</strong></td>
+<td><strong>CC</strong>, <strong>PC</strong>, <strong>CC &gt;</strong> (Counter CC), <strong>PC &gt;</strong> (Counter PC), <strong>Note &gt;</strong> (category), <strong>SysEx</strong></td>
 </tr>
 <tr>
 <td><strong>1</strong></td>
-<td><strong>More</strong></td>
-<td><strong>Clock</strong> (category), <strong>Song</strong> (category), <strong>Preset Chain</strong> (category), <strong>Special</strong> (category), <strong>Switch</strong>, <strong>Control Voltage</strong></td>
+<td><strong>EXP</strong></td>
+<td><strong>Expression &gt;</strong> (category), <strong>Toe/Heel &gt;</strong> (category), <strong>Assign Expression</strong></td>
 </tr>
 <tr>
 <td><strong>1</strong></td>
-<td><strong>EXP EC</strong></td>
-<td><strong>Expression</strong> (category), <strong>Toe/Heel</strong> (category), <strong>Assign Expression</strong>, <strong>Encoder</strong></td>
+<td><strong>Mod</strong></td>
+<td><strong>LFO</strong>, <strong>Encoder</strong></td>
+</tr>
+<tr>
+<td><strong>1</strong></td>
+<td><strong>Clock</strong></td>
+<td><strong>MIDI Clock</strong>, <strong>Tap Tempo</strong>, <strong>BPM +/-</strong>, <strong>Clock Scale</strong>, <strong>Analog Clock</strong>, <strong>More &gt;</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Outputs</strong></td>
+<td><strong>Switch</strong>, <strong>Control Voltage</strong>, <strong>Keystroke</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Flow</strong></td>
+<td><strong>Preset Chain</strong>, <strong>A/B</strong>, <strong>Pause</strong>, <strong>View Jump</strong></td>
+</tr>
+<tr>
+<td><strong>2</strong></td>
+<td><strong>Tap</strong></td>
+<td><strong>2nd Tap</strong>, <strong>3rd Tap</strong>, <strong>Hold</strong>, <strong>Double Tap</strong>, <strong>Release</strong></td>
 </tr>
 <tr>
 <td><strong>2</strong></td>
 <td><strong>Bank</strong></td>
-<td><strong>Bank</strong> + / <strong>−</strong>, <strong>Preset</strong> + / <strong>−</strong>, <strong>Bank Jump</strong></td>
+<td><strong>Bank −</strong>, <strong>Bank +</strong>, <strong>Preset −</strong>, <strong>Preset +</strong>, <strong>Bank Jump</strong></td>
 </tr>
 <tr>
 <td><strong>2</strong></td>
 <td><strong>Song</strong></td>
-<td><strong>Song Preset</strong> (category), <strong>Setlist Library</strong> (category), <strong>Song Library</strong> (category), <strong>Song Jump</strong></td>
-</tr>
-<tr>
-<td><strong>2</strong></td>
-<td><strong>Tap Marker View</strong></td>
-<td><strong>Tap Marker</strong>, <strong>View Jump</strong></td>
+<td><strong>Song Preset &gt;</strong>, <strong>Setlist Library &gt;</strong>, <strong>Song Library &gt;</strong>, <strong>Song Jump</strong></td>
 </tr>
 </tbody>
 </table>
-<h3>Page 1 — MIDI, More, EXP EC</h3>
+<h3>Page 1 — Gear, MIDI, EXP, Mod, Clock</h3>
+<h4>Gear (tab)</h4>
+<ul>
+<li><strong>Browse &gt;</strong>: Pick a brand (with <strong>A–Z</strong> quick jump), model, and ready-made command from the built-in <strong>MIDI Gear Catalog</strong> (185 brands, 855 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, Line 6, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, and switchers).</li>
+<li><strong>Search &gt;</strong>: Type part of a brand or model name to jump straight to its commands.</li>
+</ul>
 <h4>MIDI (tab)</h4>
 <ul>
 <li><strong>CC</strong>: Send a <strong>Control Change</strong>.</li>
@@ -3417,30 +3469,66 @@ don’t change it.</li>
 <li><strong>Pitch Bend</strong>: Pitch-bend message.</li>
 <li><strong>Poly Aftertouch</strong> / <strong>Channel Aftertouch</strong>: Aftertouch messages.</li>
 </ul>
-<h4>More (tab)</h4>
-<h5>Clock (MIDI Clock Type)</h5>
+<h4>EXP (tab)</h4>
+<h5>Expression (Expression Type)</h5>
+<ul>
+<li><strong>Expression CC</strong>: CC follows pedal position while moving (<strong>Min</strong>–<strong>Max</strong>; swap to invert).</li>
+<li><strong>Expression Clock</strong>: <strong>MIDI Clock</strong> BPM follows pedal position (<strong>Min</strong>–<strong>Max</strong> BPM).</li>
+<li><strong>Expression CV</strong>: CV output follows pedal position (<strong>Jack</strong>, voltage <strong>Range</strong>, and <strong>Min</strong>–<strong>Max</strong> %).</li>
+<li><strong>Expression Pitch Bend</strong>: Pitch bend follows pedal position (<strong>Min</strong>–<strong>Max</strong>).</li>
+<li><strong>Expression LFO</strong>: Heel-to-toe sweeps one LFO parameter
+(<strong>Rate Hz</strong>, <strong>Rate Div</strong>, <strong>Depth</strong>, <strong>Offset</strong>, <strong>PW</strong>, or
+<strong>Skew</strong>) without saving over the engine. See <a href="#_utilities_lfo">Utilities ›
+LFO</a>.</li>
+</ul>
+<h5>Toe/Heel (Toe / Heel Type)</h5>
+<ul>
+<li><strong>Toe Down CC</strong> / <strong>Heel Down CC</strong>: One-shot CC at full toe or heel.</li>
+<li><strong>Toe Down PC</strong> / <strong>Heel Down PC</strong>: One-shot PC at full toe or heel.</li>
+<li><strong>Toe Down Preset</strong> / <strong>Heel Down Preset</strong>: Fire a <strong>Preset</strong> at full toe
+or heel.</li>
+</ul>
+<h5>Assign Expression</h5>
+<ul>
+<li><strong>Assign Expression</strong>: Attach an <strong>Expression Preset</strong> to a <strong>TRS</strong>
+expression jack.</li>
+</ul>
+<h4>Mod (tab)</h4>
+<ul>
+<li><strong>LFO</strong>: Start, stop, or edit a global LFO engine from this
+Preset. Same operations as a button <strong>LFO</strong> action. See <a href="#_utilities_lfo">Utilities ›
+LFO</a>.</li>
+<li><strong>Encoder</strong>: Used internally for <strong>EC</strong> encoder input (see <strong>Encoder</strong>).</li>
+</ul>
+<h4>Clock (tab)</h4>
 <ul>
 <li><strong>MIDI Clock</strong>: Start or set Clock at a BPM (<strong>Settings › MIDI › Port Routing › Clock</strong>);
 overrides <strong>global BPM</strong> when this Preset runs.</li>
-<li><strong>BPM</strong> +: Nudge <strong>global BPM</strong> up by the configured step.</li>
-<li><strong>BPM</strong> −: Nudge <strong>global BPM</strong> down.</li>
-<li><strong>Start Stop Continue</strong>: MIDI transport Start / Stop / Continue (not
-the continuous MIDI Clock tick stream).</li>
 <li><strong>Tap Tempo</strong>: Set <strong>global BPM</strong> from taps; <strong>Clock Duration</strong>
 <strong>Continuous</strong> or <strong>1–11</strong> s.</li>
-<li><strong>Analog Clock</strong>: Tap-tempo pulses at a BPM (<strong>General › TRS</strong> → <strong>Switch
-Out</strong>; <strong>Analog Tap Clock Cycle</strong> in <strong>Clock Options → General</strong>).</li>
+<li><strong>BPM +/-</strong>: Nudge <strong>global BPM</strong> up or down by the configured step.</li>
 <li><strong>Clock Scale</strong>: Halve or double tempo. Tap <strong>Scale</strong> to choose <strong>Half
 Toggle</strong>, <strong>Double Toggle</strong>, <strong>Half (/2)</strong>, <strong>Normal (x1)</strong>, or <strong>Double
 (x2)</strong>. Works in Master, Slave, Sync, or Auto; clamped to 40–300 BPM. See
 <a href="#_clock_scale">Clock Scale</a>.</li>
-</ul>
-<h5>Song (MIDI Song Type)</h5>
-<ul>
+<li><strong>Analog Clock</strong>: Tap-tempo pulses at a BPM (<strong>General › TRS</strong> → <strong>Switch
+Out</strong>; <strong>Analog Tap Clock Cycle</strong> in <strong>Clock Options → General</strong>).</li>
+<li><strong>More &gt;</strong> (<strong>More Clock</strong>):<ul>
+<li><strong>Start Stop Continue</strong>: MIDI transport Start / Stop / Continue (not
+the continuous MIDI Clock tick stream).</li>
 <li><strong>Song Select</strong>: Standard MIDI Song Select (not Graviton <strong>Songs</strong>).</li>
-<li><strong>Song Position Pointer</strong>: Standard MIDI SPP.</li>
+<li><strong>Song Position</strong>: Standard MIDI Song Position Pointer (SPP).</li>
 </ul>
-<h5>Preset Chain</h5>
+</li>
+</ul>
+<h3>Page 2 — Outputs, Flow, Tap, Bank, Song</h3>
+<h4>Outputs (tab)</h4>
+<ul>
+<li><strong>Switch</strong>: Set relay / TRS switch state (<strong>M2</strong> or <strong>RV Adapter</strong>).</li>
+<li><strong>Control Voltage</strong>: Output a CV level (<strong>M2</strong> CV or <strong>RV Adapter</strong>).</li>
+<li><strong>Keystroke</strong>: Send a USB keyboard key press (<strong>Settings › General › USB › Keyboard On</strong>).</li>
+</ul>
+<h4>Flow (tab)</h4>
 <ul>
 <li><strong>Preset Chain</strong>: Run another library Preset when this message plays.</li>
 </ul>
@@ -3475,47 +3563,15 @@ Toggle</strong>, <strong>Double Toggle</strong>, <strong>Half (/2)</strong>, <st
 </tbody>
 </table>
 <ul>
-<li><strong>Set Toggle</strong>: <strong>On</strong>, <strong>Off</strong>, or <strong>Flip</strong> another Preset’s toggle state
-(no messages sent).</li>
-</ul>
-<h5>Special, Switch &amp; Control Voltage</h5>
-<ul>
-<li><strong>Keystroke</strong>: Send a USB keyboard key press (<strong>Settings › General › USB › Keyboard On</strong>).</li>
-<li><strong>Pause</strong>: Wait <strong>0–382 ms</strong> before the next line (default <strong>30</strong>).</li>
 <li><strong>A/B</strong>: Messages before <strong>A/B</strong> = <strong>On</strong>; after = <strong>Off</strong> (<strong>Toggle Mode</strong>
 / <strong>Momentary</strong>).</li>
-<li><strong>LFO</strong>: Start, stop, or edit a global LFO engine from this
-Preset. Same operations as a button <strong>LFO</strong> action. See <a href="#_utilities_lfo">Utilities ›
-LFO</a>.</li>
-<li><strong>Switch</strong>: Set relay / TRS switch state (<strong>M2</strong> or <strong>RV Adapter</strong>).</li>
-<li><strong>Control Voltage</strong>: Output a CV level (<strong>M2</strong> CV or <strong>RV Adapter</strong>).</li>
+<li><strong>Pause</strong>: Wait <strong>0–382 ms</strong> before the next line (default <strong>30</strong>).</li>
+<li><strong>View Jump</strong>: Switch to a chosen screen when the Preset runs.</li>
 </ul>
-<h4>EXP EC (tab)</h4>
-<h5>Expression (Expression Type)</h5>
+<h4>Tap (tab)</h4>
 <ul>
-<li><strong>Expression CC</strong>: CC follows pedal position while moving (<strong>Min</strong>–<strong>Max</strong>; swap to invert).</li>
-<li><strong>Expression Clock</strong>: <strong>MIDI Clock</strong> BPM follows pedal position (<strong>Min</strong>–<strong>Max</strong> BPM).</li>
-<li><strong>Expression CV</strong>: CV output follows pedal position (<strong>Jack</strong>, voltage <strong>Range</strong>, and <strong>Min</strong>–<strong>Max</strong> %).</li>
-<li><strong>Expression Pitch Bend</strong>: Pitch bend follows pedal position (<strong>Min</strong>–<strong>Max</strong>).</li>
-<li><strong>Expression LFO</strong>: Heel-to-toe sweeps one LFO parameter
-(<strong>Rate Hz</strong>, <strong>Rate Div</strong>, <strong>Depth</strong>, <strong>Offset</strong>, <strong>PW</strong>, or
-<strong>Skew</strong>) without saving over the engine. See <a href="#_utilities_lfo">Utilities ›
-LFO</a>.</li>
+<li><strong>2nd Tap</strong>, <strong>3rd Tap</strong>, <strong>Hold</strong>, <strong>Double Tap</strong>, <strong>Release</strong> (Tap Markers): Start sending from this line for the matching tap type (see <a href="#_f4t7cu3un3w4">Multi-Tap</a>).</li>
 </ul>
-<h5>Toe/Heel (Toe / Heel Type)</h5>
-<ul>
-<li><strong>Toe Down CC</strong> / <strong>Heel Down CC</strong>: One-shot CC at full toe or heel.</li>
-<li><strong>Toe Down PC</strong> / <strong>Heel Down PC</strong>: One-shot PC at full toe or heel.</li>
-<li><strong>Toe Down Preset</strong> / <strong>Heel Down Preset</strong>: Fire a <strong>Preset</strong> at full toe
-or heel.</li>
-</ul>
-<h5>Assign Expression &amp; Encoder</h5>
-<ul>
-<li><strong>Assign Expression</strong>: Attach an <strong>Expression Preset</strong> to a <strong>TRS</strong>
-expression jack.</li>
-<li><strong>Encoder</strong>: Used internally for <strong>EC</strong> encoder input (see <strong>Encoder</strong>).</li>
-</ul>
-<h3>Page 2 — Bank, Song, Tap Marker View</h3>
 <h4>Bank (tab)</h4>
 <ul>
 <li><strong>Bank</strong> +: Go to the next bank.</li>
@@ -3526,15 +3582,13 @@ expression jack.</li>
 </ul>
 <h4>Song (tab)</h4>
 <ul>
-<li><strong>Song Preset</strong> (category):<ul>
-<li><strong>←</strong> <strong>→</strong> <strong>↑</strong> <strong>↓</strong>: Move the active Song Preset slot on <strong>Playing
+<li><strong>Song Preset &gt;</strong> (category):<ul>
+<li><strong>Left</strong>, <strong>Right</strong>, <strong>Up</strong>, <strong>Down</strong>: Move the active Song Preset slot on <strong>Playing
 Song</strong>.</li>
-<li><strong>Position</strong>: Pick the active slot (<strong>Position</strong> picker).</li>
-<li><strong>1st</strong>–<strong>10th</strong>, <strong>Default</strong> (<strong>Select a Song Preset</strong>): Jump to that
-slot in the current <strong>Song</strong>.</li>
+<li><strong>Pick &gt;</strong>: Pick a specific slot (<strong>1st</strong>–<strong>10th</strong>, <strong>Default</strong>) in the current <strong>Song</strong>.</li>
 </ul>
 </li>
-<li><strong>Setlist Library</strong> (category):<ul>
+<li><strong>Setlist Library &gt;</strong> (category):<ul>
 <li><strong>Song(S)</strong> +: Next song in the <strong>Playing Setlist</strong>.</li>
 <li><strong>Song(S)</strong> −: Previous song in the <strong>Playing Setlist</strong>.</li>
 <li><strong>Setlist</strong> +: Next <strong>Setlist</strong> in <strong>Setlist Library</strong>.</li>
@@ -3542,7 +3596,7 @@ slot in the current <strong>Song</strong>.</li>
 <li><strong>Setlist Jump</strong>: Jump to a chosen <strong>Setlist</strong>.</li>
 </ul>
 </li>
-<li><strong>Song Library</strong> (category):<ul>
+<li><strong>Song Library &gt;</strong> (category):<ul>
 <li><strong>Song(L)</strong> +: Next song in <strong>Song Library</strong>.</li>
 <li><strong>Song(L)</strong> −: Previous song in <strong>Song Library</strong>.</li>
 <li><strong>Page</strong> +: Next <strong>Song Library</strong> page.</li>
@@ -3550,12 +3604,6 @@ slot in the current <strong>Song</strong>.</li>
 </ul>
 </li>
 <li><strong>Song Jump</strong>: Jump to a chosen <strong>Song</strong> (setlist or library context).</li>
-</ul>
-<h4>Tap Marker View (tab)</h4>
-<ul>
-<li><strong>Tap Marker</strong>: Start sending from this line for the matching tap type (see
-<strong>Programming Multi-Tap</strong>).</li>
-<li><strong>View Jump</strong>: Switch to a chosen screen when the Preset runs.</li>
 </ul>
 <h2>Button Actions</h2>
 <p>Assigned in <strong>Control</strong> → controller → <strong>Assign Action</strong>. Tabs: <strong>Edit</strong> |
@@ -3679,6 +3727,7 @@ pedalboards and recording studios.</p>
 <ul>
 <li>Large <strong>3.5-inch touchscreen LCD</strong> for intuitive control</li>
 <li><strong>No PC editor required</strong> — plus built-in wireless <strong>Remote Control</strong> for any phone, tablet, or computer browser</li>
+<li>Built-in <strong>MIDI Gear Catalog</strong> (<strong>185 brands</strong>, <strong>855 models</strong>, <strong>30,000+ commands</strong> — including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more) with <strong>A–Z</strong> browsing and instant <strong>Search</strong></li>
 <li>Built-in SysEx library / editor on the touchscreen</li>
 </ul>
 <h3>Wireless Remote Control</h3>
@@ -3731,7 +3780,7 @@ footswitch inputs</li>
 <li>Expression CC/PC, Clock BPM</li>
 <li>Expression LFO (pedal sweeps an LFO parameter)</li>
 <li>Ten global LFO engines (CC, CC14, NRPN, PC), plus LFO steps on buttons, Presets, and encoders</li>
-<li>Kemper Link home screen (Performance, Slot, effect tiles, tuner, morph)</li>
+<li>Dedicated <strong>Modeler</strong> control screens: <strong>Kemper Link</strong> (Performance, Slot, effect tiles, tuner, morph, DLY/REV tails), <strong>Fractal Audio Link</strong> (Axe-Fx III / FM3 / FM9 presets, scenes, effect tiles + channels A–D, tuner, tap), and <strong>Neural DSP Nano Cortex</strong> (NanOS 2.1+ 8 blocks, 64 presets, tuner, tap)</li>
 <li>Clock screen with CC Clock, and Master / Slave / Sync / Auto (external-priority Sync with automatic internal Song/Manual BPM fallback)</li>
 <li>MIDI <strong>Thru Filter</strong> (block Clock, Start/Stop, SysEx, or Notes/CC/PC per port)</li>
 <li>Customizable 16-color palette (RGB/HSL sliders and Hex entry)</li>
