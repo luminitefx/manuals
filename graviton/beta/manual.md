@@ -1295,7 +1295,7 @@ Control a **Neural DSP Nano Cortex** (running **NanOS 2.1+**) over MIDI — togg
 | **Tracking** | Live PC and CC values of your gear | Watch where your gear is set and tweak it on screen |
 | **MIDI Monitor** | Live log of incoming MIDI | Troubleshoot connections and verify messages |
 | **Backup** | 10 on-device backup slots | Save, load, rename, delete, or Wi-Fi Import / Export full rig backups |
-| **Bulk Edit** | 7 bulk-editing tools | Switch channels, copy presets/steps, import from backups, organize banks, edit preset settings, and find & replace |
+| **Bulk Edit** | 6 bulk-editing tools | Bulk copy presets, messages, songs, setlists, and SysEx; edit preset settings; switch channels; find & replace; manage libraries; and import from backups |
 | **Remote Control** | Wi-Fi connection setup for browser control & editing | Edit and play Graviton wirelessly from a phone, tablet, or computer |
 
 ## Utilities › LFO
@@ -1461,15 +1461,14 @@ Save all your data — **Presets**, **Songs**, **Setlists**, **Settings**, and m
 
 ## Utilities › Bulk Edit
 
-Make sweeping changes across your rig without editing Presets one by one. Open **Select a View → Utilities → Bulk Edit** (or **Preset Library → Options → Bulk Edit Bank** to start pre-filled for the current bank). The exact same 7 tools are also available in **Remote Control**. Scan-based tabs show **PREVIEW & APPLY** with dry-run counts before changing anything, and all Bulk Edit actions respect **Save Lock**.
+Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open **Select a View → Utilities → Bulk Edit** (or **Preset Library → Options → Bulk Edit Bank** to start pre-filled for the current bank). The exact same 6 tools are also available in **Remote Control**. Every tab uses **PREVIEW & APPLY** to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect **Save Lock**.
 
-- **Switch Channel:** **Move**, **Swap**, or **Delete** a MIDI channel across **1 Preset**, **1 Bank**, **Bank Range**, or **All Banks**, with optional **Also Update** targets (**Expression Presets**, **Tracking Presets**, **LFO Targets**, **MIDI In Triggers**, and **Channel Info**).
-- **Copy Preset:** Copy one preset into the same or another slot across a bank range (or **All Banks** via **Quick Set**).
-- **Copy Step:** Long-press any step in **Preset Editor** (or **Expression** / **Tracking** editor) to copy it to the Step Clipboard, paste it individually, or bulk-append a copied preset step across banks/presets (presets already at the 16-step max are skipped).
-- **From Backup:** Copy **1 Bank**, a **Bank Range**, or **1 Preset** directly out of any saved backup slot without overwriting the rest of your rig.
-- **Manage Banks:** **Move Bank** (shifts intervening banks), **Swap Banks**, **Copy Range**, or **Clear Range** (Songs and Bank Jump targets stay on their bank numbers).
-- **Edit Presets:** Batch-set **Color**, **MIDI Out** ports, **Toggle** mode, or **Stomp** across a bank, bank range, or all banks.
-- **Find & Replace:** Find a **CC**, **PC**, or **Note** (optionally filtered by channel and value/velocity) and replace its number/value or **Delete Matching Steps**, optionally including **Expression Presets** and **Tracking Presets**.
+- **Bulk Copy:** Choose **Copy What** (**Presets**, **Message**, **Songs**, **Setlists**, or **SysEx**) to copy one item across a destination range or **All**. For **Message**, long-press any message in **Preset Editor** (or **Expression** / **Tracking** editor) to copy it to the clipboard, paste or insert it individually, or bulk-append a copied preset message across banks and preset slots (presets already at the 16-message max are skipped).
+- **Edit Presets:** Batch-set **Color**, **MIDI Out** ports, **Toggle** mode, or **Stomp** across **1 Bank**, a **Bank Range**, or **All Banks** (for **All Presets** or a single preset slot).
+- **Switch Channel:** **Remap**, **Swap**, or **Delete** a MIDI channel across **1 Preset**, **1 Bank**, **Bank Range**, or **All Banks**, with optional **Also Update** targets (**Expression Presets**, **Tracking Presets**, **LFO Targets**, **MIDI In Triggers**, and **Channel Info**).
+- **Find & Replace:** Find a **CC**, **PC**, **Note**, or **SysEx** message (optionally filtered by channel and value/velocity) and replace its number/value or **Delete Matching Messages**, optionally including **Expression Presets** and **Tracking Presets**.
+- **Manage Library:** Choose **Banks**, **Songs**, **Setlists**, or **SysEx** and **Move** (shifts intervening items), **Swap**, **Copy Range**, or **Clear Range** (preserving Song labels and custom names; references like Song bank pointers, Setlist song pointers, and Preset SysEx messages stay on their slot numbers).
+- **From Backup:** Copy **1 Bank**, **Bank Range**, **1 Preset**, **1 Song / Song Range / All Songs**, **1 Setlist / Setlist Range / All Setlists**, or **1 SysEx / SysEx Range / All SysEx** directly out of any saved backup slot (including cross-model M1 ↔ M2 backups) without overwriting the rest of your rig.
 
 ## Utilities › Remote Control
 
