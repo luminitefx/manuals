@@ -46,6 +46,7 @@ midi controller
         - [Tracking](#_btf5osmmzks)
         - [MIDI Monitor](#_yzjywobwc60h)
         - [Backup & Import Export](#_utilities_backup)
+        - [Bulk Edit](#_utilities_bulk_edit)
         - [Remote Control](#_utilities_web_editor)
     - [Settings](#_yrudxxsdsi5i)
         - [General](#_settings_general)
@@ -422,7 +423,7 @@ From any screen, tap **Back (`<`)** in the top-left corner to open **Select a Vi
 | **Home** | Build, organize, and play your Presets, SysEx, Expression Presets, Clock, and Live view. |
 | **Songs** | Build Songs and Setlists, and play through them live. |
 | **Control** | Program and play with buttons, pedals, knobs, MIDI In, and Modeler control (Kemper, Fractal, Nano Cortex). |
-| **Utilities** | Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), and wireless Remote Control. |
+| **Utilities** | Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), Bulk Edit, and wireless Remote Control. |
 | **Settings** | Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, and the 16-color palette. |
 
 ## Bank Mode / Song Mode
@@ -1294,6 +1295,7 @@ Control a **Neural DSP Nano Cortex** (running **NanOS 2.1+**) over MIDI — togg
 | **Tracking** | Live PC and CC values of your gear | Watch where your gear is set and tweak it on screen |
 | **MIDI Monitor** | Live log of incoming MIDI | Troubleshoot connections and verify messages |
 | **Backup** | 10 on-device backup slots | Save, load, rename, delete, or Wi-Fi Import / Export full rig backups |
+| **Bulk Edit** | 7 bulk-editing tools | Switch channels, copy presets/steps, import from backups, organize banks, edit preset settings, and find & replace |
 | **Remote Control** | Wi-Fi connection setup for browser control & editing | Edit and play Graviton wirelessly from a phone, tablet, or computer |
 
 ## Utilities › LFO
@@ -1456,6 +1458,18 @@ Save all your data — **Presets**, **Songs**, **Setlists**, **Settings**, and m
 - **Slot info & cross-model loading:** Long-touching a populated slot shows its **Device**, **Software Version**, and **Size** alongside **Save**, **Load**, **Rename**, and **Delete**. Loading a backup from a different Graviton model (e.g. M1 onto M2) asks for an extra confirmation; **all Graviton M2 units count as the same device**.
 - **Auto Backup:** By default, Graviton automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** — without overwriting any other backup (if an **Auto Backup** slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). Toggle in **Settings → General → Reset → Auto Backup**.
 - **IMPORT / EXPORT:** Reboots into Wi-Fi Import / Export mode so you can **Save**, **Load**, **Export (.bak)**, **Import (.bak)**, **Rename**, or **Delete** backup slots from a browser under **Utilities › Backup**.
+
+## Utilities › Bulk Edit
+
+Make sweeping changes across your rig without editing Presets one by one. Open **Select a View → Utilities → Bulk Edit** (or **Preset Library → Options → Bulk Edit Bank** to start pre-filled for the current bank). The exact same 7 tools are also available in **Remote Control**. Scan-based tabs show **PREVIEW & APPLY** with dry-run counts before changing anything, and all Bulk Edit actions respect **Save Lock**.
+
+- **Switch Channel:** **Move**, **Swap**, or **Delete** a MIDI channel across **1 Preset**, **1 Bank**, **Bank Range**, or **All Banks**, with optional **Also Update** targets (**Expression Presets**, **Tracking Presets**, **LFO Targets**, **MIDI In Triggers**, and **Channel Info**).
+- **Copy Preset:** Copy one preset into the same or another slot across a bank range (or **All Banks** via **Quick Set**).
+- **Copy Step:** Long-press any step in **Preset Editor** (or **Expression** / **Tracking** editor) to copy it to the Step Clipboard, paste it individually, or bulk-append a copied preset step across banks/presets (presets already at the 16-step max are skipped).
+- **From Backup:** Copy **1 Bank**, a **Bank Range**, or **1 Preset** directly out of any saved backup slot without overwriting the rest of your rig.
+- **Manage Banks:** **Move Bank** (shifts intervening banks), **Swap Banks**, **Copy Range**, or **Clear Range** (Songs and Bank Jump targets stay on their bank numbers).
+- **Edit Presets:** Batch-set **Color**, **MIDI Out** ports, **Toggle** mode, or **Stomp** across a bank, bank range, or all banks.
+- **Find & Replace:** Find a **CC**, **PC**, or **Note** (optionally filtered by channel and value/velocity) and replace its number/value or **Delete Matching Steps**, optionally including **Expression Presets** and **Tracking Presets**.
 
 ## Utilities › Remote Control
 

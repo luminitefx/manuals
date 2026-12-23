@@ -772,6 +772,7 @@ a {
 <li><a href="#_btf5osmmzks">Tracking</a></li>
 <li><a href="#_yzjywobwc60h">MIDI Monitor</a></li>
 <li><a href="#_utilities_backup">Backup &amp; Import Export</a></li>
+<li><a href="#_utilities_bulk_edit">Bulk Edit</a></li>
 <li><a href="#_utilities_web_editor">Remote Control</a></li>
 </ul>
 </li>
@@ -1162,7 +1163,7 @@ edit Presets in <strong>Home → Preset Editor</strong> — see
 </tr>
 <tr>
 <td><strong>Utilities</strong></td>
-<td>Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), and wireless Remote Control.</td>
+<td>Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), Bulk Edit, and wireless Remote Control.</td>
 </tr>
 <tr>
 <td><strong>Settings</strong></td>
@@ -2327,6 +2328,11 @@ Kemper or </em><em>(Offline)</em><em> if no response is heard. Changing </em><em
 <td>Save, load, rename, delete, or Wi-Fi Import / Export full rig backups</td>
 </tr>
 <tr>
+<td><strong>Bulk Edit</strong></td>
+<td>7 bulk-editing tools</td>
+<td>Switch channels, copy presets/steps, import from backups, organize banks, edit preset settings, and find &amp; replace</td>
+</tr>
+<tr>
 <td><strong>Remote Control</strong></td>
 <td>Wi-Fi connection setup for browser control &amp; editing</td>
 <td>Edit and play Graviton wirelessly from a phone, tablet, or computer</td>
@@ -2530,6 +2536,18 @@ message.</p>
 <li><strong>Slot info &amp; cross-model loading:</strong> Long-touching a populated slot shows its <strong>Device</strong>, <strong>Software Version</strong>, and <strong>Size</strong> alongside <strong>Save</strong>, <strong>Load</strong>, <strong>Rename</strong>, and <strong>Delete</strong>. Loading a backup from a different Graviton model (e.g. M1 onto M2) asks for an extra confirmation; <strong>all Graviton M2 units count as the same device</strong>.</li>
 <li><strong>Auto Backup:</strong> By default, Graviton automatically saves your current data into a free slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>OTA firmware update</strong> — without overwriting any other backup (if an <strong>Auto Backup</strong> slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). Toggle in <strong>Settings → General → Reset → Auto Backup</strong>.</li>
 <li><strong>IMPORT / EXPORT:</strong> Reboots into Wi-Fi Import / Export mode so you can <strong>Save</strong>, <strong>Load</strong>, <strong>Export (.bak)</strong>, <strong>Import (.bak)</strong>, <strong>Rename</strong>, or <strong>Delete</strong> backup slots from a browser under <strong>Utilities › Backup</strong>.</li>
+</ul>
+<h2 id="_utilities_bulk_edit">Utilities › Bulk Edit</h2>
+<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-edit.png"></p>
+<p>Make sweeping changes across your rig without editing Presets one by one. Open <strong>Select a View → Utilities → Bulk Edit</strong> (or <strong>Preset Library → Options → Bulk Edit Bank</strong> to start pre-filled for the current bank). The exact same 7 tools are also available in <strong>Remote Control</strong>. Scan-based tabs show <strong>PREVIEW &amp; APPLY</strong> with dry-run counts before changing anything, and all Bulk Edit actions respect <strong>Save Lock</strong>.</p>
+<ul>
+<li><strong>Switch Channel:</strong> <strong>Move</strong>, <strong>Swap</strong>, or <strong>Delete</strong> a MIDI channel across <strong>1 Preset</strong>, <strong>1 Bank</strong>, <strong>Bank Range</strong>, or <strong>All Banks</strong>, with optional <strong>Also Update</strong> targets (<strong>Expression Presets</strong>, <strong>Tracking Presets</strong>, <strong>LFO Targets</strong>, <strong>MIDI In Triggers</strong>, and <strong>Channel Info</strong>).</li>
+<li><strong>Copy Preset:</strong> Copy one preset into the same or another slot across a bank range (or <strong>All Banks</strong> via <strong>Quick Set</strong>).</li>
+<li><strong>Copy Step:</strong> Long-press any step in <strong>Preset Editor</strong> (or <strong>Expression</strong> / <strong>Tracking</strong> editor) to copy it to the Step Clipboard, paste it individually, or bulk-append a copied preset step across banks/presets (presets already at the 16-step max are skipped).</li>
+<li><strong>From Backup:</strong> Copy <strong>1 Bank</strong>, a <strong>Bank Range</strong>, or <strong>1 Preset</strong> directly out of any saved backup slot without overwriting the rest of your rig.</li>
+<li><strong>Manage Banks:</strong> <strong>Move Bank</strong> (shifts intervening banks), <strong>Swap Banks</strong>, <strong>Copy Range</strong>, or <strong>Clear Range</strong> (Songs and Bank Jump targets stay on their bank numbers).</li>
+<li><strong>Edit Presets:</strong> Batch-set <strong>Color</strong>, <strong>MIDI Out</strong> ports, <strong>Toggle</strong> mode, or <strong>Stomp</strong> across a bank, bank range, or all banks.</li>
+<li><strong>Find &amp; Replace:</strong> Find a <strong>CC</strong>, <strong>PC</strong>, or <strong>Note</strong> (optionally filtered by channel and value/velocity) and replace its number/value or <strong>Delete Matching Steps</strong>, optionally including <strong>Expression Presets</strong> and <strong>Tracking Presets</strong>.</li>
 </ul>
 <h2 id="_utilities_web_editor">Utilities › Remote Control</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_utilities-web-editor-instructions.png"></p>
