@@ -1550,7 +1550,7 @@ Graviton's touchscreen stays fully usable while **Remote Control** is running. R
 Footswitches, XY/EC, and other controllers keep working. When locked,
 the back button turns **red** — **double-tap** it to unlock.
 - **Rotate 180:** Flip the display **180** degrees (upside down).
-- **Calibrate:** Use **Start** if touch accuracy drifts.
+- **Calibrate:** Tap **Start** if touch accuracy drifts. Follow the four corner targets (**Top-Left**, **Top-Right**, **Bottom-Right**, **Bottom-Left** — hold each until it turns green), then tap anywhere on **Verify Calibration** to check alignment and choose **Save**, **Retry**, **Default** (restore factory defaults), or **Cancel** (automatically cancels and restores your previous calibration if left idle).
 
 #### TRS
 
@@ -1815,8 +1815,7 @@ channel change.
 
 Double-tap, Hold, and touch settings are in [Settings ›
 Gestures](#_settings_gestures). Footswitch debounce and calibration are
-in **General › Pedals**. MIDI timing and options (**Message Delay**,
-**PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**) are in [Settings ›
+in **General › Pedals**. MIDI timing and options (**Message Delay**, **PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**, **Same-Port Thru**) are in [Settings ›
 MIDI › MIDI Options](#_midi_options). Backups and Wi-Fi **Import
 Export** are in [Utilities › Backup & Import Export](#_utilities_backup).
 
@@ -1866,7 +1865,7 @@ Wi-Fi reception. Try a different power source.
 
 ### MIDI
 
-**MIDI** spans four pages (**MIDI OPTIONS**, **PORT ROUTING**, **THRU FILTER**, and **CHANNEL FILTER** — switch from the top-right page label).
+**MIDI** spans four pages along the bottom bar: **MIDI Options**, **Port Routing**, **Thru Filter**, and **Channel Filter**.
 
 #### MIDI Options
 
@@ -1904,6 +1903,7 @@ to stay silent on preset switch and only start sending continuous
 Expression messages (CC, Pitch Bend, Clock, CV, and LFO) once the
 expression pedal is moved (keeping recalled target parameters untouched
 until you move the pedal).
+- **Same-Port Thru:** By default (**Off**), **Through** never echoes incoming MIDI back out the same USB or Bluetooth port it arrived on. Tap **Same-Port Thru** to enable same-port forwarding independently for **USB -> USB (Host)** (route MIDI between multiple USB devices on a hub in USB Host mode) and **BLE -> BLE** (forward between paired Bluetooth MIDI devices). Keep this **Off** unless your rig specifically needs it, to avoid MIDI loops.
 
 #### Port Routing
 
@@ -1948,10 +1948,7 @@ through whenever **Through** is enabled on that port.
 ports that should carry MIDI, anything arriving on a wired In is copied
 out the matching Out jacks (for example 5-pin In toward 5-pin / TRS Out),
 like a normal MIDI thru.
-- **USB and BLE don't echo.** A message is never sent back to the same
-USB port or Bluetooth device it came from, so a computer or iPad does
-not get its own clock and notes echoed back. It can still be passed on
-to your other ports.
+- **USB and BLE don't echo by default.** Messages aren't sent back out the same USB or Bluetooth port they arrived on, so a computer or iPad does not get its own clock and notes echoed back (they still forward to your other ports). If you need USB hub-to-hub or BLE-to-BLE forwarding, enable **USB -> USB (Host)** or **BLE -> BLE** in **MIDI Options → Same-Port Thru**.
 - **Watch for loops:** only enable **Through** on the paths that should
 carry MIDI onward, away from Graviton. Don't plug the output of a device
 that also has thru on back into Graviton's 5-pin In, or messages can
@@ -2105,8 +2102,8 @@ Customize Graviton's **16-color palette** (**Color 1**–**Color 16**) using **R
 ## Safe Mode / Boot Issue
 
 If the unit keeps crashing and restarting on its own (a crash loop),
-the next startup shows a **Boot Issue** screen instead of the normal
-Home view.
+the next startup shows an **Issue Detected** screen (with crash details
+for support) instead of the normal Home view.
 
 - **Continue**: Starts the unit in **Safe Mode** — Bluetooth off, USB
 Host off — so you can still use it and get your data out. Export a
@@ -2115,6 +2112,8 @@ they're what's causing the crash.
 - **More Options**:
     - **Import Export**: Send a backup off the unit over Wi-Fi (same as
     **Utilities › Backup › IMPORT / EXPORT**).
+    - **Update / Rollback**: Open Wi-Fi firmware update right from
+    recovery to install a fix or roll back to a previous release.
     - **Reset Settings**: Restores default settings only. Presets,
     Songs, Setlists, Actions, and Backups are kept (same as **General
     › Reset › Settings**).

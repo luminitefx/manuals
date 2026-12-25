@@ -2657,7 +2657,7 @@ brief BLE latency.</p>
 Footswitches, XY/EC, and other controllers keep working. When locked,
 the back button turns <strong>red</strong> — <strong>double-tap</strong> it to unlock.</li>
 <li><strong>Rotate 180:</strong> Flip the display <strong>180</strong> degrees (upside down).</li>
-<li><strong>Calibrate:</strong> Use <strong>Start</strong> if touch accuracy drifts.</li>
+<li><strong>Calibrate:</strong> Tap <strong>Start</strong> if touch accuracy drifts. Follow the four corner targets (<strong>Top-Left</strong>, <strong>Top-Right</strong>, <strong>Bottom-Right</strong>, <strong>Bottom-Left</strong> — hold each until it turns green), then tap anywhere on <strong>Verify Calibration</strong> to check alignment and choose <strong>Save</strong>, <strong>Retry</strong>, <strong>Default</strong> (restore factory defaults), or <strong>Cancel</strong> (automatically cancels and restores your previous calibration if left idle).</li>
 </ul>
 <h4>TRS</h4>
 <p>Choose what each TRS jack does.</p>
@@ -2928,8 +2928,7 @@ channel change.</li>
 </ul>
 <p>Double-tap, Hold, and touch settings are in <a href="#_settings_gestures">Settings ›
 Gestures</a>. Footswitch debounce and calibration are
-in <strong>General › Pedals</strong>. MIDI timing and options (<strong>Message Delay</strong>,
-<strong>PC Offset</strong>, <strong>Redundant PC</strong>, <strong>Exp / LFO Rate</strong>, <strong>Exp on Switch</strong>) are in <a href="#_midi_options">Settings ›
+in <strong>General › Pedals</strong>. MIDI timing and options (<strong>Message Delay</strong>, <strong>PC Offset</strong>, <strong>Redundant PC</strong>, <strong>Exp / LFO Rate</strong>, <strong>Exp on Switch</strong>, <strong>Same-Port Thru</strong>) are in <a href="#_midi_options">Settings ›
 MIDI › MIDI Options</a>. Backups and Wi-Fi <strong>Import
 Export</strong> are in <a href="#_utilities_backup">Utilities › Backup &amp; Import Export</a>.</p>
 <h4>Reset</h4>
@@ -2998,7 +2997,7 @@ stuck in a crash loop, try turning off any connected Bluetooth
 devices. This was fixed in 4.6.5 and later.</p>
 </blockquote>
 <h3 id="_midi_settings">MIDI</h3>
-<p><strong>MIDI</strong> spans four pages (<strong>MIDI OPTIONS</strong>, <strong>PORT ROUTING</strong>, <strong>THRU FILTER</strong>, and <strong>CHANNEL FILTER</strong> — switch from the top-right page label).</p>
+<p><strong>MIDI</strong> spans four pages along the bottom bar: <strong>MIDI Options</strong>, <strong>Port Routing</strong>, <strong>Thru Filter</strong>, and <strong>Channel Filter</strong>.</p>
 <h4 id="_midi_options">MIDI Options</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-midi-options.png"></p>
 <p>Page 1 of <strong>MIDI</strong> holds global MIDI behavior and pacing options:</p>
@@ -3037,6 +3036,7 @@ to stay silent on preset switch and only start sending continuous
 Expression messages (CC, Pitch Bend, Clock, CV, and LFO) once the
 expression pedal is moved (keeping recalled target parameters untouched
 until you move the pedal).</li>
+<li><strong>Same-Port Thru:</strong> By default (<strong>Off</strong>), <strong>Through</strong> never echoes incoming MIDI back out the same USB or Bluetooth port it arrived on. Tap <strong>Same-Port Thru</strong> to enable same-port forwarding independently for <strong>USB -&gt; USB (Host)</strong> (route MIDI between multiple USB devices on a hub in USB Host mode) and <strong>BLE -&gt; BLE</strong> (forward between paired Bluetooth MIDI devices). Keep this <strong>Off</strong> unless your rig specifically needs it, to avoid MIDI loops.</li>
 </ul>
 <h4 id="_midi_routing">Port Routing</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-midi-routing.png"></p>
@@ -3091,10 +3091,7 @@ through whenever <strong>Through</strong> is enabled on that port.</li>
 ports that should carry MIDI, anything arriving on a wired In is copied
 out the matching Out jacks (for example 5-pin In toward 5-pin / TRS Out),
 like a normal MIDI thru.</li>
-<li><strong>USB and BLE don't echo.</strong> A message is never sent back to the same
-USB port or Bluetooth device it came from, so a computer or iPad does
-not get its own clock and notes echoed back. It can still be passed on
-to your other ports.</li>
+<li><strong>USB and BLE don't echo by default.</strong> Messages aren't sent back out the same USB or Bluetooth port they arrived on, so a computer or iPad does not get its own clock and notes echoed back (they still forward to your other ports). If you need USB hub-to-hub or BLE-to-BLE forwarding, enable <strong>USB -&gt; USB (Host)</strong> or <strong>BLE -&gt; BLE</strong> in <strong>MIDI Options → Same-Port Thru</strong>.</li>
 <li><strong>Watch for loops:</strong> only enable <strong>Through</strong> on the paths that should
 carry MIDI onward, away from Graviton. Don't plug the output of a device
 that also has thru on back into Graviton's 5-pin In, or messages can
@@ -3248,8 +3245,8 @@ messages.</li>
 <p>Customize Graviton's <strong>16-color palette</strong> (<strong>Color 1</strong>–<strong>Color 16</strong>) using <strong>RGB</strong> (<strong>0–255</strong>), <strong>HSL</strong> (<strong>H 0–359</strong>, <strong>S/L 0–100</strong>), or <strong>Hex (<code>#RRGGBB</code>)</strong> entry, or tap <strong>Reset</strong> to restore a slot's factory default. Changes preview live, update every Preset/Channel/tile using that slot, and save when you exit (or immediately in <strong>Remote Control</strong>).</p>
 <h2 id="_safe_mode_boot_issue">Safe Mode / Boot Issue</h2>
 <p>If the unit keeps crashing and restarting on its own (a crash loop),
-the next startup shows a <strong>Boot Issue</strong> screen instead of the normal
-Home view. </p>
+the next startup shows an <strong>Issue Detected</strong> screen (with crash details
+for support) instead of the normal Home view.</p>
 <ul>
 <li><strong>Continue</strong>: Starts the unit in <strong>Safe Mode</strong> — Bluetooth off, USB
 Host off — so you can still use it and get your data out. Export a
@@ -3258,6 +3255,8 @@ they're what's causing the crash.</li>
 <li><strong>More Options</strong>:<ul>
 <li><strong>Import Export</strong>: Send a backup off the unit over Wi-Fi (same as
 <strong>Utilities › Backup › IMPORT / EXPORT</strong>).</li>
+<li><strong>Update / Rollback</strong>: Open Wi-Fi firmware update right from
+recovery to install a fix or roll back to a previous release.</li>
 <li><strong>Reset Settings</strong>: Restores default settings only. Presets,
 Songs, Setlists, Actions, and Backups are kept (same as <strong>General
 › Reset › Settings</strong>).</li>
