@@ -1573,7 +1573,7 @@ Graviton's touchscreen stays fully usable while **Remote Control** is running. R
 | Screen | What it covers |
 | --- | --- |
 | **General** | **Display**, **TRS**, **Pedals**, **USB** (page 1); **Bluetooth**, **Pairing**, **Data**, **About** (page 2) |
-| **MIDI** | Page 1: **MIDI Options** (**Message Delay**, **PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**). Page 2: **Port Routing** (**Out** / **In** / **Through** / **Clock**). Page 3: **Thru Filter**. Page 4: **Channel Filter** |
+| **MIDI** | Page 1: **MIDI Options** (**Message Delay**, **PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**, **Same-Port Thru**). Page 2: **Port Routing** (**Out** / **In** / **Through** / **Clock**). Page 3: **Thru Filter**. Page 4: **Channel Filter** |
 | **Gestures** | **Touch** (library/control tap mode), **Double** (double-tap timing, delayed 1st tap, hide tile), and **Hold** (hold/repeat timing, hide tile) |
 | **Songs** | Song Mode behavior at the end of a Song or Setlist and Preset self-reset on Song change |
 | **Colors** | Customize the **16-color palette** (RGB/HSL sliders, Hex entry, and per-slot factory Reset) |
@@ -1710,7 +1710,8 @@ devices — for example **Mode (Connected)**, **Mode (Connected: 2)**,
         Presets **1–10** (Bank or Song mode), `Left`/`PgUp` and `Right`/`PgDn`
         step Bank or Song, `Up`/`Down` step Preset Prev/Next, and `Space`/`F12`
         triggers **Tap Tempo** (key repeat is blocked on live triggers so
-        holding a key will not double-fire).
+        holding a key will not double-fire, and keyboard input respects
+        **Touch Lock**).
     - **USB Mouse (HID Boot-Protocol):** Plug in a standard USB mouse or
     touchpad to control the screen with an on-screen pointer alongside touch.
     **Left-click / drag** works like touch, **Right-click** goes Back on
@@ -1939,7 +1940,7 @@ Shows unit information and built-in diagnostics at a glance:
 - **Model**: Hardware model (e.g. **Graviton M1** / **Graviton M2**).
 - **Firmware**: Installed firmware version.
 - **ID**: Unique device identifier.
-- **Diagnostics → View**: Opens the on-device diagnostics view (system health, RAM, USB, and BLE status) for troubleshooting or support.
+- **Diagnostics → View**: Opens the 5-tab on-device **Diagnostics** view (**System**, **USB**, **BLE**, **Pair**, and **Crash** — including RAM, bus/radio health, and the Crash Black Box log) for troubleshooting or support.
 
 ### MIDI
 

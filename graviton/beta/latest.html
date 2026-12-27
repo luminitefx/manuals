@@ -2711,7 +2711,7 @@ brief BLE latency.</p>
 </tr>
 <tr>
 <td><strong>MIDI</strong></td>
-<td>Page 1: <strong>MIDI Options</strong> (<strong>Message Delay</strong>, <strong>PC Offset</strong>, <strong>Redundant PC</strong>, <strong>Exp / LFO Rate</strong>, <strong>Exp on Switch</strong>). Page 2: <strong>Port Routing</strong> (<strong>Out</strong> / <strong>In</strong> / <strong>Through</strong> / <strong>Clock</strong>). Page 3: <strong>Thru Filter</strong>. Page 4: <strong>Channel Filter</strong></td>
+<td>Page 1: <strong>MIDI Options</strong> (<strong>Message Delay</strong>, <strong>PC Offset</strong>, <strong>Redundant PC</strong>, <strong>Exp / LFO Rate</strong>, <strong>Exp on Switch</strong>, <strong>Same-Port Thru</strong>). Page 2: <strong>Port Routing</strong> (<strong>Out</strong> / <strong>In</strong> / <strong>Through</strong> / <strong>Clock</strong>). Page 3: <strong>Thru Filter</strong>. Page 4: <strong>Channel Filter</strong></td>
 </tr>
 <tr>
 <td><strong>Gestures</strong></td>
@@ -2863,7 +2863,8 @@ popups), and CapsLock/NumLock LED feedback.</li>
 Presets <strong>1–10</strong> (Bank or Song mode), <code>Left</code>/<code>PgUp</code> and <code>Right</code>/<code>PgDn</code>
 step Bank or Song, <code>Up</code>/<code>Down</code> step Preset Prev/Next, and <code>Space</code>/<code>F12</code>
 triggers <strong>Tap Tempo</strong> (key repeat is blocked on live triggers so
-holding a key will not double-fire).</li>
+holding a key will not double-fire, and keyboard input respects
+<strong>Touch Lock</strong>).</li>
 </ul>
 </li>
 <li><strong>USB Mouse (HID Boot-Protocol):</strong> Plug in a standard USB mouse or
@@ -3122,7 +3123,7 @@ M1</a> / <a href="#_fg8gkhmr94zb">Graviton M2</a>.</li>
 <li><strong>Model</strong>: Hardware model (e.g. <strong>Graviton M1</strong> / <strong>Graviton M2</strong>).</li>
 <li><strong>Firmware</strong>: Installed firmware version.</li>
 <li><strong>ID</strong>: Unique device identifier.</li>
-<li><strong>Diagnostics → View</strong>: Opens the on-device diagnostics view (system health, RAM, USB, and BLE status) for troubleshooting or support.</li>
+<li><strong>Diagnostics → View</strong>: Opens the 5-tab on-device <strong>Diagnostics</strong> view (<strong>System</strong>, <strong>USB</strong>, <strong>BLE</strong>, <strong>Pair</strong>, and <strong>Crash</strong> — including RAM, bus/radio health, and the Crash Black Box log) for troubleshooting or support.</li>
 </ul>
 <h3 id="_midi_settings">MIDI</h3>
 <p><strong>MIDI</strong> spans four pages along the bottom bar: <strong>MIDI Options</strong>, <strong>Port Routing</strong>, <strong>Thru Filter</strong>, and <strong>Channel Filter</strong>.</p>
