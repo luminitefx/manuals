@@ -1499,14 +1499,63 @@ Save all your data — **Presets**, **Songs**, **Setlists**, **Settings**, and m
 
 ## Utilities › Bulk Edit
 
-Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open **Select a View → Utilities → Bulk Edit** (or **Preset Library → Options → Bulk Edit Bank** to start pre-filled for the current bank). The exact same 6 tools are also available in **Remote Control**. Where a tool asks for a specific **Preset**, **Song**, **Setlist**, or **SysEx** slot, tapping the field opens the live library target screen so you can pick the slot visually instead of typing numbers. Every tab uses **PREVIEW & APPLY** to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect **Save Lock**.
+Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open **Select a View → Utilities → Bulk Edit** (or **Preset Library → Options → Bulk Edit Bank** to start pre-filled for the current bank). Six tools sit along the bottom bar — **Bulk Copy**, **Edit Presets**, **Switch Channel**, **Find & Replace**, **Manage Library**, and **From Backup** — and the exact same 6 tools are available in **Remote Control**.
 
-- **Bulk Copy:** Choose **Copy What** (**Presets**, **Message**, **Songs**, **Setlists**, or **SysEx**) to copy one item across a destination range or **All**. For **Message**, long-press any message in **Preset Editor** (or **Expression** / **Tracking** editor) to copy it to the clipboard, paste or insert it individually, or bulk-append a copied preset message across banks and preset slots (presets already at the 16-message max are skipped).
-- **Edit Presets:** Batch-set **Color**, **MIDI Out** ports, **Toggle** mode, or **Stomp** across **1 Bank**, a **Bank Range**, or **All Banks** (for **All Presets** or a single preset slot).
-- **Switch Channel:** **Remap**, **Swap**, or **Delete** a MIDI channel across **1 Preset**, **1 Bank**, **Bank Range**, or **All Banks**, with optional **Also Update** targets (**Expression Presets**, **Tracking Presets**, **LFO Targets**, **MIDI In Triggers**, and **Channel Info**).
-- **Find & Replace:** Find a **CC**, **PC**, **Note**, or **SysEx** message (optionally filtered by channel and value/velocity) and replace its number/value or **Delete Matching Messages**, optionally including **Expression Presets** and **Tracking Presets**.
-- **Manage Library:** Choose **Banks**, **Songs**, **Setlists**, or **SysEx** and **Move** (shifts intervening items), **Swap**, **Copy Range**, or **Clear Range** (preserving Song labels and custom names; references like Song bank pointers, Setlist song pointers, and Preset SysEx messages stay on their slot numbers).
-- **From Backup:** Copy **1 Bank**, **Bank Range**, **1 Preset**, **1 Song / Song Range / All Songs**, **1 Setlist / Setlist Range / All Setlists**, or **1 SysEx / SysEx Range / All SysEx** directly out of any saved backup slot (including cross-model M1 ↔ M2 backups) without overwriting the rest of your rig.
+Where a tool asks for a specific live **Preset**, **Song**, **Setlist**, or **SysEx** slot, tapping the field opens the live library target screen so you can pick the slot visually instead of typing numbers. Every tab uses **PREVIEW & APPLY** in the top-right corner to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect **Save Lock**.
+
+### Bulk Copy
+
+Duplicate a single item across a whole range of destination slots in one pass.
+
+- **Copy What:** Choose **Presets**, **Message**, **Songs**, **Setlists**, or **SysEx**.
+- **Source, Dest From & Dest To:** Pick the **Source** item (visually on the target screen) and set the destination range (**Dest From** → **Dest To**), or tap the **Quick Set** button (**All Banks**, **All Songs**, **All Setlists**, or **All SysEx**) to cover the entire library at once.
+- **Presets (`Dest Preset`):** Choose which slot (**Preset 1**–**Preset 10**) in each destination bank receives the copied preset.
+- **Message (Clipboard Append):** Long-press any message in **Preset Editor** (or **Expression** / **Tracking** editor) to copy it to the clipboard, paste or insert it individually, or select **Copy What → Message** here to bulk-append the copied preset message into a chosen **Dest Preset** slot (or **All Presets**) across banks **Dest From → Dest To** (presets already at the 16-message max are skipped).
+
+### Edit Presets
+
+Batch-update a preset setting across one bank, a bank range, or your whole library without editing presets individually.
+
+- **Setting & Set To:** Choose **Color** (any of the 16 palette colors), **MIDI Out** (per-preset output port mask), **Toggle** mode, or **Stomp** (**On** / **Off**).
+- **Presets:** Apply to **All Presets** in each bank or only a single slot (**Preset 1**–**Preset 10**).
+- **Apply To & Banks:** Scope the change to **1 Bank**, a **Bank Range**, or **All Banks**. **Will Update** shows the total number of presets that will be modified before you tap **PREVIEW & APPLY**.
+
+### Switch Channel
+
+Reassign, swap, or clean up MIDI channels when you change a pedal's MIDI channel or reorganize your rig.
+
+- **Action, From & To:** Choose **Remap** (move messages from **From** to **To**), **Swap** (exchange two channels in one pass), or **Delete** (remove all messages on the selected **Channel**).
+- **Apply To & Target:** Run across **1 Preset** (picked visually on the Preset Library screen), **1 Bank**, a **Bank Range**, or **All Banks**.
+- **Also Update:** Optionally include **Expression Presets**, **Tracking Presets**, **LFO Targets**, **MIDI In Triggers**, and **Channel Info** (channel names and colors) in the same operation.
+
+### Find & Replace
+
+Search across your presets for a specific MIDI message and update or delete every matching message at once.
+
+- **Message & Channel:** Choose **CC**, **PC**, **Note**, or **SysEx**, and optionally filter by **Channel** (or **Any Channel**; not used for **SysEx**).
+- **CC # / PC # / Note # / SysEx #:** Set the message number to match and either a replacement number (**`old > new`**) or **Delete Matching Messages** (**`old > Delete`**). For **SysEx**, both Find and Replace open the live **SysEx Library** target picker.
+- **Value / Velocity (CC & Note):** Optionally filter by a specific value/velocity (or **Any**) and choose **Keep Same** or replace it with a new value.
+- **Apply To & Target:** Run across **1 Preset**, **1 Bank**, a **Bank Range**, or **All Banks**, and optionally include **Expression Presets** and/or **Tracking Presets**.
+
+### Manage Library
+
+Reorganize Banks, Songs, Setlists, or SysEx slots without moving items one by one.
+
+- **Library:** Choose **Banks**, **Songs**, **Setlists**, or **SysEx**.
+- **Action:**
+    - **Move:** Moves one **Source** item to **Dest** and shifts the intervening items automatically (**Shifts Others**).
+    - **Swap:** Exchanges **From** and **Swap With** (**Trades Both**).
+    - **Copy Range:** Copies a **Source Range** starting at **Dest** (**Overwrites**).
+    - **Clear Range:** Resets every item in **Clear Range** (**Clears All**).
+- **Affected & Effect** preview how many slots change and what the action will do. Custom names and Song labels stay attached to their items; slot-number references (Song bank pointers, Setlist song pointers, and Preset SysEx pointers) remain on their original slot numbers.
+
+### From Backup
+
+Import selected items directly out of any saved on-device Backup slot without overwriting the rest of your current rig (supports cross-model **M1 ↔ M2** backups).
+
+- **Backup Slot:** Pick any populated backup slot (**Contains** shows how many items are available in that backup).
+- **Copy What:** Choose **1 Bank**, **Bank Range**, **1 Preset**, **1 Song / Song Range / All Songs**, **1 Setlist / Setlist Range / All Setlists**, or **1 SysEx / SysEx Range / All SysEx**.
+- **Source & Dest:** Pick the source item or range from the backup and the live **Dest** slot or range (single live **Preset**, **Song**, **Setlist**, and **SysEx** destinations open the visual target picker). **Includes** summarizes the data that will be copied before you tap **PREVIEW & APPLY**.
 
 ## Utilities › Remote Control
 

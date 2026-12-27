@@ -2618,15 +2618,63 @@ message.</p>
 </li>
 </ul>
 <h2 id="_utilities_bulk_edit">Utilities › Bulk Edit</h2>
-<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-edit.png"></p>
-<p>Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open <strong>Select a View → Utilities → Bulk Edit</strong> (or <strong>Preset Library → Options → Bulk Edit Bank</strong> to start pre-filled for the current bank). The exact same 6 tools are also available in <strong>Remote Control</strong>. Where a tool asks for a specific <strong>Preset</strong>, <strong>Song</strong>, <strong>Setlist</strong>, or <strong>SysEx</strong> slot, tapping the field opens the live library target screen so you can pick the slot visually instead of typing numbers. Every tab uses <strong>PREVIEW &amp; APPLY</strong> to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect <strong>Save Lock</strong>.</p>
+<p>Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open <strong>Select a View → Utilities → Bulk Edit</strong> (or <strong>Preset Library → Options → Bulk Edit Bank</strong> to start pre-filled for the current bank). Six tools sit along the bottom bar — <strong>Bulk Copy</strong>, <strong>Edit Presets</strong>, <strong>Switch Channel</strong>, <strong>Find &amp; Replace</strong>, <strong>Manage Library</strong>, and <strong>From Backup</strong> — and the exact same 6 tools are available in <strong>Remote Control</strong>.</p>
+<p>Where a tool asks for a specific live <strong>Preset</strong>, <strong>Song</strong>, <strong>Setlist</strong>, or <strong>SysEx</strong> slot, tapping the field opens the live library target screen so you can pick the slot visually instead of typing numbers. Every tab uses <strong>PREVIEW &amp; APPLY</strong> in the top-right corner to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect <strong>Save Lock</strong>.</p>
+<h3 id="_bulk_copy">Bulk Copy</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-copy.png"></p>
+<p>Duplicate a single item across a whole range of destination slots in one pass.</p>
 <ul>
-<li><strong>Bulk Copy:</strong> Choose <strong>Copy What</strong> (<strong>Presets</strong>, <strong>Message</strong>, <strong>Songs</strong>, <strong>Setlists</strong>, or <strong>SysEx</strong>) to copy one item across a destination range or <strong>All</strong>. For <strong>Message</strong>, long-press any message in <strong>Preset Editor</strong> (or <strong>Expression</strong> / <strong>Tracking</strong> editor) to copy it to the clipboard, paste or insert it individually, or bulk-append a copied preset message across banks and preset slots (presets already at the 16-message max are skipped).</li>
-<li><strong>Edit Presets:</strong> Batch-set <strong>Color</strong>, <strong>MIDI Out</strong> ports, <strong>Toggle</strong> mode, or <strong>Stomp</strong> across <strong>1 Bank</strong>, a <strong>Bank Range</strong>, or <strong>All Banks</strong> (for <strong>All Presets</strong> or a single preset slot).</li>
-<li><strong>Switch Channel:</strong> <strong>Remap</strong>, <strong>Swap</strong>, or <strong>Delete</strong> a MIDI channel across <strong>1 Preset</strong>, <strong>1 Bank</strong>, <strong>Bank Range</strong>, or <strong>All Banks</strong>, with optional <strong>Also Update</strong> targets (<strong>Expression Presets</strong>, <strong>Tracking Presets</strong>, <strong>LFO Targets</strong>, <strong>MIDI In Triggers</strong>, and <strong>Channel Info</strong>).</li>
-<li><strong>Find &amp; Replace:</strong> Find a <strong>CC</strong>, <strong>PC</strong>, <strong>Note</strong>, or <strong>SysEx</strong> message (optionally filtered by channel and value/velocity) and replace its number/value or <strong>Delete Matching Messages</strong>, optionally including <strong>Expression Presets</strong> and <strong>Tracking Presets</strong>.</li>
-<li><strong>Manage Library:</strong> Choose <strong>Banks</strong>, <strong>Songs</strong>, <strong>Setlists</strong>, or <strong>SysEx</strong> and <strong>Move</strong> (shifts intervening items), <strong>Swap</strong>, <strong>Copy Range</strong>, or <strong>Clear Range</strong> (preserving Song labels and custom names; references like Song bank pointers, Setlist song pointers, and Preset SysEx messages stay on their slot numbers).</li>
-<li><strong>From Backup:</strong> Copy <strong>1 Bank</strong>, <strong>Bank Range</strong>, <strong>1 Preset</strong>, <strong>1 Song / Song Range / All Songs</strong>, <strong>1 Setlist / Setlist Range / All Setlists</strong>, or <strong>1 SysEx / SysEx Range / All SysEx</strong> directly out of any saved backup slot (including cross-model M1 ↔ M2 backups) without overwriting the rest of your rig.</li>
+<li><strong>Copy What:</strong> Choose <strong>Presets</strong>, <strong>Message</strong>, <strong>Songs</strong>, <strong>Setlists</strong>, or <strong>SysEx</strong>.</li>
+<li><strong>Source, Dest From &amp; Dest To:</strong> Pick the <strong>Source</strong> item (visually on the target screen) and set the destination range (<strong>Dest From</strong> → <strong>Dest To</strong>), or tap the <strong>Quick Set</strong> button (<strong>All Banks</strong>, <strong>All Songs</strong>, <strong>All Setlists</strong>, or <strong>All SysEx</strong>) to cover the entire library at once.</li>
+<li><strong>Presets (<code>Dest Preset</code>):</strong> Choose which slot (<strong>Preset 1</strong>–<strong>Preset 10</strong>) in each destination bank receives the copied preset.</li>
+<li><strong>Message (Clipboard Append):</strong> Long-press any message in <strong>Preset Editor</strong> (or <strong>Expression</strong> / <strong>Tracking</strong> editor) to copy it to the clipboard, paste or insert it individually, or select <strong>Copy What → Message</strong> here to bulk-append the copied preset message into a chosen <strong>Dest Preset</strong> slot (or <strong>All Presets</strong>) across banks <strong>Dest From → Dest To</strong> (presets already at the 16-message max are skipped).</li>
+</ul>
+<h3 id="_bulk_edit_presets">Edit Presets</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-edit-presets.png"></p>
+<p>Batch-update a preset setting across one bank, a bank range, or your whole library without editing presets individually.</p>
+<ul>
+<li><strong>Setting &amp; Set To:</strong> Choose <strong>Color</strong> (any of the 16 palette colors), <strong>MIDI Out</strong> (per-preset output port mask), <strong>Toggle</strong> mode, or <strong>Stomp</strong> (<strong>On</strong> / <strong>Off</strong>).</li>
+<li><strong>Presets:</strong> Apply to <strong>All Presets</strong> in each bank or only a single slot (<strong>Preset 1</strong>–<strong>Preset 10</strong>).</li>
+<li><strong>Apply To &amp; Banks:</strong> Scope the change to <strong>1 Bank</strong>, a <strong>Bank Range</strong>, or <strong>All Banks</strong>. <strong>Will Update</strong> shows the total number of presets that will be modified before you tap <strong>PREVIEW &amp; APPLY</strong>.</li>
+</ul>
+<h3 id="_bulk_switch_channel">Switch Channel</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-edit.png"></p>
+<p>Reassign, swap, or clean up MIDI channels when you change a pedal's MIDI channel or reorganize your rig.</p>
+<ul>
+<li><strong>Action, From &amp; To:</strong> Choose <strong>Remap</strong> (move messages from <strong>From</strong> to <strong>To</strong>), <strong>Swap</strong> (exchange two channels in one pass), or <strong>Delete</strong> (remove all messages on the selected <strong>Channel</strong>).</li>
+<li><strong>Apply To &amp; Target:</strong> Run across <strong>1 Preset</strong> (picked visually on the Preset Library screen), <strong>1 Bank</strong>, a <strong>Bank Range</strong>, or <strong>All Banks</strong>.</li>
+<li><strong>Also Update:</strong> Optionally include <strong>Expression Presets</strong>, <strong>Tracking Presets</strong>, <strong>LFO Targets</strong>, <strong>MIDI In Triggers</strong>, and <strong>Channel Info</strong> (channel names and colors) in the same operation.</li>
+</ul>
+<h3 id="_bulk_find_replace">Find &amp; Replace</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-find-replace.png"></p>
+<p>Search across your presets for a specific MIDI message and update or delete every matching message at once.</p>
+<ul>
+<li><strong>Message &amp; Channel:</strong> Choose <strong>CC</strong>, <strong>PC</strong>, <strong>Note</strong>, or <strong>SysEx</strong>, and optionally filter by <strong>Channel</strong> (or <strong>Any Channel</strong>; not used for <strong>SysEx</strong>).</li>
+<li><strong>CC # / PC # / Note # / SysEx #:</strong> Set the message number to match and either a replacement number (<strong><code>old &gt; new</code></strong>) or <strong>Delete Matching Messages</strong> (<strong><code>old &gt; Delete</code></strong>). For <strong>SysEx</strong>, both Find and Replace open the live <strong>SysEx Library</strong> target picker.</li>
+<li><strong>Value / Velocity (CC &amp; Note):</strong> Optionally filter by a specific value/velocity (or <strong>Any</strong>) and choose <strong>Keep Same</strong> or replace it with a new value.</li>
+<li><strong>Apply To &amp; Target:</strong> Run across <strong>1 Preset</strong>, <strong>1 Bank</strong>, a <strong>Bank Range</strong>, or <strong>All Banks</strong>, and optionally include <strong>Expression Presets</strong> and/or <strong>Tracking Presets</strong>.</li>
+</ul>
+<h3 id="_bulk_manage_library">Manage Library</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-manage-library.png"></p>
+<p>Reorganize Banks, Songs, Setlists, or SysEx slots without moving items one by one.</p>
+<ul>
+<li><strong>Library:</strong> Choose <strong>Banks</strong>, <strong>Songs</strong>, <strong>Setlists</strong>, or <strong>SysEx</strong>.</li>
+<li><strong>Action:</strong><ul>
+<li><strong>Move:</strong> Moves one <strong>Source</strong> item to <strong>Dest</strong> and shifts the intervening items automatically (<strong>Shifts Others</strong>).</li>
+<li><strong>Swap:</strong> Exchanges <strong>From</strong> and <strong>Swap With</strong> (<strong>Trades Both</strong>).</li>
+<li><strong>Copy Range:</strong> Copies a <strong>Source Range</strong> starting at <strong>Dest</strong> (<strong>Overwrites</strong>).</li>
+<li><strong>Clear Range:</strong> Resets every item in <strong>Clear Range</strong> (<strong>Clears All</strong>).</li>
+</ul>
+</li>
+<li><strong>Affected &amp; Effect</strong> preview how many slots change and what the action will do. Custom names and Song labels stay attached to their items; slot-number references (Song bank pointers, Setlist song pointers, and Preset SysEx pointers) remain on their original slot numbers.</li>
+</ul>
+<h3 id="_bulk_from_backup">From Backup</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-from-backup.png"></p>
+<p>Import selected items directly out of any saved on-device Backup slot without overwriting the rest of your current rig (supports cross-model <strong>M1 ↔ M2</strong> backups).</p>
+<ul>
+<li><strong>Backup Slot:</strong> Pick any populated backup slot (<strong>Contains</strong> shows how many items are available in that backup).</li>
+<li><strong>Copy What:</strong> Choose <strong>1 Bank</strong>, <strong>Bank Range</strong>, <strong>1 Preset</strong>, <strong>1 Song / Song Range / All Songs</strong>, <strong>1 Setlist / Setlist Range / All Setlists</strong>, or <strong>1 SysEx / SysEx Range / All SysEx</strong>.</li>
+<li><strong>Source &amp; Dest:</strong> Pick the source item or range from the backup and the live <strong>Dest</strong> slot or range (single live <strong>Preset</strong>, <strong>Song</strong>, <strong>Setlist</strong>, and <strong>SysEx</strong> destinations open the visual target picker). <strong>Includes</strong> summarizes the data that will be copied before you tap <strong>PREVIEW &amp; APPLY</strong>.</li>
 </ul>
 <h2 id="_utilities_web_editor">Utilities › Remote Control</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_utilities-web-editor-instructions.png"></p>
