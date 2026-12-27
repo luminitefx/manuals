@@ -782,6 +782,7 @@ a {
 <li><a href="#_settings_gestures">Gestures</a></li>
 <li><a href="#_settings_song_mode">Songs</a></li>
 <li><a href="#_settings_colors">Colors</a></li>
+<li><a href="#_settings_update">Update</a></li>
 </ul>
 </li>
 <li><a href="#_safe_mode_boot_issue">Safe Mode / Boot Issue</a></li>
@@ -851,10 +852,10 @@ pedal input, with 1/4-inch (6.35mm) stereo cables.</li>
 <li><strong>TRS 3 (3.5mm Out):</strong> <strong>MIDI Out Only</strong> — 3.5mm stereo
 MIDI out (Type A / Type B / Tip Active / Ring Active). No footswitch or
 expression pedal on this jack.</li>
-<li><strong>USB:</strong> MIDI to and from a computer over a Type-C cable (the M1 can
+<li><strong>USB:</strong> MIDI (and optional virtual USB keyboard) to and from a computer over a Type-C cable (the M1 can
 be USB bus powered).</li>
 <li><strong>USB Host:</strong> MIDI to and from other USB MIDI devices (supports up to
-6 devices simultaneously via a USB hub). It can also power other devices,
+6 devices simultaneously via a USB hub), plus standard <strong>USB keyboards</strong>, <strong>USB mice</strong>, and <strong>FAT32 USB flash drives</strong> (for backups). It can also power other devices,
 or charge <strong>XY/EC Controllers</strong> and <strong>F6W/F10W</strong> footswitches.</li>
 </ul>
 <blockquote>
@@ -871,7 +872,7 @@ button while powering on until the logo appears, then release. The
 device returns to its factory settings.</li>
 </ul>
 <blockquote>
-<p>⚠️ <strong>Note:</strong> A normal reset (<strong>Settings → General → Reset → All</strong>) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.</p>
+<p>⚠️ <strong>Note:</strong> A normal reset (<strong>Settings → General → Data → All</strong>) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.</p>
 </blockquote>
 <h2 id="_fg8gkhmr94zb">Graviton M2</h2>
 <h3>Front</h3>
@@ -897,10 +898,10 @@ with a 1/4-inch (6.35mm) stereo cable.</li>
 <li><strong>Control Voltage:</strong> Send control voltage to CV inputs, or drive the
 expression inputs of synths and pedals, with a 1/4-inch (6.35mm)
 stereo cable.</li>
-<li><strong>USB:</strong> MIDI to and from a computer over a Type-C cable (the M2 can
+<li><strong>USB:</strong> MIDI (and optional virtual USB keyboard) to and from a computer over a Type-C cable (the M2 can
 be USB bus powered).</li>
 <li><strong>USB Host:</strong> MIDI to and from other USB MIDI devices (supports up to
-6 devices simultaneously via a USB hub). It can also power other devices,
+6 devices simultaneously via a USB hub), plus standard <strong>USB keyboards</strong>, <strong>USB mice</strong>, and <strong>FAT32 USB flash drives</strong> (for backups). It can also power other devices,
 or charge <strong>XY/EC Controllers</strong> and <strong>F6W/F10W</strong> footswitches.</li>
 </ul>
 <blockquote>
@@ -919,7 +920,7 @@ device returns to its factory settings.</li>
 <blockquote>
 <p>⚠️ <strong><em>Note:</em>* Use </strong>either<strong> the 3.5mm MIDI In </strong>or*<em> the 5-pin
 MIDI In — not both at the same time.</em></p>
-<p>⚠️ <strong>Note:</strong> A normal reset (<strong>Settings → General → Reset → All</strong>) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.</p>
+<p>⚠️ <strong>Note:</strong> A normal reset (<strong>Settings → General → Data → All</strong>) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.</p>
 </blockquote>
 <h1 id="_5icelzvbjzk9">Chapter B: Basic Workflow</h1>
 <p>The workflow can be summarized in 4 steps:</p>
@@ -1011,17 +1012,17 @@ change).</p>
 <tr>
 <td><strong>USB</strong></td>
 <td>USB-C cable, <strong>USB-C</strong> port → computer / iOS device (also powers Graviton)</td>
-<td><strong>USB</strong> → <strong>Device</strong></td>
+<td><strong>USB</strong> → <strong>Mode</strong> → <strong>Device</strong> (or <strong>Device + Keyboard</strong>)</td>
 </tr>
 <tr>
 <td><strong>USB Host</strong></td>
-<td>USB-A cable, <strong>USB-A</strong> port → device or USB hub (up to 6 devices; Graviton needs its own 9V DC power)</td>
-<td><strong>USB</strong> → <strong>Host</strong></td>
+<td>USB-A cable, <strong>USB-A</strong> port → device or USB hub (up to 6 MIDI devices, plus USB keyboard, mouse, or FAT32 backup drive; Graviton needs its own 9V DC power)</td>
+<td><strong>USB</strong> → <strong>Mode</strong> → <strong>Host</strong></td>
 </tr>
 <tr>
 <td><strong>Bluetooth</strong></td>
 <td>Wireless, no cable</td>
-<td><strong>Bluetooth</strong> → pair</td>
+<td><strong>Bluetooth</strong> → <strong>Mode</strong> → <strong>Peripheral</strong> / <strong>Central</strong></td>
 </tr>
 </tbody>
 </table>
@@ -1159,15 +1160,15 @@ edit Presets in <strong>Home → Preset Editor</strong> — see
 </tr>
 <tr>
 <td><strong>Control</strong></td>
-<td>Program and play with buttons, pedals, knobs, MIDI In, and Modeler control (Kemper, Fractal, Nano Cortex).</td>
+<td>Program and play with buttons, pedals, knobs, MIDI In, and dedicated Modeler control (Kemper, Fractal, Nano Cortex, Helix, Quad Cortex, TONEX, Tone Master Pro, Ampero II).</td>
 </tr>
 <tr>
 <td><strong>Utilities</strong></td>
-<td>Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi Import / Export), Bulk Edit, and wireless Remote Control.</td>
+<td>Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi and USB flash drive Import / Export), Bulk Edit, and wireless Remote Control.</td>
 </tr>
 <tr>
 <td><strong>Settings</strong></td>
-<td>Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, and the 16-color palette.</td>
+<td>Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, the 16-color palette, and firmware Update.</td>
 </tr>
 </tbody>
 </table>
@@ -1430,8 +1431,13 @@ allowed for that pedal (0-3.3V, 0-5V, or 0-9V).</li>
 </ul>
 <blockquote>
 <p>Example: to start Bank 2 with the same clean tone as Bank 1,
-long-touch Preset 1 → <strong>Copy Preset</strong> → Preset 11, then adjust only
-what's different.</p>
+long-touch Preset 1 → <strong>Copy Preset</strong> → tap Preset 11 → <strong>Confirm</strong>, then
+adjust only what's different. <strong>Multi-paste Copy:</strong> after you tap
+<strong>Confirm</strong>, Graviton stays in Copy mode (and the top-left <strong>Cancel</strong> button
+becomes <strong>Done</strong>) so you can keep tapping additional destination slots and
+pasting into as many slots as you need before tapping <strong>Done</strong> — this works
+across Presets, Songs, Setlists, SysEx, Expression, Tracking, and LFO
+libraries.</p>
 </blockquote>
 <h3 id="_bank_management">Bank Management</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-manage-bank.png"></p>
@@ -2392,7 +2398,7 @@ Kemper or </em><em>(Offline)</em><em> if no response is heard. Changing </em><em
 <tr>
 <td><strong>Backup</strong></td>
 <td>10 on-device backup slots</td>
-<td>Save, load, rename, delete, or Wi-Fi Import / Export full rig backups</td>
+<td>Save, load, rename, delete, or Wi-Fi / USB flash drive Import &amp; Export full rig backups</td>
 </tr>
 <tr>
 <td><strong>Bulk Edit</strong></td>
@@ -2600,13 +2606,20 @@ message.</p>
 <p><img class="ui-shot" alt="" src="assets/ui_utilities-backup.png"></p>
 <p>Save all your data — <strong>Presets</strong>, <strong>Songs</strong>, <strong>Setlists</strong>, <strong>Settings</strong>, and more — into up to <strong>10 Backup slots</strong> (e.g. one per rig) and switch between them in seconds.</p>
 <ul>
-<li><strong>Slot info &amp; cross-model loading:</strong> Long-touching a populated slot shows its <strong>Device</strong>, <strong>Software Version</strong>, and <strong>Size</strong> alongside <strong>Save</strong>, <strong>Load</strong>, <strong>Rename</strong>, and <strong>Delete</strong>. Loading a backup from a different Graviton model (e.g. M1 onto M2) asks for an extra confirmation; <strong>all Graviton M2 units count as the same device</strong>.</li>
-<li><strong>Auto Backup:</strong> By default, Graviton automatically saves your current data into a free slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>OTA firmware update</strong> — without overwriting any other backup (if an <strong>Auto Backup</strong> slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). Toggle in <strong>Settings → General → Reset → Auto Backup</strong>.</li>
-<li><strong>IMPORT / EXPORT:</strong> Reboots into Wi-Fi Import / Export mode so you can <strong>Save</strong>, <strong>Load</strong>, <strong>Export (.bak)</strong>, <strong>Import (.bak)</strong>, <strong>Rename</strong>, or <strong>Delete</strong> backup slots from a browser under <strong>Utilities › Backup</strong>.</li>
+<li><strong>Slot info &amp; cross-model loading:</strong> Long-touching a populated slot shows its <strong>Device</strong>, <strong>Software Version</strong>, and <strong>Size</strong> alongside <strong>Save</strong>, <strong>Load</strong>, <strong>Rename</strong>, <strong>Copy</strong>, <strong>Swap</strong>, and <strong>Delete</strong>. Loading a backup from a different Graviton model (e.g. M1 onto M2) asks for an extra confirmation; <strong>all Graviton M2 units count as the same device</strong>.</li>
+<li><strong>Auto Backup:</strong> By default, Graviton automatically saves your current data into a free slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>OTA firmware update</strong> — without overwriting any other backup (if an <strong>Auto Backup</strong> slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). Toggle in <strong>Settings → General → Data → Auto Backup</strong>.</li>
+<li><strong>IMPORT / EXPORT (Wi-Fi):</strong> Reboots into Wi-Fi Import / Export mode so you can <strong>Save</strong>, <strong>Load</strong>, <strong>Export (.bak)</strong>, <strong>Import (.bak)</strong>, <strong>Rename</strong>, or <strong>Delete</strong> backup slots from a browser under <strong>Utilities › Backup</strong>.</li>
+<li><strong>USB Flash Drive (Backup Only):</strong> In <strong>USB → Mode → Host</strong> (unit powered from 9V DC), plugging in a <strong>FAT16 / FAT32</strong> USB flash drive automatically adds <strong>Export to USB</strong> and <strong>Import from USB</strong> to the Backup slot menu (on empty slots, <strong>Save</strong> and <strong>Import from USB</strong>).<ul>
+<li><strong>Export to USB</strong> saves the selected slot as a <code>.bak</code> file in the <code>/Graviton/</code> folder on the drive.</li>
+<li><strong>Import from USB</strong> lists <code>.bak</code> files from <code>/Graviton/</code> and the drive root (4 per page), asks for overwrite confirmation on populated slots, and verifies the backup header and CRC before writing.</li>
+<li>If a drive is formatted as exFAT/NTFS or unreadable, <strong>Settings → General → USB</strong> shows <strong>Mode (USB: Format FAT32)</strong> or <strong>Mode (USB Drive Error)</strong>.</li>
+<li><em>Backup only:</em> USB flash drives are strictly for <code>.bak</code> backup files — firmware updates remain <strong>Wi-Fi OTA only</strong> (<code>.bin</code> and non-<code>.bak</code> files are ignored).</li>
+</ul>
+</li>
 </ul>
 <h2 id="_utilities_bulk_edit">Utilities › Bulk Edit</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_utilities-bulk-edit.png"></p>
-<p>Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open <strong>Select a View → Utilities → Bulk Edit</strong> (or <strong>Preset Library → Options → Bulk Edit Bank</strong> to start pre-filled for the current bank). The exact same 6 tools are also available in <strong>Remote Control</strong>. Every tab uses <strong>PREVIEW &amp; APPLY</strong> to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect <strong>Save Lock</strong>.</p>
+<p>Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open <strong>Select a View → Utilities → Bulk Edit</strong> (or <strong>Preset Library → Options → Bulk Edit Bank</strong> to start pre-filled for the current bank). The exact same 6 tools are also available in <strong>Remote Control</strong>. Where a tool asks for a specific <strong>Preset</strong>, <strong>Song</strong>, <strong>Setlist</strong>, or <strong>SysEx</strong> slot, tapping the field opens the live library target screen so you can pick the slot visually instead of typing numbers. Every tab uses <strong>PREVIEW &amp; APPLY</strong> to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect <strong>Save Lock</strong>.</p>
 <ul>
 <li><strong>Bulk Copy:</strong> Choose <strong>Copy What</strong> (<strong>Presets</strong>, <strong>Message</strong>, <strong>Songs</strong>, <strong>Setlists</strong>, or <strong>SysEx</strong>) to copy one item across a destination range or <strong>All</strong>. For <strong>Message</strong>, long-press any message in <strong>Preset Editor</strong> (or <strong>Expression</strong> / <strong>Tracking</strong> editor) to copy it to the clipboard, paste or insert it individually, or bulk-append a copied preset message across banks and preset slots (presets already at the 16-message max are skipped).</li>
 <li><strong>Edit Presets:</strong> Batch-set <strong>Color</strong>, <strong>MIDI Out</strong> ports, <strong>Toggle</strong> mode, or <strong>Stomp</strong> across <strong>1 Bank</strong>, a <strong>Bank Range</strong>, or <strong>All Banks</strong> (for <strong>All Presets</strong> or a single preset slot).</li>
@@ -2694,7 +2707,7 @@ brief BLE latency.</p>
 <tbody>
 <tr>
 <td><strong>General</strong></td>
-<td><strong>Display</strong>, <strong>TRS</strong>, <strong>Pedals</strong>, <strong>USB</strong> (page 1); <strong>Bluetooth</strong>, <strong>Pairing</strong>, <strong>Reset</strong>, <strong>Update</strong> (page 2)</td>
+<td><strong>Display</strong>, <strong>TRS</strong>, <strong>Pedals</strong>, <strong>USB</strong> (page 1); <strong>Bluetooth</strong>, <strong>Pairing</strong>, <strong>Data</strong>, <strong>About</strong> (page 2)</td>
 </tr>
 <tr>
 <td><strong>MIDI</strong></td>
@@ -2711,6 +2724,10 @@ brief BLE latency.</p>
 <tr>
 <td><strong>Colors</strong></td>
 <td>Customize the <strong>16-color palette</strong> (RGB/HSL sliders, Hex entry, and per-slot factory Reset)</td>
+</tr>
+<tr>
+<td><strong>Update</strong></td>
+<td>Over-the-air firmware <strong>Update / Rollback</strong> over Wi-Fi</td>
 </tr>
 </tbody>
 </table>
@@ -2802,30 +2819,65 @@ pedal’s curve so it behaves more linearly).</li>
 </ul>
 <h4>USB</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-usb.png"></p>
+<p><img class="ui-shot" alt="" src="assets/ui_popup-usb-mode.png"></p>
 <p>The Graviton M1/M2 can act as either a USB Device or a USB Host. (A USB
-Device can only connect to a USB Host, and vice versa.)</p>
+Device can only connect to a USB Host, and vice versa.) Tap the <strong>Mode</strong>
+button to choose from the 1×3 <strong>USB Mode</strong> picker (<strong>Device</strong>, <strong>Device +
+Keyboard</strong>, or <strong>Host</strong> — switching modes asks <strong>Restart to take effect ?</strong>).</p>
 <ul>
-<li><strong>Device</strong> (USB Type-C port): Connect the M1/M2 to a computer, phone,
-or tablet (these are always USB Hosts), or any other device with a USB
-Host port.</li>
+<li><strong>Device</strong> (USB Type-C port): Connect the M1/M2 as a USB MIDI device to a
+computer, phone, or tablet (these are always USB Hosts), or any other device
+with a USB Host port.</li>
+<li><strong>Device + Keyboard</strong> (USB Type-C port): Combines USB MIDI with a virtual
+USB keyboard. Use it with <strong>Keystroke</strong> messages to send keyboard shortcuts to
+DAWs, computers, and iOS/Android devices — such as Ableton Live, Logic Pro, or
+presentation/chart apps. The status header shows <strong>Mode (Connected, KB)</strong> when
+connected.</li>
 </ul>
 <blockquote>
-<p>In this mode the M1/M2 can be powered and connected with a single USB
-cable (bus-powered). Make sure the host port can supply enough power
-(1A or more).</p>
+<p>In <strong>Device</strong> or <strong>Device + Keyboard</strong> mode, the M1/M2 can be powered and
+connected with a single USB-C cable (bus-powered). Make sure the host port
+can supply enough power (1A or more).</p>
 </blockquote>
 <ul>
-<li><strong>Keyboard On/Off</strong>: Turns the Graviton M1/M2 into a virtual USB
-keyboard. Use it with <strong>Keystroke</strong> messages to control DAWs,
-computers, and iOS devices — especially DAWs with lots of keyboard
-shortcuts, such as Ableton Live.</li>
-<li><strong>Rename</strong> (<strong>Off</strong> / <strong>On</strong>): Tap <strong>Rename</strong> when <strong>Off</strong> to type a
-custom USB device name (the unit restarts). When <strong>On</strong>, tap <strong>Rename</strong>
+<li><strong>Rename</strong> (<strong>Off</strong> / <strong>On</strong>, Device modes): Tap <strong>Rename</strong> when <strong>Off</strong> to
+type a custom USB device name (the unit restarts). When <strong>On</strong>, tap <strong>Rename</strong>
 again to turn custom naming off and restore the default name. Useful when
 several Graviton M1/M2 units connect through a USB hub.</li>
-<li><strong>Host</strong> (USB Type-A port): Connect other USB MIDI devices (e.g.
-pedals, MIDI controllers) — supports up to <strong>6 USB MIDI devices</strong>
-simultaneously via a USB hub.</li>
+<li><strong>Host</strong> (USB Type-A port): Connect external USB devices directly or through
+a USB hub (up to 2 hub tiers). The status header updates live with connected
+devices — for example <strong>Mode (Connected)</strong>, <strong>Mode (Connected: 2)</strong>,
+<strong>Mode (2 MIDI, KB+MS+USB)</strong>, <strong>Mode (USB: Format FAT32)</strong>, or <strong>Mode (USB Drive Error)</strong>.<ul>
+<li><strong>USB MIDI devices:</strong> Connect up to <strong>6 USB MIDI devices</strong> simultaneously
+(e.g. pedals, modelers, synths, MIDI controllers).</li>
+<li><strong>USB Keyboard (HID Boot-Protocol):</strong> Plug in a standard USB keyboard,
+numpad, presentation clicker, or HID USB footswitch (alone or behind a hub
+alongside USB MIDI devices):<ul>
+<li><em>Text &amp; popup entry:</em> Type directly into any on-screen keyboard or
+keypad (naming, Search Gear, SysEx hex, numbers, BPM, PIN, Wi-Fi
+password) with <code>Backspace</code>/<code>Delete</code>, <code>Left</code>/<code>Right</code>/<code>Home</code>/<code>End</code>,
+<code>Ctrl+Backspace</code>/<code>Ctrl+U</code> (clear), <code>Enter</code> (confirm), <code>Esc</code> (Back on
+popups), and CapsLock/NumLock LED feedback.</li>
+<li><em>Live playing triggers</em> (on <strong>Preset Library</strong>, <strong>Playing Song</strong>, and
+<strong>Live</strong> when no popup is open): <code>1</code>–<code>9</code> / <code>0</code> and <code>F1</code>–<code>F10</code> trigger
+Presets <strong>1–10</strong> (Bank or Song mode), <code>Left</code>/<code>PgUp</code> and <code>Right</code>/<code>PgDn</code>
+step Bank or Song, <code>Up</code>/<code>Down</code> step Preset Prev/Next, and <code>Space</code>/<code>F12</code>
+triggers <strong>Tap Tempo</strong> (key repeat is blocked on live triggers so
+holding a key will not double-fire).</li>
+</ul>
+</li>
+<li><strong>USB Mouse (HID Boot-Protocol):</strong> Plug in a standard USB mouse or
+touchpad to control the screen with an on-screen pointer alongside touch.
+<strong>Left-click / drag</strong> works like touch, <strong>Right-click</strong> goes Back on
+popups, and the <strong>Scroll wheel</strong> steps paged popups up/down. The cursor
+auto-hides after <strong>15 seconds</strong> of inactivity (or when touched/unplugged),
+and mouse input respects <strong>Touch Lock</strong> and <strong>Touch Calibration</strong>.</li>
+<li><strong>USB Flash Drive (FAT16 / FAT32 — Backup Only):</strong> Plug in a FAT32 USB
+drive to <strong>Export to USB</strong> and <strong>Import from USB</strong> <code>.bak</code> backup files
+directly inside <a href="#_utilities_backup">Utilities › Backup &amp; Import Export</a>.
+Firmware updates remain <strong>Wi-Fi OTA only</strong>.</li>
+</ul>
+</li>
 </ul>
 <blockquote>
 <p>Host mode needs the M1/M2 powered from 9V. It can also power connected
@@ -2833,11 +2885,12 @@ devices through its USB-A port, so make sure the 9V adapter can supply
 enough current — use an externally powered USB hub when connecting
 multiple bus-powered devices.</p>
 </blockquote>
-<p><em>⚠️ </em><em>Note</em><em>: USB MIDI doesn't work with both the </em><em>USB</em><em> (Type-C) and
+<p><em>⚠️ </em><em>Note</em><em>: USB doesn't work with both the </em><em>USB</em><em> (Type-C) and
 </em><em>USB Host</em><em> (Type-A) ports plugged in. Connect only one at a time and
 set the USB mode to match.</em></p>
 <h4>Bluetooth</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-bluetooth.png"></p>
+<p><img class="ui-shot" alt="" src="assets/ui_popup-ble-mode.png"></p>
 <p>The Graviton M1/M2 can take either the Bluetooth <strong>Peripheral</strong> or
 <strong>Central</strong> role. (A Peripheral can only connect to a Central, and vice
 versa.) A Peripheral broadcasts its presence (advertising); a Central
@@ -2846,10 +2899,27 @@ scans for advertising Peripherals and starts the connection (pairing).</p>
 as long as the other device supports it too. When a Bluetooth MIDI device
 is connected, a light blue <strong>Bluetooth</strong> logo appears in the title bar.</p>
 <ul>
-<li><strong>Mode</strong>: <strong>Off</strong> / <strong>Peripheral</strong> / <strong>Central</strong>. <strong>Off</strong> disables
-BLE (<strong>Restart to take effect ?</strong>).</li>
+<li><strong>Mode</strong>: Tap to open the 2×2 <strong>Bluetooth Mode</strong> picker — <strong>Off</strong>,
+<strong>Peripheral</strong>, <strong>Peripheral + Keyboard</strong>, or <strong>Central</strong> (switching modes
+asks <strong>Restart to take effect ?</strong>).<ul>
+<li><strong>Off</strong> disables BLE.</li>
+<li><strong>Peripheral</strong> enables Bluetooth LE MIDI peripheral mode.</li>
+<li><strong>Peripheral + Keyboard</strong> adds a wireless Bluetooth HID keyboard
+alongside BLE MIDI so <strong>Keystroke</strong> messages work wirelessly on macOS,
+Windows, iOS, iPadOS, and Android with no USB cable. When a host connects
+to the keyboard service, the status header shows <strong>Mode (Connected: N, KB)</strong>.</li>
 </ul>
-<h5>Peripheral</h5>
+</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Re-pair when switching Keyboard on/off:</strong> When switching into
+<strong>Peripheral + Keyboard</strong> — or back from <strong>Peripheral + Keyboard</strong> to
+<strong>Peripheral</strong> — the confirmation prompt reminds you to <strong>re-pair
+your computer or tablet if already paired</strong> ("Forget This Device" on the
+host, then pair again) so the host refreshes the added/removed Bluetooth
+keyboard profile.</p>
+</blockquote>
+<h5>Peripheral (and Peripheral + Keyboard)</h5>
 <p>Connect to computers, phones, tablets, or Bluetooth MIDI devices in the
 Central role.</p>
 <ul>
@@ -2859,23 +2929,29 @@ Bluetooth devices when they scan.<ul>
 <li><strong>Auto</strong> (default): For connecting to a <strong>single</strong> Central
 device. Advertising stops after a successful connection and
 resumes if disconnected.</li>
-<li><strong>Always</strong>: For connecting to <strong>multiple</strong> Central devices.
-Switch back to <strong>Off</strong> afterward to avoid unwanted connections
-from unpaired devices.</li>
+<li><strong>Always</strong>: For connecting to <strong>multiple</strong> Central devices (up to 3 —
+for example a CME WIDI plus a computer or iPad). Leave <strong>Always</strong> on if
+you want multiple Central devices to auto-reconnect after a power cycle;
+on a crowded stage, you can switch to <strong>Off</strong> after all devices are
+connected to prevent unpaired gear from grabbing an open slot.</li>
 </ul>
 </li>
 <li><strong>Rename</strong> (<strong>Off</strong> / <strong>On</strong>): Tap <strong>Rename</strong> when <strong>Off</strong> to type
-a custom advertising name (the unit restarts). When <strong>On</strong>, tap
-<strong>Rename</strong> again to turn custom naming off and restore the default
-name.</li>
+a custom advertising name (the unit restarts). When <strong>On</strong>, tap <strong>Rename</strong>
+again to turn custom naming off and restore the default name.</li>
 <li><strong>Paired › Manage:</strong> Lists bonded hosts (iPhone, iPad, Mac, and
-similar) by name. Tap one to <strong>Forget</strong> it — for example a stale
-iPhone link that keeps stalling on "Connecting…". Also choose
-<strong>Forget This Device</strong> on the iPad or Mac when needed.</li>
+similar) by name — in <strong>Peripheral + Keyboard</strong> mode, an active keyboard
+host is tagged <strong>(KB)</strong> so you can tell your computer or tablet apart from
+a WIDI adapter. Tap a host to <strong>Forget</strong> it — for example a stale iPhone
+link that keeps stalling on "Connecting…". Also choose <strong>Forget This
+Device</strong> on the iPad or Mac when needed.</li>
 </ul>
 <blockquote>
 <p>In Peripheral mode the M1/M2 can pair with up to 3 Central devices.
-Pair from each Central device separately.</p>
+Pair from each Central device separately. In <strong>Peripheral + Keyboard</strong> mode,
+pair through your computer, phone, or tablet's regular system Bluetooth
+settings so the OS connects the keyboard profile (MIDI apps can connect over
+the same link).</p>
 </blockquote>
 <h5>Central</h5>
 <p>Connect to other Bluetooth MIDI devices that are advertising (in the
@@ -2913,54 +2989,65 @@ device from anything it was paired with before. Then <strong>Search</strong> →
 </ul>
 <blockquote>
 <p>⚠️ <strong><em>Note:</em>* For </strong>1-to-1 MIDI connections<strong>, you can use </strong>either
-option<strong>. For </strong>CME WIDI Groups<strong>, use </strong>Option 1<strong>. For </strong>other
-brands or custom MIDI groups<strong>, try </strong>either option*<em> and see which
-works best for your setup.</em></p>
+option<strong>. For </strong>CME WIDI Groups<strong>, use </strong>Option 1<strong>. Want wireless
+</strong>Keystroke<strong> messages on a computer or tablet at the same time as WIDI?
+Use </strong>Option 1<strong> with </strong>Peripheral + Keyboard<strong> mode and </strong>Advertising →
+Always<strong> so both your WIDI and your computer/tablet connect simultaneously.
+For </strong>other brands or custom MIDI groups<strong>, try </strong>either option*<em> and see
+which works best for your setup.</em></p>
 </blockquote>
 <h5>macOS</h5>
 <ul>
-<li>Set the M1/M2 to <strong>Peripheral</strong> mode.</li>
-<li>On your Mac, open <strong>Audio MIDI Setup</strong> → <strong>Window</strong> → <strong>Show MIDI
-Studio</strong>, click the button with the <strong>Bluetooth</strong> logo → select
-<strong>Graviton M1/M2 BLE</strong> → <strong>Connect</strong>.</li>
-<li>Then select <strong>Graviton M1/M2 BLE</strong> as the MIDI input/output in
-your DAW or app.</li>
+<li>For MIDI only, set the M1/M2 to <strong>Peripheral</strong> mode, open <strong>Audio MIDI
+Setup</strong> → <strong>Window</strong> → <strong>Show MIDI Studio</strong>, click the <strong>Bluetooth</strong> icon
+→ select <strong>Graviton M1/M2 BLE</strong> → <strong>Connect</strong>, then select it in your DAW
+or app.</li>
+<li>For wireless <strong>Keystroke</strong> messages (or MIDI + Keystrokes together), set
+the M1/M2 to <strong>Peripheral + Keyboard</strong> mode and pair <strong>Graviton M1/M2 BLE</strong>
+in macOS <strong>System Settings → Bluetooth</strong>.</li>
 </ul>
 <blockquote>
-<p>⚠️ <em><strong>Note</strong>: The M1/M2 won’t appear in the system Bluetooth settings
-like regular devices such as headphones or speakers.</em></p>
+<p>⚠️ <strong><em>Note</em>*: In </strong>Peripheral<strong> (MIDI-only) mode, the M1/M2 won’t appear
+in system Bluetooth settings like headphones or speakers — use </strong>Audio
+MIDI Setup<strong> instead. In </strong>Peripheral + Keyboard*<em> mode, it appears in
+system Bluetooth settings as a keyboard.</em></p>
 </blockquote>
 <h5>iOS / Android</h5>
 <ul>
-<li>Set the M1/M2 to <strong>Peripheral</strong> mode.</li>
-<li>On the phone or tablet, scan and connect from the Bluetooth or
-settings page of the <strong>app you're using</strong>.</li>
+<li>For MIDI only, set the M1/M2 to <strong>Peripheral</strong> mode and connect from the
+Bluetooth or settings page of the <strong>app you're using</strong>.</li>
+<li>For wireless <strong>Keystroke</strong> messages, set the M1/M2 to <strong>Peripheral +
+Keyboard</strong> mode and pair <strong>Graviton M1/M2 BLE</strong> in iOS/iPadOS or Android
+<strong>Settings → Bluetooth</strong>.</li>
 </ul>
 <blockquote>
-<p>⚠️ <em><strong>Note</strong>: The M1/M2 won’t appear in the iOS or Android system
-Bluetooth settings like regular devices such as headphones or
-speakers.</em></p>
+<p>⚠️ <strong><em>Note</em>*: In </strong>Peripheral<strong> (MIDI-only) mode, the M1/M2 won’t appear
+in iOS or Android system Bluetooth settings. In </strong>Peripheral + Keyboard*<em>
+mode, it pairs in system Bluetooth settings as a keyboard (on iPad/iPhone,
+connecting a Bluetooth keyboard may hide the on-screen touch keyboard until
+toggled).</em></p>
 </blockquote>
 <h5>Windows</h5>
 <ul>
-<li>Set the M1/M2 to <strong>Peripheral</strong> mode.</li>
+<li>Set the M1/M2 to <strong>Peripheral</strong> (MIDI only) or <strong>Peripheral + Keyboard</strong>
+(MIDI + wireless keystrokes).</li>
 <li>Windows 10: <strong>Devices</strong> → change <strong>Devices discovery</strong> to
 <strong>Advanced</strong> → <strong>Add Device</strong> → <strong>Graviton M1/M2 BLE</strong>.</li>
 <li>Windows 11: <strong>Settings</strong> → <strong>Bluetooth &amp; devices</strong> → <strong>Add
 Device</strong> → <strong>Show more</strong> → <strong>Graviton M1/M2 BLE</strong>.</li>
-<li>Once paired, you need a UWP app from the Microsoft Store to
-connect and route MIDI to your software, for example:<ul>
+<li>For MIDI routing in <strong>Peripheral</strong> or <strong>Peripheral + Keyboard</strong> mode, use
+a UWP MIDI app from the Microsoft Store, for example:<ul>
 <li><strong>MIDIberry BLE</strong> — connects to BLE MIDI devices.</li>
 <li><strong>BLE MIDI Tester</strong> — for testing the connection.</li>
 </ul>
 </li>
 </ul>
 <blockquote>
-<p>⚠️ <strong><em>Note</em>*: BLE MIDI devices like </strong>Graviton M1/M2<strong> will appear as
-</strong>"Not connected"<strong> or </strong>"Disconnected"<strong> in </strong>Windows Bluetooth
-Settings<strong> if no UWP (Universal Windows Platform) app is actively
-using them. This is </strong>normal behavior<strong> — the BLE MIDI connection is
-</strong>app-driven*<em>, not system-level like classic Bluetooth audio or HID.</em></p>
+<p>⚠️ <strong><em>Note</em>*: In </strong>Peripheral<strong> (MIDI-only) mode, </strong>Graviton M1/M2<strong>
+shows as </strong>"Not connected"<strong> or </strong>"Disconnected"<strong> in </strong>Windows Bluetooth
+Settings<strong> until a UWP MIDI app opens it — this is normal because BLE MIDI
+is app-driven. In </strong>Peripheral + Keyboard*<em> mode, Windows keeps the
+keyboard link connected at the OS level.</em></p>
 </blockquote>
 <h5>Other Bluetooth MIDI devices (advertising)</h5>
 <ul>
@@ -2998,7 +3085,7 @@ Gestures</a>. Footswitch debounce and calibration are
 in <strong>General › Pedals</strong>. MIDI timing and options (<strong>Message Delay</strong>, <strong>PC Offset</strong>, <strong>Redundant PC</strong>, <strong>Exp / LFO Rate</strong>, <strong>Exp on Switch</strong>, <strong>Same-Port Thru</strong>) are in <a href="#_midi_options">Settings ›
 MIDI › MIDI Options</a>. Backups and Wi-Fi <strong>Import
 Export</strong> are in <a href="#_utilities_backup">Utilities › Backup &amp; Import Export</a>.</p>
-<h4>Reset</h4>
+<h4>Data</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-reset.png"></p>
 <table>
 <thead>
@@ -3028,41 +3115,15 @@ factory firmware and <strong>erases Backups</strong> too. Use it only as a last
 resort — <strong>Reset All</strong> is enough in most cases. See <a href="#_kjru78ytccq5">Graviton
 M1</a> / <a href="#_fg8gkhmr94zb">Graviton M2</a>.</li>
 </ul>
-<h4>Update</h4>
-<p><img class="ui-shot" alt="" src="assets/ui_settings-update.png"></p>
+<h4>About</h4>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-about.png"></p>
+<p>Shows unit information and built-in diagnostics at a glance:</p>
 <ul>
-<li><strong>Update / Rollback</strong>: Update firmware over Wi-Fi (needs internet access) with no computer required.<ul>
-<li>Entering <strong>Update</strong> mode connects to your last saved Wi-Fi right at boot (or scans if none is saved) and checks the update server before opening <strong>Software Update</strong>.</li>
-<li>Tap <strong>CHANGE WI-FI</strong> at the top right (or <strong>Scan for Wi-Fi</strong> / <strong>Saved Wi-Fi</strong> if a connection or server check fails) to switch networks, <strong>Forget</strong> a saved network, or <strong>Clear All</strong> (tap twice to confirm).</li>
-<li><strong>Latest Beta</strong>: Try the newest features before their official
-release.</li>
-<li><strong>Latest Stable</strong>: Tested and recommended for regular use.</li>
-<li><strong>Previous Stable</strong>: Go back to this if the latest <strong>Stable</strong>
-introduced a bug.</li>
+<li><strong>Model</strong>: Hardware model (e.g. <strong>Graviton M1</strong> / <strong>Graviton M2</strong>).</li>
+<li><strong>Firmware</strong>: Installed firmware version.</li>
+<li><strong>ID</strong>: Unique device identifier.</li>
+<li><strong>Diagnostics → View</strong>: Opens the on-device diagnostics view (system health, RAM, USB, and BLE status) for troubleshooting or support.</li>
 </ul>
-</li>
-<li>You can switch between <strong>Beta</strong> and <strong>Stable</strong> at any time without
-losing your data.</li>
-<li>While an update is downloading, you can tap the <strong>Back</strong> (<strong>&lt;</strong>) arrow
-at any time to open <strong>Cancel Update</strong> (<strong>Stop Update</strong> / <strong>Continue</strong>) —
-your current firmware stays unchanged if you cancel.</li>
-<li>For gigging, stay on <strong>Stable</strong>.</li>
-</ul>
-<p><strong>If an update fails</strong> — possible causes and fixes:</p>
-<ul>
-<li><strong>Weak Wi-Fi signal</strong>: Move the M1/M2 closer to the router and try
-again.</li>
-<li><strong>No access to the router</strong>: Connect the M1/M2 to your phone's
-hotspot instead.</li>
-<li><strong>Weak or noisy power supply</strong>: A poor 9V/USB adapter can affect
-Wi-Fi reception. Try a different power source.</li>
-<li><strong>Interference nearby</strong>: Try updating somewhere else if possible.</li>
-</ul>
-<blockquote>
-<p>⚠️ <strong>Note:</strong> If you're updating from pre-4.6.5 and the update gets
-stuck in a crash loop, try turning off any connected Bluetooth
-devices. This was fixed in 4.6.5 and later.</p>
-</blockquote>
 <h3 id="_midi_settings">MIDI</h3>
 <p><strong>MIDI</strong> spans four pages along the bottom bar: <strong>MIDI Options</strong>, <strong>Port Routing</strong>, <strong>Thru Filter</strong>, and <strong>Channel Filter</strong>.</p>
 <h4 id="_midi_options">MIDI Options</h4>
@@ -3310,6 +3371,42 @@ messages.</li>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-colors.png"></p>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-color-edit.png"></p>
 <p>Customize Graviton's <strong>16-color palette</strong> (<strong>Color 1</strong>–<strong>Color 16</strong>) using <strong>RGB</strong> (<strong>0–255</strong>), <strong>HSL</strong> (<strong>H 0–359</strong>, <strong>S/L 0–100</strong>), or <strong>Hex (<code>#RRGGBB</code>)</strong> entry, or tap <strong>Reset</strong> to restore a slot's factory default. Changes preview live, update every Preset/Channel/tile using that slot, and save when you exit (or immediately in <strong>Remote Control</strong>).</p>
+<h3 id="_settings_update">Update</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-update.png"></p>
+<p>Open <strong>Select a View → Settings → Update</strong> to update or roll back firmware over Wi-Fi (needs internet access; no computer or USB drive required — firmware updates are Wi-Fi OTA only).</p>
+<ul>
+<li><strong>Update / Rollback</strong>:<ul>
+<li>Entering <strong>Update</strong> mode connects to your last saved Wi-Fi right at boot (or scans if none is saved) and checks the update server before opening <strong>Software Update</strong>.</li>
+<li>Tap <strong>CHANGE WI-FI</strong> at the top right (or <strong>Scan for Wi-Fi</strong> / <strong>Saved Wi-Fi</strong> if a connection or server check fails) to switch networks, <strong>Forget</strong> a saved network, or <strong>Clear All</strong> (tap twice to confirm).</li>
+<li><strong>Latest Beta</strong>: Try the newest features before their official
+release.</li>
+<li><strong>Latest Stable</strong>: Tested and recommended for regular use.</li>
+<li><strong>Previous Stable</strong>: Go back to this if the latest <strong>Stable</strong>
+introduced a bug.</li>
+</ul>
+</li>
+<li>You can switch between <strong>Beta</strong> and <strong>Stable</strong> at any time without
+losing your data.</li>
+<li>While an update is downloading, you can tap the <strong>Back</strong> (<strong>&lt;</strong>) arrow
+at any time to open <strong>Cancel Update</strong> (<strong>Stop Update</strong> / <strong>Continue</strong>) —
+your current firmware stays unchanged if you cancel.</li>
+<li>For gigging, stay on <strong>Stable</strong>.</li>
+</ul>
+<p><strong>If an update fails</strong> — possible causes and fixes:</p>
+<ul>
+<li><strong>Weak Wi-Fi signal</strong>: Move the M1/M2 closer to the router and try
+again.</li>
+<li><strong>No access to the router</strong>: Connect the M1/M2 to your phone's
+hotspot instead.</li>
+<li><strong>Weak or noisy power supply</strong>: A poor 9V/USB adapter can affect
+Wi-Fi reception. Try a different power source.</li>
+<li><strong>Interference nearby</strong>: Try updating somewhere else if possible.</li>
+</ul>
+<blockquote>
+<p>⚠️ <strong>Note:</strong> If you're updating from pre-4.6.5 and the update gets
+stuck in a crash loop, try turning off any connected Bluetooth
+devices. This was fixed in 4.6.5 and later.</p>
+</blockquote>
 <h2 id="_safe_mode_boot_issue">Safe Mode / Boot Issue</h2>
 <p>If the unit keeps crashing and restarting on its own (a crash loop),
 the next startup shows an <strong>Issue Detected</strong> screen (with crash details
@@ -3326,9 +3423,9 @@ they're what's causing the crash.</li>
 recovery to install a fix or roll back to a previous release.</li>
 <li><strong>Reset Settings</strong>: Restores default settings only. Presets,
 Songs, Setlists, Actions, and Backups are kept (same as <strong>General
-› Reset › Settings</strong>).</li>
+› Data › Settings</strong>).</li>
 <li><strong>Reset All</strong>: Full user-data wipe. <strong>Backup</strong> slots are kept
-(same as <strong>General › Reset › All</strong>).</li>
+(same as <strong>General › Data › All</strong>).</li>
 </ul>
 </li>
 </ul>
@@ -3350,7 +3447,15 @@ failing and Safe Mode doesn't fix it.</p>
 </tr>
 <tr>
 <td><strong>USB MIDI doesn't work</strong></td>
-<td>Connect <strong>either</strong> <strong>USB</strong> (Type-C, <strong>USB → Device</strong>) <strong>or</strong> <strong>USB Host</strong> (Type-A, <strong>USB → Host</strong> with 9VDC power) — never both at once.</td>
+<td>Connect <strong>either</strong> <strong>USB</strong> (Type-C, <strong>USB → Mode → Device</strong>) <strong>or</strong> <strong>USB Host</strong> (Type-A, <strong>USB → Mode → Host</strong> with 9VDC power) — never both at once.</td>
+</tr>
+<tr>
+<td><strong>USB flash drive shows "Format FAT32"</strong></td>
+<td>Reformat the USB drive as <strong>FAT32</strong> (exFAT and NTFS are not supported). Place <code>.bak</code> backup files in <code>/Graviton/</code> or the drive root; firmware updates are Wi-Fi OTA only.</td>
+</tr>
+<tr>
+<td><strong>Bluetooth keyboard doesn't type after switching mode</strong></td>
+<td>Forget Graviton in your computer or tablet's Bluetooth settings, then pair again after switching to <strong>Bluetooth → Mode → Peripheral + Keyboard</strong>.</td>
 </tr>
 <tr>
 <td><strong>XY / EC / FxW stop working during Remote Control</strong></td>
@@ -3609,7 +3714,7 @@ the continuous MIDI Clock tick stream).</li>
 <ul>
 <li><strong>Switch</strong>: Set relay / TRS switch state (<strong>M2</strong> or <strong>RV Adapter</strong>).</li>
 <li><strong>Control Voltage</strong>: Output a CV level (<strong>M2</strong> CV or <strong>RV Adapter</strong>).</li>
-<li><strong>Keystroke</strong>: Send a USB keyboard key press (<strong>Settings › General › USB › Keyboard On</strong>).</li>
+<li><strong>Keystroke</strong>: Send a USB or Bluetooth keyboard key press (<strong>Settings › General › USB › Mode → Device + Keyboard</strong>, or <strong>Settings › General › Bluetooth › Mode → Peripheral + Keyboard</strong>). Combine optional modifiers (<strong>Control</strong>, <strong>Shift</strong>, <strong>Option / Alt</strong>, <strong>Command / Windows</strong>) with any character or <strong>Special Keys</strong> (<strong>Return</strong>, <strong>Delete</strong>, <strong>Tab</strong>, <strong>Space</strong>, <strong>Arrow keys</strong>, <strong>Page Up</strong>, <strong>Page Down</strong>, <strong>Home</strong>, <strong>End</strong>, <strong>Esc</strong>, <strong>Insert</strong>, <strong>Caps Lock</strong>, and <strong>F1–F12</strong>) — works from Presets, Direct Messages, and the EC Knob.</li>
 </ul>
 <h4>Flow (tab)</h4>
 <ul>
@@ -3887,15 +3992,15 @@ footswitch inputs</li>
 Only</strong> jacks; same four MIDI Out types)</li>
 <li><strong>3.5mm TRS MIDI In</strong> — M2 only (Type A); use <strong>either</strong> this
 <strong>or</strong> 5-pin DIN MIDI In, not both</li>
-<li><strong>USB MIDI</strong> (Bus-powered)</li>
-<li><strong>USB Host MIDI</strong> (supports up to 6 devices via a USB hub; can power external devices)</li>
-<li><strong>Bluetooth LE MIDI</strong></li>
+<li><strong>USB MIDI &amp; Virtual Keyboard</strong> (Bus-powered; optional <strong>Device + Keyboard</strong> HID mode for <strong>Keystroke</strong> messages)</li>
+<li><strong>USB Host</strong> (up to 6 simultaneous USB MIDI devices via a USB hub, plus boot-protocol <strong>USB Keyboard</strong> for text entry and live preset/tap triggers, <strong>USB Mouse</strong> pointer/scroll control, and <strong>FAT16/FAT32 USB Flash Drive</strong> <code>.bak</code> backup export/import; can power external devices)</li>
+<li><strong>Bluetooth LE MIDI &amp; Virtual Keyboard</strong> (<strong>Peripheral</strong>, <strong>Peripheral + Keyboard</strong> wireless HID keyboard, and <strong>Central</strong> modes)</li>
 </ul>
 <h3>Connectivity &amp; Updates</h3>
 <ul>
 <li><strong>Wireless Remote Control (Browser)</strong> — use your phone, tablet, or computer as wireless displays and controllers (up to 2 browsers alongside the pedal screen — 3 displays total) over Router Wi-Fi or Direct Wi-Fi (independent screens on pedal and browser with live two-way sync; <strong>XY / EC / FxW</strong> wireless controllers work in Direct Wi-Fi mode)</li>
-<li><strong>WiFi-based user data Import/Export</strong></li>
-<li><strong>Over-the-Air software updates</strong> via WiFi</li>
+<li><strong>Wi-Fi &amp; USB Flash Drive</strong> user data backup Import/Export (<code>.bak</code>)</li>
+<li><strong>Over-the-Air software updates</strong> via Wi-Fi (OTA only)</li>
 </ul>
 <h2>Specifications</h2>
 <table>
