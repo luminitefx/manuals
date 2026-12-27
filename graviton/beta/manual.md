@@ -40,7 +40,7 @@ midi controller
         - [Footswitch Pedal](#_j701s11iqgx8)
         - [Expression Pedal](#_ikk1piy6wlsp)
         - [MIDI In](#_6863i4lrnsw6)
-        - [Modeler (Kemper, Fractal, Nano Cortex)](#_control_modeler)
+        - [Modeler](#_control_modeler)
     - [Utilities Views](#_utilities_views)
         - [LFO](#_utilities_lfo)
         - [Tracking](#_btf5osmmzks)
@@ -894,7 +894,7 @@ Buttons](#_twviy2in6jo0)).
 - **Knobs** — assign Actions or messages directly (Easy mode), or drive **Encoder** messages inside a Preset (Advanced mode). Pushing a knob works like a button and sends an Action.
 - **Expression messages** — sent as you sweep a pedal.
 
-**Modeler** on the same tab opens the dedicated **Modeler** control screen for **Kemper**, **Fractal Audio**, or **Neural DSP Nano Cortex** — see [Control › Modeler](#_control_modeler).
+**Modeler** on the same tab opens the dedicated **Modeler** control screen for **Kemper**, **Fractal Audio**, **Neural DSP Nano Cortex**, **Line 6 Helix / HX**, **Neural DSP Quad Cortex**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, or **Hotone Ampero II** — see [Control › Modeler](#_control_modeler).
 
 *📝 **Note:** Buttons work the same in every view — the same Actions,
 Multi-Tap, and settings. See [Control › Button Settings](#_control_button_settings)
@@ -1244,7 +1244,22 @@ receiving 10 recalls Preset 11, set **Offset** to **−1**.
 
 ## Control › Modeler
 
-Dedicated control screens for **Kemper** (Profiler / Player), **Fractal Audio** (Axe-Fx III / FM3 / FM9), and **Neural DSP Nano Cortex** (NanOS 2.1+). Tap the modeler name in the bottom-left corner (**Kemper**, **Fractal**, or **Nano**) at any time to switch between them via the **Modeler** picker — Graviton remembers your active modeler.
+Dedicated control screens for **8 guitar and bass modelers**: **Kemper** (Profiler / Player), **Fractal Audio** (Axe-Fx III / FM3 / FM9), **Neural DSP Nano Cortex** (NanOS 2.1+), **Line 6 Helix / HX**, **Neural DSP Quad Cortex**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, and **Hotone Ampero II**. Tap the modeler name in the bottom-left corner (**Kemper**, **Fractal**, **Nano**, **Helix**, **Quad**, **TONEX**, **Fender**, or **Ampero**) at any time to switch between them via the **Modeler** picker — Graviton remembers your active modeler, per-device **MIDI Channel**, and **Grid Mode**.
+
+### Two-Way Sync Support at a Glance
+
+Graviton supports both MIDI transmit (TX) and receive (RX) for every modeler in the list, across **DIN**, **USB** (Device & Host), and **BLE**. Real-world two-way sync depends on what the modeler hardware sends back:
+
+| Device | Real-world bidirectional? | What actually syncs back to Graviton |
+| --- | --- | --- |
+| **Kemper** | **Full (SysEx)** | Automatic: rig/slot names, active modules, Morph, tuner pitch/cents |
+| **Fractal** (Axe-Fx III / FM3 / FM9) | **Full (SysEx)** | Automatic: preset/scene names, live block layout & channels, tuner pitch/cents |
+| **Line 6 Helix / HX** | **Partial (auto MIDI PC/CC)** | Automatic (when **MIDI PC Tx** & **Snapshot CC Send** are On): preset number (`PC`) & active snapshot (`CC 69`). No preset/block names or tuner pitch. |
+| **Neural DSP Quad Cortex** | **Manual MIDI Out only** | Only syncs if you manually program *Preset MIDI Out* / footswitch MIDI messages on the Quad Cortex. |
+| **Neural DSP Nano Cortex** | **Manual MIDI Out only (USB-C)** | Only syncs over USB-C if you manually program per-preset MIDI Out (the 3.5 mm TRS jack is RX-only). |
+| **Fender Tone Master Pro** | **Manual MIDI Out only** | Only syncs if you manually program *Preset MIDI* / per-scene MIDI Out on the Tone Master Pro. |
+| **Hotone Ampero II** | **Manual MIDI Out only** | Only syncs if you manually program *FS MIDI* messages (over TRS MIDI Out). |
+| **IK Multimedia TONEX** | **No (TX-only in practice)** | TONEX Pedal never sends preset PC or block bypass CCs out on its own (**MIDI Out** is Off / Thru / Merge only), though Graviton still follows matching PC/CC if forwarded from a DAW or another controller. |
 
 ### Kemper (Profiler / Player)
 
@@ -1283,9 +1298,21 @@ Control a **Fractal Audio Axe-Fx III**, **FM3**, or **FM9** with live two-way fe
 
 Control a **Neural DSP Nano Cortex** (running **NanOS 2.1+**) over MIDI — toggle all 8 signal-chain blocks, step or jump across all 64 presets, tap tempo, and open the tuner.
 
-- **Setup:** Tap **Options** to match your Nano Cortex's **MIDI Channel** (1–16). Because Nano Cortex MIDI is one-way (TX-only), use **Block Mirror → Reset** in **Options** if on-screen block LEDs ever get out of sync with the pedal.
-- **Presets:** Use **`<` / `>`** in the bottom bar to step Presets, or tap the preset name in the top bar to jump straight to any Preset (**1–64**).
+- **Setup:** Tap **Options** (or the **Ch** badge in the top right) to match your Nano Cortex's **MIDI Channel** (1–16). If on-screen block LEDs get out of sync with the pedal, use **Block Mirror → Reset** in **Options**.
+- **Presets:** Use **`<` / `>`** in the bottom bar to step Presets, or tap the preset name in the top bar to jump straight to any Preset (**1–64**, displayed as **1A–16D**).
 - **Block tiles:** 8 tiles control **Gate**, **Capture**, **Cab / IR**, **Pre FX 1–2**, and **Post FX 1–3**, with **Tuner** and **Tap** in the bottom bar.
+
+### Helix / HX, Quad Cortex, TONEX, Tone Master Pro & Ampero II
+
+Each MIDI modeler uses the same fast 4×2 live layout with its own remembered **MIDI Channel** (1–16), preset/bank numbering, **Tuner**, **Tap**, and incoming PC/CC mirror sync on that device's channel.
+
+- **Options & Grid Mode:** Tap **Options** (or the **Ch** badge) to set the device's **MIDI Channel**, reset the local **Mirror**, or switch **Grid Mode** on dual-mode modelers (for example, **Snapshots** vs. **Stomps** on Helix / HX, or **Scenes** vs. **Stomps** on Quad Cortex).
+- **Presets & Patches:** Tap the top-bar title to jump directly to any preset/patch on the keypad, or use **`<` / `>`** in the bottom bar to step one at a time. Multi-bank units (**TONEX**, **Tone Master Pro**, **Ampero II**) automatically send Bank Select (`CC 0`) before `PC`.
+- **Line 6 Helix / HX:** 128 Presets (`PC 0–127`), **Snapshots 1–8** (`CC 69`) or **Stomps FS 1–8** (`CC 49–56`), **Tuner** (`CC 68`), **Tap** (`CC 64`). Turn on **MIDI PC Tx** and **Snapshot CC Send** in Helix *Global Settings → MIDI/Tempo* for automatic two-way preset and snapshot tracking.
+- **Neural DSP Quad Cortex:** 128 Presets (**1A–16H**, `PC 0–127`), **Scenes A–H** (`CC 43`) or **Stomps A–H** (`CC 35–42`), **Tuner** (`CC 45`), **Tap** (`CC 44`).
+- **IK Multimedia TONEX:** 150 Presets (**00A–49C**, Bank `CC 0` + `PC`), **Preset Active**, **Noise Gate**, **Comp**, **Mod**, **Delay**, **Reverb**, plus **Bank −** / **Bank +** (±3 presets), **Tuner** (`CC 9`), **Tap** (`CC 10`).
+- **Fender Tone Master Pro:** 504 Presets (Bank `CC 0` + `PC`), **Footswitch** (**FS 1–8**, discrete On/Off via `CC 30`) or **Scenes 1–8** (`CC 30`), **Tuner** (`CC 68`), **Tap** (`CC 64`).
+- **Hotone Ampero II:** 300 Patches (Bank `CC 0` + `PC`), **FX Slots** (**Slot A1–A6**, **B1–B2**, `CC 48–55`) or **Scenes** (**Scene 1–5** via `CC 25`, plus **Patch / Stomp**, **Unit Active**, and **Looper Menu**), **Tuner** (`CC 60`), **Tap** (`CC 76`).
 
 ## Utilities Views
 
@@ -2543,7 +2570,7 @@ footswitch inputs
     - Expression CC/PC, Clock BPM
     - Expression LFO (pedal sweeps an LFO parameter)
     - Ten global LFO engines (CC, CC14, NRPN, PC), plus LFO steps on buttons, Presets, and encoders
-    - Dedicated **Modeler** control screens: **Kemper Link** (Performance, Slot, effect tiles, tuner, morph, DLY/REV tails), **Fractal Audio Link** (Axe-Fx III / FM3 / FM9 presets, scenes, effect tiles + channels A–D, tuner, tap), and **Neural DSP Nano Cortex** (NanOS 2.1+ 8 blocks, 64 presets, tuner, tap)
+    - Dedicated **Modeler** control screens: **Kemper Link** (Performance, Slot, effect tiles, tuner, morph, DLY/REV tails), **Fractal Audio Link** (Axe-Fx III / FM3 / FM9 presets, scenes, effect tiles + channels A–D, tuner, tap), and MIDI control screens (TX + RX PC/CC mirror sync) for **Neural DSP Nano Cortex**, **Line 6 Helix / HX**, **Neural DSP Quad Cortex**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, and **Hotone Ampero II**
     - Clock screen with CC Clock, and Master / Slave / Sync / Auto (external-priority Sync with automatic internal Song/Manual BPM fallback)
     - MIDI **Thru Filter** (block Clock, Start/Stop, SysEx, or Notes/CC/PC per port)
     - Customizable 16-color palette (RGB/HSL sliders and Hex entry)
