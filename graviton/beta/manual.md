@@ -936,7 +936,7 @@ message. On any button's **1st Tap** or **Hold** (and on EC knobs), open
 (**Start / Stop / Continue**), **Analog Clock**, or **Clock Scale**.
 - **More → LFO** — start, stop, toggle, hold, reset, or nudge any LFO
 engine.
-- **More → MIDI Tuner** — toggle the live tuner on a linked rig (**Kemper**, **Fractal**, **Zoom**, or **TONEX ONE+**), or open Graviton's universal **MIDI Tuner** overlay for DAWs like **Ableton Live** (see [MIDI Tuner](#_midi_tuner)).
+- **More → MIDI Tuner** — toggle the live tuner on a linked rig (**Kemper**, **Fractal**, **Zoom**, or **TONEX ONE+**), or open Graviton's universal **MIDI Tuner** overlay for compatible DAWs and MIDI tuner tools (see [MIDI Tuner](#_midi_tuner)).
 
 After picking the message type, Graviton opens the message editor so you
 can set its channel, number, value, and options just like a step in
@@ -1376,14 +1376,13 @@ All remaining modelers, boutique pedals, loopers, and MIDI amps share the same f
   - **Walrus Audio:** **ACS1**, **MAKO D1**.
   - **More Boutique FX, Loopers & Amps:** **Chase Bliss** (MOOD MKII / Blooper / Habit / Thermae), **Hologram Microcosm**, **Empress** (**Echosystem / Reverb**, **ZOIA**), **GFI System Synesthesia**, **Red Panda Tensor**, **DigiTech Whammy 5**, **Singular Sound Aeros Looper**, **BOSS RC-500**, **Hughes & Kettner GrandMeister 40**, and **Revv G20 / D20**.
 
-### MIDI Tuner (Live Rig & DAW / Ableton Live)
+### MIDI Tuner (Universal Rig & DAW Tuner)
 
 Graviton includes a universal **MIDI Tuner** action (**Action → More → MIDI Tuner**) that works from **any** screen (Live, Presets, Songs, Control, or Modeler) over **USB**, **DIN**, or **BLE MIDI**:
 
 - **Automatic Rig Priority:** Pressing your **MIDI Tuner** switch closes any open tuner first. Otherwise, if a live-tuner rig (**Kemper**, **Fractal**, **Zoom**, or **TONEX ONE+**) is currently **Linked**, it toggles that rig's built-in live tuner overlay.
-- **Universal DAW / MIDI Tuner Overlay:** When no linked hardware tuner is active, Graviton opens the **MIDI Tuner** overlay (`<` = flat, `>` = sharp, `--` when silent) and sends a Tuner On SysEx message (`F0 7D 47 52 54 02 01 F7`) out on enabled MIDI Out ports (and `02 00` when closed) so your DAW can stream pitch and optionally mute the track.
-- **Ableton Live (Max for Live):** Drop Graviton's ready-to-use Max for Live audio effect (`Graviton_Tuner.amxd`) onto your guitar or bass audio track, select **Graviton** in **MIDI Out** (and **MIDI In (Remote)** for hands-free footswitch toggling/muting), and toggle **Tuner** from Ableton or your Graviton footswitch.
-- **Open SysEx Format:** Any DAW or custom script can drive Graviton's tuner directly by sending `F0 7D 47 52 54 01 <note> <cents> F7` (`<note>` = `0–11` chromatic or `12–126` MIDI note number, `127` = silent; `<cents>` = `0–127`, centered at `64` = 0 ct). Incoming tuner frames open the overlay automatically when no other popup is active and are filtered before MIDI Through so they never loop.
+- **Universal DAW / MIDI Tuner Overlay:** When no linked hardware tuner is active, Graviton opens the **MIDI Tuner** overlay (`<` = flat, `>` = sharp, `--` when silent) and sends a Tuner On SysEx message (`F0 7D 47 52 54 02 01 F7`) out on enabled MIDI Out ports (and `02 00` when closed).
+- **MIDI SysEx Input (for DAWs & Custom Tools):** Compatible DAWs or scripts can send live pitch directly to Graviton's tuner screen using `F0 7D 47 52 54 01 <note> <cents> F7` (`<note>` = `0–11` chromatic or `12–126` MIDI note number, `127` = silent; `<cents>` = `0–127`, centered at `64` = 0 ct). Incoming tuner messages open the overlay automatically when no other popup is active and are filtered before MIDI Through so they never loop.
 
 ## Utilities Views
 
@@ -2772,7 +2771,7 @@ footswitch inputs
     - Expression LFO (pedal sweeps an LFO parameter)
     - Ten global LFO engines (CC, CC14, NRPN, PC), plus LFO steps on buttons, Presets, and encoders
     - Dedicated **Modeler** control screens for **30 brands and 106 models**: bidirectional SysEx links for **Kemper** (Profiler / Player), **Fractal Audio** (9 models: Axe-Fx III / FM3 / FM9 / VP4 / AM4 / Axe-Fx II / AX8 / Std / Ultra), **BOSS / Roland** (22 models), **Zoom** (19 models), and **Eventide** (H9 / H9 Max / Factor series); bidirectional native links for **Neural DSP** (**Nano Cortex** wireless BLE Link & **Quad Cortex / QC Mini** direct USB Link) and **IK Multimedia** (**TONEX ONE / TONEX ONE+** direct USB Link); plus MIDI TX/RX control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Valeton**, **Mooer**, **Darkglass**, **NUX**, **TC Electronic**, **Two Notes**, **Strymon**, **Meris**, **Source Audio**, **Walrus Audio**, **Chase Bliss**, **Hologram**, **Empress**, **GFI System**, **Red Panda**, **DigiTech**, **Singular Sound**, **Hughes & Kettner**, and **Revv**
-    - Universal **MIDI Tuner** (**Action → More → MIDI Tuner**) for linked hardware rigs (**Kemper**, **Fractal**, **Zoom**, **TONEX ONE+**) and DAWs (**Ableton Live** Max for Live device `Graviton_Tuner.amxd` + open SysEx protocol)
+    - Universal **MIDI Tuner** (**Action → More → MIDI Tuner**) for linked hardware rigs (**Kemper**, **Fractal**, **Zoom**, **TONEX ONE+**) and compatible DAW / MIDI tuners
     - Clock screen with CC Clock, and Master / Slave / Sync / Auto (external-priority Sync with automatic internal Song/Manual BPM fallback)
     - MIDI **Thru Filter** (block Clock, Start/Stop, SysEx, or Notes/CC/PC per port)
     - Customizable 16-color palette (RGB/HSL sliders and Hex entry)
