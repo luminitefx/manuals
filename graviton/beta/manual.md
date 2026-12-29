@@ -4,7 +4,7 @@ midi controller
 
 # User Manual (Beta)
 
-*For use with Graviton M1/M2 Software 5.8.x Beta*
+*For use with Graviton M1/M2 Software 5.9.x Beta*
 
 [www.luminitefx.com](http://www.luminitefx.com)
 
@@ -423,7 +423,7 @@ From any screen, tap **Back (`<`)** in the top-left corner to open **Select a Vi
 | --- | --- |
 | **Home** | Build, organize, and play your Presets, SysEx, Expression Presets, Clock, and Live view. |
 | **Songs** | Build Songs and Setlists, and play through them live. |
-| **Control** | Program and play with buttons, pedals, knobs, MIDI In, and dedicated Modeler control across **30 brands and 104 models** (including live bidirectional links for Kemper, Fractal Audio, BOSS / Roland, Zoom, Eventide, and Neural DSP). |
+| **Control** | Program and play with buttons, pedals, knobs, MIDI In, and dedicated Modeler control across **30 brands and 106 models** (including live bidirectional links for Kemper, Fractal Audio, BOSS / Roland, Zoom, Eventide, Neural DSP, and IK Multimedia TONEX ONE / ONE+). |
 | **Utilities** | Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi and USB flash drive Import / Export), Bulk Edit, and wireless Remote Control. |
 | **Settings** | Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, the 16-color palette, and firmware Update. |
 
@@ -491,7 +491,7 @@ Build a Preset with up to **16 Messages** sent in sequence when triggered. **Lon
 
 ### Editing a Message
 
-- **Built-in MIDI Gear Catalog (Gear tab):** Pick your gear directly by **Brand**, **Model**, and **Command** without looking up MIDI CC/PC charts — over **30,000 commands** across **185 brands** and **855 models** (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more). Use **Browse >** with the **A–Z** jump bar, or **Search >** to find a brand or model by name.
+- **Built-in Modeler Catalog (Modeler tab):** Pick your gear directly by **Brand**, **Model**, and **Command** without looking up MIDI CC/PC charts — over **30,000 commands** across **185 brands** and **855 models** (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more). Use **Browse >** with the **A–Z** jump bar, or **Search >** to find a brand or model by name.
 
 - **Labels (List picker):** For **CC**, **PC**, **Counter CC/PC**, and **Note**, switch to **List** (top right) to attach up to **255** custom labels, filter with **Labels Only**, or **Swap Labels** between MIDI channels.
 
@@ -900,7 +900,7 @@ Buttons](#_twviy2in6jo0)).
 - **Knobs** — assign Actions or messages directly (Easy mode), or drive **Encoder** messages inside a Preset (Advanced mode). Pushing a knob works like a button and sends an Action.
 - **Expression messages** — sent as you sweep a pedal.
 
-**Modeler** on the same tab opens Graviton's dedicated **Modeler** control screens covering **30 brands and 104 hardware models** — with live bidirectional links for **Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, **Eventide**, and **Neural DSP** (Nano Cortex, Quad Cortex, Quad Cortex Mini), plus ready-to-play MIDI control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Strymon**, **Meris**, **Source Audio**, and more — see [Control › Modeler](#_control_modeler).
+**Modeler** on the same tab opens Graviton's dedicated **Modeler** control screens covering **30 brands and 106 hardware models** — with live bidirectional links for **Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, **Eventide**, **Neural DSP** (Nano Cortex, Quad Cortex, Quad Cortex Mini), and **IK Multimedia TONEX ONE / ONE+**, plus ready-to-play MIDI control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Strymon**, **Meris**, **Source Audio**, and more — see [Control › Modeler](#_control_modeler).
 
 *📝 **Note:** Buttons work the same in every view — the same Actions,
 Multi-Tap, and settings. See [Control › Button Settings](#_control_button_settings)
@@ -936,6 +936,7 @@ message. On any button's **1st Tap** or **Hold** (and on EC knobs), open
 (**Start / Stop / Continue**), **Analog Clock**, or **Clock Scale**.
 - **More → LFO** — start, stop, toggle, hold, reset, or nudge any LFO
 engine.
+- **More → MIDI Tuner** — toggle the live tuner on a linked rig (**Kemper**, **Fractal**, **Zoom**, or **TONEX ONE+**), or open Graviton's universal **MIDI Tuner** overlay for DAWs like **Ableton Live** (see [MIDI Tuner](#_midi_tuner)).
 
 After picking the message type, Graviton opens the message editor so you
 can set its channel, number, value, and options just like a step in
@@ -1250,9 +1251,9 @@ receiving 10 recalls Preset 11, set **Offset** to **−1**.
 
 ## Control › Modeler
 
-Dedicated live control screens for **30 brands and 104 hardware models** — covering **5 bidirectional SysEx engines** (**Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, and **Eventide** — 57 hardware models), **bidirectional native links** for **Neural DSP** (**Nano Cortex** over wireless Bluetooth and **Quad Cortex / Quad Cortex Mini** over direct USB), and **47 MIDI control screens** for multi-effects, boutique pedals, loopers, and MIDI amps.
+Dedicated live control screens for **30 brands and 106 hardware models** — covering **5 bidirectional SysEx engines** (**Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, and **Eventide** — 57 hardware models), **bidirectional native links** for **Neural DSP** (**Nano Cortex** over wireless Bluetooth and **Quad Cortex / Quad Cortex Mini** over direct USB) and **IK Multimedia** (**TONEX ONE** & **TONEX ONE+** over direct USB), and **49 MIDI control screens** for multi-effects, boutique pedals, loopers, and MIDI amps.
 
-Every modeler screen shares the same bottom bar: your live **BPM** pill on the left (tap to open **Clock**), the active **Model** button (tap to open the 2-stage **Brand → Model** picker), **`<` / `>`** to step presets or scenes, **Tuner** (on supported models), **Morph** / **Tap** / **Sync**, and **Options**. Single-model brands switch in one tap; multi-model brands drill into that brand's models (tap **Brands** at the bottom center to return to the full brand list). Graviton remembers your last active modeler plus each device's **MIDI Channel**, **Grid Mode**, and link settings, and displays live connection status right below the top title.
+Every modeler screen shares the same bottom bar: your live **BPM** pill on the left (tap to open **Clock**), the active **Model** button (tap to open the **Select Modeler** overview with **Brand**, **Model**, and a concise cable/link setup hint for every supported device), **`<` / `>`** to step presets or scenes, **Tuner** (on supported models), **Morph** / **Tap** / **Sync**, and **Options**. Single-model brands switch in one tap; multi-model brands drill into that brand's models and return to the **Select Modeler** overview after picking. Graviton remembers your last active modeler plus each device's **MIDI Channel**, **Grid Mode**, and link settings, automatically selects an active linked rig when set to Auto, and displays live connection status right below the top title.
 
 ### Two-Way Sync Support at a Glance
 
@@ -1267,6 +1268,7 @@ Graviton supports both MIDI transmit (TX) and receive (RX) across **DIN**, **USB
 | **Eventide** (H9 / H9 Max, TimeFactor, ModFactor, PitchFactor, Space) | **Full (SysEx)** | Preset number & live preset names, plus incoming PC/CC state mirroring |
 | **Neural DSP Nano Cortex** | **Full (Wireless BLE Link)** + MIDI | With **BLE Link** On: all 64 preset names, Capture/Cab/FX block states, pedal-side preset changes, and live tuner. Falls back to standard MIDI PC/CC when off or disconnected. |
 | **Neural DSP Quad Cortex & QC Mini** | **Full (Direct USB Link)** + MIDI | Over **USB-A Host** with **USB Link** On: live preset names, all 8 scene labels, per-scene stomp states, and live tuner. Falls back to standard MIDI PC/CC when unlinked. |
+| **IK Multimedia TONEX ONE & TONEX ONE+** | **Full (Direct USB Link)** + MIDI | Over **USB-A Host** with **USB Link** On: all 20 preset names, live Preset/Gate/Comp/Mod/Delay/Reverb/Amp/Cab states, transparent MIDI-to-USB bridge & Master Clock BPM sync on Original TONEX ONE, and live tuner on TONEX ONE+. Falls back to 3.5 mm TRS MIDI on TONEX ONE+ when unlinked. |
 | **Line 6 Helix / HX** | **Partial (auto MIDI PC/CC)** | With **MIDI PC Tx** & **Snapshot CC Send** On: preset number (`PC`) & active snapshot (`CC 69`). |
 | **Other MIDI Modelers, Pedals, Loopers & Amps** | **MIDI TX + RX Mirror** | Follows matching incoming `PC`/`CC` on the device's channel (for example from a DAW, another controller, or custom MIDI Out messages on the unit). |
 
@@ -1342,6 +1344,18 @@ Control **9 Fractal Audio units** with live two-way feedback — **Axe-Fx III**,
   - **Direct USB Link:** Plug your **Quad Cortex** or **Quad Cortex Mini** into Graviton's **USB-A Host** port (with **Settings › General › USB › Mode** set to **Host**). **USB Link** is **On** by default in **Options** and automatically syncs live preset names, all **8 scene labels**, per-scene stomp states, and the live tuner.
   - **Presets & Grid Mode:** Covers all **256 Presets** (**1A–32H**, Bank Select `CC 32` + `PC`), with **Grid Mode** in **Options** switching between **Scenes** (**Scene A–H**) and **Stomps** (**Stomp A–H**), plus **Tuner**, **Tap**, and MIDI fallback whenever USB Link is turned **Off** or unplugged.
 
+### IK Multimedia TONEX ONE & TONEX ONE+
+
+Control both the **Original TONEX ONE** and **TONEX ONE+** over a single USB cable with live two-way feedback — syncing all **20 preset names**, live block states, and (on **TONEX ONE+**) the live on-screen tuner.
+
+1. Set **Settings › General › USB › Mode** to **Host**, power your TONEX ONE / ONE+ via its **9V DC jack** (recommended to avoid USB bus brownouts), and plug its USB-C port into Graviton's **USB-A Host** port.
+2. Pick **IK Multimedia → TONEX ONE** or **TONEX ONE+** from the **Model** button in the bottom bar. **USB Link** is **On** by default in **Options** and automatically detects **TONEX ONE** or **TONEX ONE+**.
+
+- **Presets & Live FX Grid:** Tap the top-bar preset name to jump directly to any of the **20 presets** (`1–20`), or step with **`<` / `>`**. The 4×2 grid syncs live with **Preset Active**, **Noise Gate**, **Comp**, **Mod**, **Delay**, **Reverb**, **Amp**, and **Cab Sim**, and automatically updates if you press the pedal's footswitch.
+- **Tuner & Tap:** On **TONEX ONE+**, **Tuner** opens Graviton's live on-screen pitch/cents tuner (`<` = flat, `>` = sharp; closing exits tuner mode on the pedal). On **Original TONEX ONE**, **Tap** updates tempo over USB and Graviton's **Master Clock** automatically pushes BPM updates over USB whenever MIDI Clock Out to USB is enabled.
+- **Transparent MIDI Bridge (Original TONEX ONE):** Even though the Original TONEX ONE has no MIDI jack or USB-MIDI port, any Graviton Bank/Song Preset, Action, or **MIDI Through → USB** message sent on TONEX ONE's **MIDI Channel** (`PC 0–19`, `CC 12 / 14 / 18 / 32 / 2 / 75 / 105 / 117 / 10 / 86 / 87 / 102 / 103 / 120–122 / 127`) is automatically translated over USB.
+- **TRS MIDI Fallback (TONEX ONE+):** When **USB Link** is **Off** or unplugged, Graviton controls **TONEX ONE+** over its 3.5 mm TRS Type-A MIDI port using standard `PC`/`CC` on your chosen **MIDI Channel**.
+
 ### MIDI Modelers, Flagship Pedals, Loopers & MIDI Amps
 
 All remaining modelers, boutique pedals, loopers, and MIDI amps share the same fast 4×2 live screen with per-device remembered **MIDI Channel** (1–16), preset/bank jumps, **Tuner** / **Tap** (where supported), and incoming PC/CC mirror sync on that device's channel.
@@ -1350,7 +1364,7 @@ All remaining modelers, boutique pedals, loopers, and MIDI amps share the same f
 - **Presets & Patches:** Tap the top-bar title to jump directly to any preset/patch on the keypad, or use **`<` / `>`** in the bottom bar to step one at a time. Multi-bank units automatically send Bank Select before `PC`.
 - **Supported MIDI Modelers & Multi-FX:**
   - **Line 6:** **Helix / HX** (128 Presets, **Snapshots 1–8** or **Stomps FS 1–8**; enable **MIDI PC Tx** & **Snapshot CC Send** on Helix for automatic two-way preset/snapshot tracking), **Helix Stadium**, **POD Go**, **HX One**, **DL4 MkII**.
-  - **IK Multimedia TONEX:** 150 Presets (**00A–49C**), **Preset Active**, **Noise Gate**, **Comp**, **Mod**, **Delay**, **Reverb**, **Bank −/+**, **Tuner**, **Tap**.
+  - **IK Multimedia TONEX:** Full-size TONEX Pedal with 150 Presets (**00A–49C**), **Preset Active**, **Noise Gate**, **Comp**, **Mod**, **Delay**, **Reverb**, **Bank −/+**, **Tuner**, **Tap** (for **TONEX ONE / TONEX ONE+** with Direct USB Link, see [IK Multimedia TONEX ONE & TONEX ONE+](#_control_tonex_one) above).
   - **Fender Tone Master Pro:** 504 Presets, **Footswitch (FS 1–8)** or **Scenes 1–8**, **Tuner**, **Tap**.
   - **Hotone:** **Ampero II** & **Ampero II Stage** (300 Patches, **FX Slots** or **Scenes**, **Tuner**, **Tap**).
   - **More Modelers & Multi-FX:** **HeadRush** (Prime / Core / Flex Prime / Pedalboard), **Valeton GP-200** (GP-200 / LT / JR / X), **Mooer** (**GE300 / Lite**, **GE1000**), **Darkglass Anagram**, **NUX** (**MG-30**, **Trident**), **TC Electronic Plethora X5**, and **Two Notes OPUS**.
@@ -1361,6 +1375,15 @@ All remaining modelers, boutique pedals, loopers, and MIDI amps share the same f
   - **Eventide:** **H90** (100 Programs + Active, Preset A/B, HotSw 1–3, Perf 1–2, Tuner, Tap).
   - **Walrus Audio:** **ACS1**, **MAKO D1**.
   - **More Boutique FX, Loopers & Amps:** **Chase Bliss** (MOOD MKII / Blooper / Habit / Thermae), **Hologram Microcosm**, **Empress** (**Echosystem / Reverb**, **ZOIA**), **GFI System Synesthesia**, **Red Panda Tensor**, **DigiTech Whammy 5**, **Singular Sound Aeros Looper**, **BOSS RC-500**, **Hughes & Kettner GrandMeister 40**, and **Revv G20 / D20**.
+
+### MIDI Tuner (Live Rig & DAW / Ableton Live)
+
+Graviton includes a universal **MIDI Tuner** action (**Action → More → MIDI Tuner**) that works from **any** screen (Live, Presets, Songs, Control, or Modeler) over **USB**, **DIN**, or **BLE MIDI**:
+
+- **Automatic Rig Priority:** Pressing your **MIDI Tuner** switch closes any open tuner first. Otherwise, if a live-tuner rig (**Kemper**, **Fractal**, **Zoom**, or **TONEX ONE+**) is currently **Linked**, it toggles that rig's built-in live tuner overlay.
+- **Universal DAW / MIDI Tuner Overlay:** When no linked hardware tuner is active, Graviton opens the **MIDI Tuner** overlay (`<` = flat, `>` = sharp, `--` when silent) and sends a Tuner On SysEx message (`F0 7D 47 52 54 02 01 F7`) out on enabled MIDI Out ports (and `02 00` when closed) so your DAW can stream pitch and optionally mute the track.
+- **Ableton Live (Max for Live):** Drop Graviton's ready-to-use Max for Live audio effect (`Graviton_Tuner.amxd`) onto your guitar or bass audio track, select **Graviton** in **MIDI Out** (and **MIDI In (Remote)** for hands-free footswitch toggling/muting), and toggle **Tuner** from Ableton or your Graviton footswitch.
+- **Open SysEx Format:** Any DAW or custom script can drive Graviton's tuner directly by sending `F0 7D 47 52 54 01 <note> <cents> F7` (`<note>` = `0–11` chromatic or `12–126` MIDI note number, `127` = silent; `<cents>` = `0–127`, centered at `64` = 0 ct). Incoming tuner frames open the overlay automatically when no other popup is active and are filtered before MIDI Through so they never loop.
 
 ## Utilities Views
 
@@ -1762,19 +1785,19 @@ pedal fully when prompted.
 
 The Graviton M1/M2 can act as either a USB Device or a USB Host. (A USB
 Device can only connect to a USB Host, and vice versa.) Tap the **Mode**
-button to choose from the 1×3 **USB Mode** picker (**Device**, **Device +
-Keyboard**, or **Host** — switching modes asks **Restart to take effect ?**).
+button to choose from the **USB Mode** picker (**Device**, **Device +
+Keystroke**, or **Host** — switching modes asks **Restart to take effect ?**).
 
-- **Device** (USB Type-C port): Connect the M1/M2 as a USB MIDI device to a
+- **Device** (*MIDI to PC / Tablet*, USB Type-C port): Connect the M1/M2 as a USB MIDI device to a
 computer, phone, or tablet (these are always USB Hosts), or any other device
 with a USB Host port.
-- **Device + Keyboard** (USB Type-C port): Combines USB MIDI with a virtual
+- **Device + Keystroke** (*MIDI + Keystrokes to PC*, USB Type-C port): Combines USB MIDI with a virtual
 USB keyboard. Use it with **Keystroke** messages to send keyboard shortcuts to
 DAWs, computers, and iOS/Android devices — such as Ableton Live, Logic Pro, or
 presentation/chart apps. The status header shows **Mode (Connected, KB)** when
 connected.
 
-> In **Device** or **Device + Keyboard** mode, the M1/M2 can be powered and
+> In **Device** or **Device + Keystroke** mode, the M1/M2 can be powered and
 > connected with a single USB-C cable (bus-powered). Make sure the host port
 > can supply enough power (1A or more).
 
@@ -1782,17 +1805,17 @@ connected.
 type a custom USB device name (the unit restarts). When **On**, tap **Rename**
 again to turn custom naming off and restore the default name. Useful when
 several Graviton M1/M2 units connect through a USB hub.
-- **Host** (USB Type-A port): Connect external USB devices directly or through
+- **Host** (*USB MIDI, Keyboard, Mouse, Drive*, USB Type-A port): Connect external USB devices directly or through
 a USB hub (up to 2 hub tiers). The status header updates live with connected
 devices — for example **Mode (Connected)**, **Mode (Connected: 2)**,
-**Mode (2 MIDI, KB+MS+USB)**, **Mode (USB: Format FAT32)**, or **Mode (USB Drive Error)**.
+**Mode (2 MIDI, KB+MS+USB)**, **Mode (TONEX)**, **Mode (QC)**, **Mode (USB: Format FAT32)**, or **Mode (USB Drive Error)**.
     - **USB MIDI devices:** Connect up to **6 USB MIDI devices** simultaneously
     (e.g. pedals, modelers, synths, MIDI controllers).
     - **USB Keyboard (HID Boot-Protocol):** Plug in a standard USB keyboard,
     numpad, presentation clicker, or HID USB footswitch (alone or behind a hub
     alongside USB MIDI devices):
         - *Text & popup entry:* Type directly into any on-screen keyboard or
-        keypad (naming, Search Gear, SysEx hex, numbers, BPM, PIN, Wi-Fi
+        keypad (naming, Search, SysEx hex, numbers, BPM, PIN, Wi-Fi
         password) with `Backspace`/`Delete`, `Left`/`Right`/`Home`/`End`,
         `Ctrl+Backspace`/`Ctrl+U` (clear), `Enter` (confirm), `Esc` (Back on
         popups), and CapsLock/NumLock LED feedback.
@@ -2400,7 +2423,7 @@ Available message types under **Preset Editor → Select a Type** (**Page 1** an
 
 | Page  | Tab         | Choices on that tab                                                                                     |
 | ----- | ----------- | ------------------------------------------------------------------------------------------------------- |
-| **1** | **Gear**    | **Browse >**, **Search >** (185 brands, 855 models, 30,000+ ready-made commands)                        |
+| **1** | **Modeler** | **Browse >**, **Search >** (185 brands, 855 models, 30,000+ ready-made commands)                        |
 | **1** | **MIDI**    | **CC**, **PC**, **CC >** (Counter CC), **PC >** (Counter PC), **Note >** (category), **SysEx**          |
 | **1** | **EXP**     | **Expression >** (category), **Toe/Heel >** (category), **Assign Expression**                           |
 | **1** | **Mod**     | **LFO**, **Encoder**                                                                                    |
@@ -2411,11 +2434,11 @@ Available message types under **Preset Editor → Select a Type** (**Page 1** an
 | **2** | **Bank**    | **Bank −**, **Bank +**, **Preset −**, **Preset +**, **Bank Jump**                                       |
 | **2** | **Song**    | **Song Preset >**, **Setlist Library >**, **Song Library >**, **Song Jump**                             |
 
-### Page 1 — Gear, MIDI, EXP, Mod, Clock
+### Page 1 — Modeler, MIDI, EXP, Mod, Clock
 
-#### Gear (tab)
+#### Modeler (tab)
 
-- **Browse >**: Pick a brand (with **A–Z** quick jump), model, and ready-made command from the built-in **MIDI Gear Catalog** (185 brands, 855 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, Line 6, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, and switchers).
+- **Browse >**: Pick a brand (with **A–Z** quick jump), model, and ready-made command from the built-in **Modeler Catalog** (185 brands, 855 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, IK Multimedia TONEX / TONEX ONE, Line 6, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, and switchers).
 - **Search >**: Type part of a brand or model name to jump straight to its commands.
 
 #### MIDI (tab)
@@ -2522,7 +2545,7 @@ Out**; **Analog Tap Clock Cycle** in **Clock Options → General**).
 
 - **Switch**: Set relay / TRS switch state (**M2** or **RV Adapter**).
 - **Control Voltage**: Output a CV level (**M2** CV or **RV Adapter**).
-- **Keystroke**: Send a USB or Bluetooth keyboard key press (**Settings › General › USB › Mode → Device + Keyboard**, or **Settings › General › Bluetooth › Mode → Peripheral + Keyboard**). Combine optional modifiers (**Control**, **Shift**, **Option / Alt**, **Command / Windows**) with any character or **Special Keys** (**Return**, **Delete**, **Tab**, **Space**, **Arrow keys**, **Page Up**, **Page Down**, **Home**, **End**, **Esc**, **Insert**, **Caps Lock**, and **F1–F12**) — works from Presets, Direct Messages, and the EC Knob.
+- **Keystroke**: Send a USB or Bluetooth keyboard key press (**Settings › General › USB › Mode → Device + Keystroke**, or **Settings › General › Bluetooth › Mode → Peripheral + Keyboard**). Combine optional modifiers (**Control**, **Shift**, **Option / Alt**, **Command / Windows**) with any character or **Special Keys** (**Return**, **Delete**, **Tab**, **Space**, **Arrow keys**, **Page Up**, **Page Down**, **Home**, **End**, **Esc**, **Insert**, **Caps Lock**, and **F1–F12**) — works from Presets, Direct Messages, and the EC Knob.
 
 #### Flow (tab)
 
@@ -2699,7 +2722,7 @@ pedalboards and recording studios.
 
 - Large **3.5-inch touchscreen LCD** for intuitive control
 - **No PC editor required** — plus built-in wireless **Remote Control** for any phone, tablet, or computer browser
-- Built-in **MIDI Gear Catalog** (**185 brands**, **855 models**, **30,000+ commands** — including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more) with **A–Z** browsing and instant **Search**
+- Built-in **Modeler Catalog** (**185 brands**, **855 models**, **30,000+ commands** — including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more) with **A–Z** browsing and instant **Search**
 - Built-in SysEx library / editor on the touchscreen
 
 ### Wireless Remote Control
@@ -2748,7 +2771,8 @@ footswitch inputs
     - Expression CC/PC, Clock BPM
     - Expression LFO (pedal sweeps an LFO parameter)
     - Ten global LFO engines (CC, CC14, NRPN, PC), plus LFO steps on buttons, Presets, and encoders
-    - Dedicated **Modeler** control screens for **30 brands and 104 models**: bidirectional SysEx links for **Kemper** (Profiler / Player), **Fractal Audio** (9 models: Axe-Fx III / FM3 / FM9 / VP4 / AM4 / Axe-Fx II / AX8 / Std / Ultra), **BOSS / Roland** (22 models), **Zoom** (19 models), and **Eventide** (H9 / H9 Max / Factor series); bidirectional native links for **Neural DSP** (**Nano Cortex** wireless BLE Link & **Quad Cortex / QC Mini** direct USB Link); plus MIDI TX/RX control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Valeton**, **Mooer**, **Darkglass**, **NUX**, **TC Electronic**, **Two Notes**, **Strymon**, **Meris**, **Source Audio**, **Walrus Audio**, **Chase Bliss**, **Hologram**, **Empress**, **GFI System**, **Red Panda**, **DigiTech**, **Singular Sound**, **Hughes & Kettner**, and **Revv**
+    - Dedicated **Modeler** control screens for **30 brands and 106 models**: bidirectional SysEx links for **Kemper** (Profiler / Player), **Fractal Audio** (9 models: Axe-Fx III / FM3 / FM9 / VP4 / AM4 / Axe-Fx II / AX8 / Std / Ultra), **BOSS / Roland** (22 models), **Zoom** (19 models), and **Eventide** (H9 / H9 Max / Factor series); bidirectional native links for **Neural DSP** (**Nano Cortex** wireless BLE Link & **Quad Cortex / QC Mini** direct USB Link) and **IK Multimedia** (**TONEX ONE / TONEX ONE+** direct USB Link); plus MIDI TX/RX control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Valeton**, **Mooer**, **Darkglass**, **NUX**, **TC Electronic**, **Two Notes**, **Strymon**, **Meris**, **Source Audio**, **Walrus Audio**, **Chase Bliss**, **Hologram**, **Empress**, **GFI System**, **Red Panda**, **DigiTech**, **Singular Sound**, **Hughes & Kettner**, and **Revv**
+    - Universal **MIDI Tuner** (**Action → More → MIDI Tuner**) for linked hardware rigs (**Kemper**, **Fractal**, **Zoom**, **TONEX ONE+**) and DAWs (**Ableton Live** Max for Live device `Graviton_Tuner.amxd` + open SysEx protocol)
     - Clock screen with CC Clock, and Master / Slave / Sync / Auto (external-priority Sync with automatic internal Song/Manual BPM fallback)
     - MIDI **Thru Filter** (block Clock, Start/Stop, SysEx, or Notes/CC/PC per port)
     - Customizable 16-color palette (RGB/HSL sliders and Hex entry)
@@ -2768,7 +2792,7 @@ footswitch inputs
 Only** jacks; same four MIDI Out types)
 - **3.5mm TRS MIDI In** — M2 only (Type A); use **either** this
 **or** 5-pin DIN MIDI In, not both
-- **USB MIDI & Virtual Keyboard** (Bus-powered; optional **Device + Keyboard** HID mode for **Keystroke** messages)
+- **USB MIDI & Virtual Keyboard** (Bus-powered; optional **Device + Keystroke** HID mode for **Keystroke** messages)
 - **USB Host** (up to 6 simultaneous USB MIDI devices via a USB hub, plus boot-protocol **USB Keyboard** for text entry and live preset/tap triggers, **USB Mouse** pointer/scroll control, and **FAT16/FAT32 USB Flash Drive** `.bak` backup export/import; can power external devices)
 - **Bluetooth LE MIDI & Virtual Keyboard** (**Peripheral**, **Peripheral + Keyboard** wireless HID keyboard, and **Central** modes)
 
