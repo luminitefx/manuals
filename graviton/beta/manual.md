@@ -2212,9 +2212,9 @@ Choose which **MIDI channels (1–16)** each port may send (**Out**) and forward
 
 ### Editor
 
-Customize how touchscreen taps behave and what default values new MIDI
-steps start with. Two tabs sit along the left side (**Touch Gestures**
-and **MIDI Steps**):
+Customize how touchscreen taps behave and speed up **Preset Editor**
+programming with editor-wide defaults. Two tabs sit along the left side
+(**Touch Gestures** and **MIDI Steps**):
 
 #### Touch Gestures
 
@@ -2222,35 +2222,47 @@ Choose what a single tap on the touchscreen does on library and control
 grids:
 
 - **Preset Library:**
-    - **Edit (Single Touch)** — tapping a Preset tile opens it straight
-    in **Preset Editor** (fast when programming).
+    - **Edit (Single Touch)** *(default)* — tapping a Preset tile opens
+    it straight in **Preset Editor** (fast when programming).
     - **Send (Single Touch) / Edit (Double Touch)** — tapping a tile
     sends the Preset; double-tapping opens **Preset Editor** (handy
     for auditioning sounds live).
 - **Control Screens:** Same two choices for controller grids (**FS**,
-**XY**, **EC**, **MIDI In**).
+**XY**, **EC**, **MIDI In**). Default is **Edit (Single Touch)**.
 - **Playing Song:** Same two choices for Song Preset tiles. Default is
-**Edit** (a single touch opens **Preset Editor**). Switch to **Send**
-when you want a single touch to play the Preset and a double touch to
-open the editor.
-- **Song/Setlist Library:** **Song Library**, **Playing Setlist**, and
-**Setlist Library**.
+**Edit (Single Touch)**. Switch to **Send** when you want a single touch
+to play the Preset and a double touch to open the editor.
+- **Song/Setlist Library:** Applies to **Song Library**, **Playing
+Setlist**, and **Setlist Library**.
     - **Edit (Single Touch)** *(default)* — a tap opens the Song or
     Setlist.
     - **Select (Single Touch) / Edit (Double Touch)** — a tap loads
-    the Song or Setlist as the one that is playing while you stay on the
-    list; a double tap opens **Playing Song** or **Playing Setlist**.
+    the Song or Setlist as the active one while you stay on the list; a
+    double tap opens **Playing Song** or **Playing Setlist**.
 
 #### MIDI Steps
 
-Speed up programming in **Preset Editor** with editor-wide defaults:
+Defaults used whenever you edit or add steps in **Preset Editor**:
 
-- **Send on Slider Move:** **On** or **Off** — when **On**, dragging a
-CC, CV, or Pitch Bend value slider sends live MIDI updates immediately
-so you can hear parameter changes in real time while editing.
-- **Default MIDI Channel:** **Last Used** or a fixed channel (**Ch 1**–**Ch 16**) pre-selected whenever you add a new MIDI step.
-- **Default CC Value:** Initial value (**0**, **64**, or **127**) for newly created **CC** steps.
-- **Default New Step Type:** Choose what tapping **+** in **Preset Editor** does — **Ask** (open **Select a Type** every time), **CC**, **PC**, **Note**, or **Last Used**.
+- **Send on Slider Move:** **Off** *(default)* or **On** — when **On**,
+dragging a value slider in **Preset Editor** (for **CC**, **Counter CC**,
+**PC**, **Note**, **Aftertouch**, **Pitch Bend**, **CV**, **Song Select**,
+or **Catalog** steps) sends live MIDI immediately as you move it, so you
+can dial in levels, gain, or mix by ear without leaving the editor.
+- **Default MIDI Channel:** **Last Used** *(default)* or a fixed channel
+(**Ch 1**–**Ch 16**) — sets the starting channel on newly added MIDI
+steps. **Last Used** copies the channel from your previous step so
+multi-message Presets for one pedal take fewer taps.
+- **Default CC Value:** **0 (Off / Min)** *(default)*, **64 (Mid)**, or
+**127 (On / Max)** — sets the initial value whenever you create a new
+**CC** step (handy if most of your CCs turn effects **On** at `127`).
+- **Default New Step Type:** Controls what happens when you tap **+** to
+add a step in **Preset Editor**:
+    - **Ask Every Time** *(default)* — opens **Select a Type** so you
+    pick the step type each time.
+    - **CC** / **PC** / **Note On** — skips the picker and inserts that
+    step type directly (tap **Type** anytime to change it).
+    - **Last Used** — repeats whichever step type you added last.
 
 ### Play
 
@@ -2260,56 +2272,150 @@ tabs sit along the left side (**Stage**, **Banks**, **Songs**, and
 
 #### Stage
 
-- **Playing Mode:** Switch between **Bank Mode** and **Song Mode** (same as tapping **BANK MODE** / **SONG MODE** in the title bar).
-- **Touch Lock:** **Off** or **On** — when **On**, after **5 seconds** of no touch, the screen locks so a stray touch cannot change anything (footswitches, XY/EC, and MIDI In keep working). When locked, the top-left **Back (`<`)** chevron turns **yellow** — **double-tap** it to unlock.
-- **Save Lock:** **Off** or **On** — when **On**, flash storage is held read-only to prevent accidental edits or overwrites during a gig, and a **yellow** **Save Lock** indicator appears in the title bar.
+- **Playing Mode:** Switch between **Bank Mode** and **Song Mode** (same
+as tapping **BANK MODE** / **SONG MODE** in the title bar).
+- **Touch Lock:** **Off** *(default)* or **On** — when **On**, after
+**5 seconds** of no touch, the touchscreen locks so a stray tap cannot
+change anything (footswitches, XY/EC, and MIDI In keep working). When
+locked, the top-left **Back (`<`)** chevron turns **yellow** —
+**double-tap** it to unlock.
+- **Save Lock:** **Off** *(default)* or **On** — stage protection for
+your saved rig. While **On**, flash storage is held read-only (a
+**yellow** **Save Lock** indicator shows in the title bar): accidental
+edits or counter drifts during a gig are not written to flash (any
+temporary tweaks clear on reboot), and **Bulk Edit** / backup imports are
+blocked until you turn **Save Lock** back **Off**.
 
 #### Banks
 
-- **Reset States on Bank Change:** Resets **Toggle** and **Rotation** states across the Bank you're entering (**Off**, **To On**, **To Off**, **To On+Send**, or **To Off+Send**; **Momentary** Presets are left alone). See [Summary of All Reset Layers](#_reset_layers).
-- **Default on Bank Enter:** Automatic Preset recall whenever you switch Banks — **Off**, **1st Preset** (1st Preset in Bank), **Last Used** (Last Used Preset in Bank), or **Same Slot** (Same Slot Number as the previous Bank). Any individual Bank can override this in **Preset Library → Options → On Enter** (set to **Off**, a **Bank Preset**, or a **Global Preset**).
+Applies when switching Banks in **Bank Mode**:
+
+- **Reset States on Bank Change:** Resets **Toggle** and **Rotation**
+states across the Bank you're entering (**Off** *(default)*, **To On**,
+**To Off**, **To On+Send**, or **To Off+Send**; **Momentary** Presets
+are left alone). See [Summary of All Reset Layers](#_reset_layers).
+- **Default on Bank Enter:** Automatic Preset recall whenever you switch
+to another Bank:
+    - **Off** *(default)* — switching Banks does not send a Preset until
+    you press a button.
+    - **1st Preset in Bank** — automatically loads slot **1** of the new
+    Bank.
+    - **Last Used Preset in Bank** — remembers which Preset slot you last
+    played in each Bank and recalls it when you return.
+    - **Same Slot Number** — stays on the same slot position (e.g.
+    moving from Bank 1 slot 3 → Bank 2 automatically loads Bank 2 slot 3).
+
+> *Per-Bank override:* Any individual Bank can override this in **Home ›
+> Preset Library → Options → On Enter** — leave it on **Default (Play
+> Setting)** to follow the rule above, set it to **Off** so that Bank
+> stays silent on entry, or pick a specific **Bank Preset** / **Global
+> Preset** (and optional **On Exit** Preset).
 
 #### Songs
 
-- **Reset States on Song Change:** What happens to Preset **Toggle** and **Rotation** states in a Song when you load that Song (**Momentary** Presets are left alone):
-    - **Off:** States stay as they are.
-    - **To On:** All Toggle Presets reset to **On** and Rotation Presets reset to **R1**, silently (next press fires that starting state).
-    - **To Off:** All Toggle Presets reset to **Off** and Rotation Presets reset to **R1**, silently.
-    - **To On+Send:** Resets and sends each Preset's **On** (or **R1**) messages right away.
-    - **To Off+Send:** Resets and sends each Preset's **Off** (or **R1**) messages right away.
-- **Default on Song Enter:** Automatic Preset recall when loading a Song — **Off** or **1st Preset** (1st Preset in Song). Any individual Song can override this in **Playing Song → Song Options → On Enter** (set to **Off**, a **Song Preset**, or a **Global Preset**).
-- **At Song Ends:** What happens when you scroll past the end (or beginning) of the current Song — **Off**, **Wrap Back**, or **Next Song**.
-- **At Setlist Ends:** What happens when you scroll past the end (or beginning) of the current Setlist — **Off**, **Wrap Back**, or **Next Setlist**.
-- **Slot Arrange:** How **Playing Song** and **Playing Setlist** handle empty slots when you add, insert, or remove entries — **Auto Rearrange (No Empty Slots)** *(default on new units)* or **Free (Keep Empty Slots)**.
+Applies in **Song Mode**:
 
-Each Song's own **On Enter**, **On Exit**, **Song BPM**, and **Playing Song** **Layout** (**Grid**, **List**, or **Stage List**) are set on [Songs › Playing Song](#_rzew6a8z6yak) → **Song Options**.
+- **Reset States on Song Change:** What happens to Preset **Toggle** and
+**Rotation** states in a Song when you load that Song (**Momentary**
+Presets are left alone):
+    - **Off** *(default)*: States stay as they are.
+    - **To On:** All Toggle Presets reset to **On** and Rotation Presets
+    reset to **R1**, silently (next press fires that starting state).
+    - **To Off:** All Toggle Presets reset to **Off** and Rotation Presets
+    reset to **R1**, silently.
+    - **To On+Send:** Resets and sends each Preset's **On** (or **R1**)
+    messages right away.
+    - **To Off+Send:** Resets and sends each Preset's **Off** (or **R1**)
+    messages right away.
+- **Default on Song Enter:** Automatic Preset recall whenever you load a
+Song — **Off** *(default)* or **1st Preset in Song** (loads slot 1
+automatically). Any individual Song can override this in **Songs ›
+Playing Song → Song Options → On Enter** (**Default (Play Setting)**,
+**Off**, **Song Preset**, or **Global Preset**, plus optional **On Exit**).
+- **At Song Ends:** What happens when you scroll past the end (or
+beginning) of the current Song — **Off** *(default)*, **Wrap Back**, or
+**Next Song**.
+- **At Setlist Ends:** What happens when you scroll past the end (or
+beginning) of the current Setlist — **Off** *(default)*, **Wrap Back**,
+or **Next Setlist**.
+- **Slot Arrange:** How **Playing Song** and **Playing Setlist** handle
+empty slots when you add, insert, or remove entries — **Auto Rearrange
+(No Empty Slots)** *(default on new units)* or **Free (Keep Empty
+Slots)**.
+
+Each Song's own **On Enter**, **On Exit**, **Song BPM**, and **Playing
+Song** **Layout** (**Grid**, **List**, or **Stage List**) are set on
+[Songs › Playing Song](#_rzew6a8z6yak) → **Song Options**.
 
 #### Timing
 
-- **Double Tap Timing:** The maximum gap between two presses that still counts as a **Double Tap** (**150–500 ms**, default **300 ms**).
+- **Double Tap Timing:** The maximum gap between two presses that still
+counts as a **Double Tap** (**150–500 ms**, default **300 ms**).
 - **Wait for Double Tap:**
-    - **On** *(default)* — waits for the double-tap window before firing **1st Tap**, so a **Double Tap** runs cleanly without firing **1st Tap** first.
-    - **Off** — fires **1st Tap** immediately on the first release for zero latency; a second press still fires **Double Tap** (buttons that have *only* a **Double Tap** action and no 1st Tap still fire immediately without waiting).
-- **Hold Timing:** How long a button must be held to fire its **Hold** action (**300–2000 ms**, default **500 ms**).
-- **Hold Repeat Timing:** While a button stays held, how often its action repeats (**300–2000 ms**, default **1000 ms**, or **Off** for no repeat).
+    - **On (Double skips 1st Tap)** *(default)* — waits for the
+    double-tap window before firing **1st Tap**, so a **Double Tap**
+    runs cleanly without firing **1st Tap** first.
+    - **Off (Double fires 1st Tap too)** — fires **1st Tap** immediately
+    on the first release for zero latency; a second press still fires
+    **Double Tap** (buttons that have *only* a **Double Tap** action and
+    no 1st Tap still fire immediately without waiting).
+- **Hold Timing:** How long a button must be held to fire its **Hold**
+action (**300–2000 ms**, default **500 ms**).
+- **Hold Repeat Timing:** While a button stays held, how often its
+action repeats (**300–2000 ms**, default **1000 ms**, or **Off** for
+no repeat).
 
 ### Look
 
-Control visual styling, tile badges, and the 16-color palette across three tabs (**Themes**, **Tiles**, and **Colors**):
+Control visual styling, live tile labels/badges, and the 16-color
+palette across three tabs (**Themes**, **Tiles**, and **Colors**):
 
 #### Themes
 
-- **Theme:** Switch between **Default** (full color palette across tiles and MIDI channels) and **Monochrome** (high-contrast monochrome styling across all screens and tiles).
+- **Theme:**
+    - **Default** *(default)* — full color palette across tiles, Presets,
+    and MIDI channels.
+    - **Monochrome** — clean high-contrast monochrome styling across
+    screens and tiles (the **Colors** tab below still displays your real
+    palette colors so you can edit them anytime).
 - *(Custom Themes & Images: Coming Soon.)*
 
 #### Tiles
 
-- **Dynamic Tiles (A/B & Rotation):** **On** *(default)* or **Off** — when **On**, tiles dynamically reflect each Preset's live state (showing **A/B** Toggle LED state, inherited active color/text, and **Rotation** step badges `R1`–`R16` across Control screens, Preset Library, and Playing Song).
-- **Auto-Hide Double Tile:** After a **Double Tap**, controls whether the on-screen tile briefly flashes the Double Tap label and then snaps back to the tap you were on (**1st**, **2nd**, or **3rd**) — visual only, without resetting your multi-tap position:
-    - **Auto (Hide Non-Preset)** *(default)* — snaps back for any non-preset action (Bank +, Tap Tempo, Clock, Direct MIDI, Relay, LFO, etc.), while staying on the Double Tap label when it recalled a Preset.
-    - **Always** — always snaps back to the previous tap, even for Presets and Per-Preset Tap Markers.
-    - **Off** — stays on the **Double Tap** label until you press the button again.
-- **Auto-Hide Hold Tile:** Same three choices (**Auto (Hide Non-Preset)**, **Always**, **Off**) for what the tile displays after a **Hold** action fires.
+- **Dynamic Tiles (A/B & Rotation):** **On** *(default)* or **Off** —
+controls how **A/B Toggle** and **Rotation** Presets display on
+**Control** screens, **Preset Library**, and **Playing Song**:
+    - When **On**, the tile automatically inherits the **name and color**
+    of whichever step is currently active — whether that step is a
+    **Preset Control** target, a **labeled CC / PC / Note**, or a
+    **Catalog** command. **A/B Toggle** presets show an **`A`** / **`B`**
+    badge (replacing the On/Off LED dot), and **Rotation** presets show
+    their active step badge (**`R1`**–**`R16`**).
+    - When **Off**, tiles always keep the Preset's own fixed name and
+    color (and **A/B** presets show a standard On/Off LED dot instead of
+    `A`/`B`).
+
+> Example: an **A/B** Preset that switches between *Clean* (Preset 1,
+> blue) and *Lead* (Preset 2, red) via **Preset Control** — or a
+> **Rotation** Preset stepping through *1/4 Delay*, *Dotted 1/8*, and
+> *Slapback* — automatically updates the button's name, color, and badge
+> on every stomp.
+
+- **Auto-Hide Double Tile:** After a **Double Tap**, controls whether
+the on-screen tile briefly flashes the Double Tap label and then snaps
+back to the tap you were on (**1st**, **2nd**, or **3rd**) — visual
+only, without resetting your multi-tap position:
+    - **Auto (Hide Non-Preset)** *(default)* — snaps back for any
+    non-preset action (Bank +, Tap Tempo, Clock, Direct MIDI, Relay,
+    LFO, etc.), while staying on the Double Tap label when it recalled
+    a Preset.
+    - **Always** — always snaps back to the previous tap, even for
+    Presets and Per-Preset Tap Markers.
+    - **Off** — stays on the **Double Tap** label until you press the
+    button again.
+- **Auto-Hide Hold Tile:** Same three choices (**Auto (Hide
+Non-Preset)**, **Always**, **Off**) for what the tile displays after a
+**Hold** action fires.
 
 #### Colors
 
