@@ -41,7 +41,7 @@ midi controller
         - [Expression Pedal](#_ikk1piy6wlsp)
         - [MIDI In](#_6863i4lrnsw6)
         - [Modeler](#_control_modeler)
-    - [Utilities Views](#_utilities_views)
+    - [Tools Views](#_utilities_views)
         - [LFO](#_utilities_lfo)
         - [Tracking](#_btf5osmmzks)
         - [MIDI Monitor](#_yzjywobwc60h)
@@ -49,11 +49,11 @@ midi controller
         - [Bulk Edit](#_utilities_bulk_edit)
         - [Remote Control](#_utilities_web_editor)
     - [Settings](#_yrudxxsdsi5i)
-        - [General](#_settings_general)
+        - [System](#_settings_general)
         - [MIDI](#_midi_settings)
-        - [Gestures](#_settings_gestures)
-        - [Songs](#_settings_song_mode)
-        - [Colors](#_settings_colors)
+        - [Editor](#_settings_gestures)
+        - [Play](#_settings_song_mode)
+        - [Look](#_settings_colors)
         - [Update](#_settings_update)
     - [Summary of All Reset Layers](#_reset_layers)
     - [Safe Mode / Boot Issue](#_safe_mode_boot_issue)
@@ -150,7 +150,7 @@ or charge **XY/EC Controllers** and **F6W/F10W** footswitches.
 button while powering on until the logo appears, then release. The
 device returns to its factory settings.
 
-> ⚠️ **Note:** A normal reset (**Settings → General → Data → All**) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.
+> ⚠️ **Note:** A normal reset (**Settings → System → Data → All**) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.
 
 ## Graviton M2
 
@@ -195,7 +195,7 @@ device returns to its factory settings.
 > ⚠️ ***Note:** Use **either** the 3.5mm MIDI In **or** the 5-pin
 > MIDI In — not both at the same time.*
 
-> ⚠️ **Note:** A normal reset (**Settings → General → Data → All**) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.
+> ⚠️ **Note:** A normal reset (**Settings → System → Data → All**) is enough in most cases, and keeps your Backups. A factory reset also erases Backups — use it only if a normal reset doesn't fix the issue.
 
 # Chapter B: Basic Workflow
 
@@ -215,12 +215,12 @@ when you sweep the pedal or rotate this knob?
 ## Step 1: Connect & Pair
 
 Pairing a wireless controller, and plugging in TRS footswitches or an
-Expression Pedal, is all done under **Settings → General**. See the **Settings**
+Expression Pedal, is all done under **Settings → System**. See the **Settings**
 chapter for details.
 
 ### XY and EC Controllers
 
-To pair: **General › Pairing** → **XY / EC** → tap an empty slot, choose **XY Controller** or **EC Controller**, and put the controller in pairing mode:
+To pair: **System › Pairing** → **XY / EC** → tap an empty slot, choose **XY Controller** or **EC Controller**, and put the controller in pairing mode:
 
 - **XY Controller** (two 5-way switches = 10 buttons): Hold with the XY logo upright and push **both switches UP** together for a few seconds.
 - **EC Controller** (2 rotary encoders + 2 push-buttons): **Push down both knobs** together for a few seconds.
@@ -229,17 +229,17 @@ Both wake automatically on press, charge over USB-C in ~1 hour (about 1 month ba
 
 ### Wireless Footswitch Pedals
 
-To pair: **General › Pairing** → **F10W / F6W** → tap an empty slot, choose **F6W Footswitch** or **F10W Footswitch**, then **press and hold the leftmost top and bottom footswitches** together for a few seconds. (USB-C ~1 hour charge, ~6 months battery; plugging into a TRS jack set to **F6/W** or **F10/W** auto-switches to wired mode.)
+To pair: **System › Pairing** → **F10W / F6W** → tap an empty slot, choose **F6W Footswitch** or **F10W Footswitch**, then **press and hold the leftmost top and bottom footswitches** together for a few seconds. (USB-C ~1 hour charge, ~6 months battery; plugging into a TRS jack set to **F6/W** or **F10/W** auto-switches to wired mode.)
 
 ### Wired Footswitch Pedals
 
 1. Plug into a **TRS** jack with a ¼″ cable.
-2. **General › TRS** → that jack → **Mode** → **Footswitch**.
+2. **System › TRS** → that jack → **Mode** → **Footswitch**.
     - **Type**: → **1/2/3-button**, **F10/W** / **F6/W** (Wired Mode)
         - Or **Universal** (custom / odd ladders — use
         **Learn**, below).
 
-Debounce and calibration live under **General › Pedals**
+Debounce and calibration live under **System › Pedals**
 
 ### Universal Footswitch Learn
 
@@ -256,17 +256,17 @@ Must be calibrated before use (calibration survives a TRS mode
 change).
 
 1. Plug into a TRS jack.
-2. **General › TRS** → that jack → **Mode › Expression**.
+2. **System › TRS** → that jack → **Mode › Expression**.
 3. Calibrate it, and set **Noise Filter** / **Toe–Heel** / **Response
 
-   Curve** if needed, from **General › Pedals**.
+   Curve** if needed, from **System › Pedals**.
 
 ### RV Adapters
 
 1. Connect a stereo cable from a TRS jack to the RV's **Relay In** or
 
    **CV In**.
-2. **General › TRS** → that jack → **Mode**: **Relay Out (via RV)** or
+2. **System › TRS** → that jack → **Mode**: **Relay Out (via RV)** or
 
    **CV Out (via RV)**.
 3. Connect a mono / stereo cable from the RV's **Relay Out** / **CV
@@ -277,7 +277,7 @@ change).
 
 ### Connecting MIDI Out
 
-| Interface      | Connect                                                                    | Set in **Settings → General**                               |
+| Interface      | Connect                                                                    | Set in **Settings → System**                                |
 | -------------- | -------------------------------------------------------------------------- | ----------------------------------------------------------- |
 | **5-pin MIDI** | Standard 5-pin MIDI cable, **MIDI Out** port → receiving device            | —                                                           |
 | **TRS Jack**   | Stereo TRS cable, jack → receiving device                                  | **TRS** → that jack → **Mode: MIDI Out**, **Type** to match |
@@ -378,7 +378,7 @@ Whenever a button has more than a **1st Tap** layer (from either Global Multi-Ta
 
 Only the layers assigned to that button are shown (for example, `1 H`, `1 D`, or `1 2 3`, up to `1 2 3 H D R`). The currently active layer is highlighted in **light blue**, while the other assigned layers stay dimmed. Long-touching a tile opens **Action Settings** directly on its currently active tap layer. Buttons with only a **1st Tap** show no badge. On **Preset Library** and **Playing Song** tiles, Presets with Per-Preset Tap Markers show a single light-blue character for their current tap.
 
-*📝 **Note:** Fine-tune Double Tap and Hold timing in **[Settings › Gestures](#_settings_gestures)**.*
+*📝 **Note:** Fine-tune Double Tap and Hold timing in **[Settings › Play › Timing](#_settings_song_mode)**.*
 
 ### How this differs from other MIDI controllers
 
@@ -409,7 +409,7 @@ There's no separate Edit mode and Play mode — almost every screen lets you pro
 
 ### Touch Gestures
 
-- **Single touch** — select, send, or open an editor (like a left click). By default in **[Settings › Gestures](#_settings_gestures)**, a single touch on **Preset Library**, **Control** screens, and **Playing Song** opens **Preset Editor**. On **Song Library**, **Playing Setlist**, and **Setlist Library** it opens that Song or Setlist. Switch a row to **Send** or **Select** when you want a single touch to play or load instead.
+- **Single touch** — select, send, or open an editor (like a left click). By default in **[Settings › Editor › Touch Gestures](#_settings_gestures)**, a single touch on **Preset Library**, **Control** screens, and **Playing Song** opens **Preset Editor**. On **Song Library**, **Playing Setlist**, and **Setlist Library** it opens that Song or Setlist. Switch a row to **Send** or **Select** when you want a single touch to play or load instead.
 - **Double touch** — opens the editor (or the Song / Setlist) when that screen's single touch is set to **Send** or **Select** (and opens the hex editor when picking a SysEx slot from **Preset Editor**).
 - **Long touch** — extra options (like a right click): assign, rename, copy, swap, reset, change color, and more.
 - **Performance bottom bar** — on performance and controller screens, the bottom bar displays the live **BPM** (tap it for quick **Clock** access) alongside active **Stomp** status at a glance.
@@ -424,9 +424,9 @@ From any screen, tap **Back (`<`)** in the top-left corner to open **Select a Vi
 | --- | --- |
 | **Home** | Build, organize, and play your Presets, SysEx, Expression Presets, Clock, and Live view. |
 | **Songs** | Build Songs and Setlists, and play through them live. |
-| **Control** | Program and play with buttons, pedals, knobs, MIDI In, and dedicated Modeler control across **30 brands and 106 models** (including live bidirectional links for Kemper, Fractal Audio, BOSS / Roland, Zoom, Eventide, Neural DSP, and IK Multimedia TONEX ONE / ONE+). |
-| **Utilities** | Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi and USB flash drive Import / Export), Bulk Edit, and wireless Remote Control. |
-| **Settings** | Set up the whole unit — hardware, MIDI routing and filters, touch/tap Gestures, Song Mode, the 16-color palette, and firmware Update. |
+| **Control** | Program and play with buttons, pedals, knobs, MIDI In, and dedicated Modeler control across **30 brands and 107 models** (including live bidirectional links for Kemper, Fractal Audio, BOSS / Roland, Zoom, Eventide, Neural DSP, IK Multimedia TONEX ONE / ONE+, and Valeton GP-5). |
+| **Tools** | Global LFO engines, MIDI Tracking, live MIDI Monitor, Backup (with Wi-Fi and USB flash drive Import / Export), Bulk Edit, and wireless Remote Control. |
+| **Settings** | Set up the whole unit — **System** (hardware, USB, BLE, Pairing, Data), **MIDI**, **Editor** (Touch Gestures & MIDI Steps), **Play** (Stage, Banks, Songs, Timing), **Look** (Themes, Tiles, Colors), and firmware **Update**. |
 
 ## Bank Mode / Song Mode
 
@@ -468,10 +468,10 @@ Mode** and **Song Mode**, so each mode can be set up its own way.*
 
 ### Stage Lock (Touch & Save)
 
-The bottom half of the **Playing Mode** popup gives quick stage protection toggles without leaving your performance flow:
+The bottom half of the **Playing Mode** popup (and **[Settings › Play › Stage](#_settings_song_mode)**) gives quick stage protection toggles without leaving your performance flow:
 
-- **Touch** — turns **Touch Lock** on or off to guard the touchscreen against accidental taps on stage (locks after **5 s** of no touch; double-tap the red **Back (`<`)** button to unlock).
-- **Save** — turns **Save Lock** on or off to prevent accidental edits or overwrites during a gig.
+- **Touch** — turns **Touch Lock** on or off to guard the touchscreen against accidental taps on stage (locks after **5 s** of no touch; the top-left **Back (`<`)** chevron turns **yellow** — **double-tap** it to unlock).
+- **Save** — turns **Save Lock** on or off to hold flash storage read-only and prevent accidental edits or overwrites during a gig (displays a **yellow** **Save Lock** indicator in the title bar while active).
 
 ## Home Views
 
@@ -492,15 +492,17 @@ Build a Preset with up to **16 Messages** sent in sequence when triggered. **Lon
 
 ### Editing a Message
 
-- **Built-in Catalog (Catalog tab):** Pick your gear directly by **Brand**, **Model**, and **Command** without looking up MIDI CC/PC charts — over **30,000 commands** across **185 brands** and **855 models** (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more). Use **Browse >** with the **A–Z** jump bar, or **Search >** to find a brand or model by name.
+- **Built-in Catalog (Catalog tab):** Pick your gear directly by **Brand**, **Model**, and **Command** without looking up MIDI CC/PC charts — over **30,000 commands** across **230 brands** and **1,054 models** (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, Guitar Software Plugins, DAW / Mackie Control, and DMX Lighting). Use **Browse >** with the **A–Z** jump bar, or **Search >** to find a brand or model by name.
+- **Catalog CC with Expression (`USE EXP` / `FIXED VALUE`):** When editing a sweepable Catalog CC step's **Value**, tap **USE EXP** in the top-right corner of the keypad to turn that step into an Expression-controlled CC while preserving its **Brand**, **Model**, and **Command** name. Tap **FIXED VALUE** in the range popup anytime to convert it back to a fixed CC value.
 
 - **Labels (List picker):** For **CC**, **PC**, **Counter CC/PC**, and **Note**, switch to **List** (top right) to attach up to **255** custom labels, filter with **Labels Only**, or **Swap Labels** between MIDI channels.
 
 - **Value colors & sliders:** **White** values are fixed; **yellow** values are dynamic (**Counter CC/PC** or **Expression**). **CC**, **Counter CC**, **CV**, and **Pitch Bend** support drag sliders (toggle in **Options → Value Sliders**).
 
-- **Channel options:** Tap **CHANNEL OPTIONS** in the channel picker to rename a MIDI channel or set its color (disable channel colors in **Options → Monochrome**).
+- **Channel options:** Tap **CHANNEL OPTIONS** in the channel picker to rename a MIDI channel or set its color. To switch the entire interface to monochrome, use **[Settings › Look › Themes](#_settings_colors)**.
 
-- **Editor Options:** Switch **Layout** (**Grid** | **List**), **Value Sliders**, and **Monochrome** from **Options** in the bottom bar.
+- **Editor Options:** Switch **Layout** (**Grid** | **List**) and **Value Sliders** from **Options** in the bottom bar.
+- **Inline Logic Steps & Flags (Flow tab):** Add conditional branching right inside a Preset's 16 steps using **Logic >** (**IF Preset**, **IF PC**, **IF CC**, **IF Flag**, **IF System**, and **Else / End If / Stop**) combined with **IF** / **AND** / **OR**, plus **Set Flag** across **16 global boolean flags** (**Flag 1**–**Flag 16**). See [Flow (tab)](#_preset_messages_flow) in the Glossary for the full list of conditions.
 
 ### Toggle Mode
 
@@ -513,7 +515,7 @@ Toggle Mode changes what a Preset does on repeated presses.
 | **Toggle Off** *(default)* | Sends the Preset the same way every time                                    | Scenes, patch changes             |
 | **Toggle On**             | Alternates between **On** and **Off**                                        | Delay on/off, boost in/out        |
 | **Momentary On**          | Sends **On** when pressed, **Off** when released                             | Hold-to-use effects, talkback, mute |
-| **Rotation On**           | Sends one step (message) per press (`A → B → C …`, up to 16 steps `A–P`), wrapping back to `A` after the last message | Three delay times, three amp channels |
+| **Rotation On**           | Sends one step (message) per press (`R1 → R2 → R3 …`, up to 16 steps `R1–R16`), wrapping back to `R1` after the last message | Three delay times, three amp channels |
 
 What gets sent as **Off** — two ways (**Toggle On** and **Momentary On** only; **Rotation On** steps through each message directly without `A/B` dividers):
 
@@ -632,8 +634,11 @@ allowed for that pedal (0-3.3V, 0-5V, or 0-9V).
 
 The Preset Library holds all **1,200 Presets** (120 Banks × 10), shared across every controller and Song in both **Bank Mode** and **Song Mode**.
 
-- **Toggle LED** — shows **On** / **Off** for **Toggle On** and **Momentary On** Presets, or the current step for **Rotation On**.
-- Tap the Bank number at the top right for [Bank Management](#_bank_management).
+- **Toggle LED** — shows **On** / **Off** for **Toggle On** and **Momentary On** Presets, or the current step badge (`R1`–`R16`) for **Rotation On** (when **Dynamic Tiles** is enabled in **[Settings › Look › Tiles](#_settings_colors)**).
+- Tap the Bank number at the top right for [Bank Management](#_bank_management), or tap **Options** in the bottom bar for **Bank Options**:
+    - **On Enter:** Preset sent automatically when entering this Bank — **Default (Play Setting)** (follows **Settings › Play › Banks › Default on Bank Enter**), **Off** (explicitly suppresses auto-load for this Bank), **Bank Preset** (**1st**–**10th**), or **Global Preset** (any of the 1,200 Presets).
+    - **On Exit:** **Off**, **Bank Preset**, or **Global Preset** — sent automatically whenever you leave this Bank.
+    - **Layout:** Switch **Preset Library** between **Grid** and **List**.
 
 > Example: to start Bank 2 with the same clean tone as Bank 1,
 > long-touch Preset 1 → **Copy Preset** → tap Preset 11 → **Confirm**, then
@@ -662,7 +667,7 @@ Stores **10 Expression Presets** — shared across all expression pedals in both
 
 ### Expression Preset Editor
 
-Works like **Preset Editor**, holding up to 6 Expression messages. See [Control › Expression Pedal](#_ikk1piy6wlsp) for assigning Expression Presets to TRS jacks.
+Works like **Preset Editor**, holding up to 6 Expression messages. Tap **Type** to pick from three tabs — **Catalog** (**Browse >** / **Search >** to select ready-made sweepable CCs directly from the 230-brand / 1,054-model Catalog), **Expression** (CC, Clock, CV, Pitch Bend, LFO), and **Toe / Heel** (Toe/Heel Down CC, PC, or Preset). See [Control › Expression Pedal](#_ikk1piy6wlsp) for assigning Expression Presets to TRS jacks.
 
 ## Home › Clock
 
@@ -677,7 +682,7 @@ The large number in the center is the **global BPM**. Its color tells you who is
 | Type | Sends tempo as… | Where to configure |
 | --- | --- | --- |
 | **MIDI Clock** | Standard MIDI Clock over 5-pin, TRS MIDI, USB, and Bluetooth | Choose output ports in **Settings → MIDI → Port Routing** (**Clock** row) |
-| **Analog Clock** | Tap-tempo pulses for pedals with a tap input (M1: TRS 1–2 Tip/Ring; M2: TRS 1–4 + Relay Tip/Ring) | Set the jack to **Switch Out** in **Settings → General → TRS** first, then pick jacks under **Analog Clock** |
+| **Analog Clock** | Tap-tempo pulses for pedals with a tap input (M1: TRS 1–2 Tip/Ring; M2: TRS 1–4 + Relay Tip/Ring) | Set the jack to **Switch Out** in **Settings → System → TRS** first, then pick jacks under **Analog Clock** |
 | **CC Clock** | A CC pulse on the beat for pedals that take tempo via CC | Set Channel, CC Number, Value, Rate, and Ports in **Clock Options → CC Clock** |
 
 Tap the BPM number to type **40–300** (starts **MIDI Clock**), enter **0** to stop all clocks, or use **.00** / **.25** / **.50** / **.75** for quarter-BPM precision. Tapping **Tap Tempo** two or more times sets the BPM by hand and turns **MIDI Clock** on automatically.
@@ -781,7 +786,8 @@ so you can't change anything by accident.
 
 - **Toggle On** / **Momentary On** Presets show an **On** / **Off**
 LED.
-- **Rotation On** Presets show the current step (**A**, **B**, **C**, …).
+- **Rotation On** Presets show the current step (**R1**, **R2**, **R3**, …).
+- When **Top Center** is set to **Stomp Preset**, the active Stomp name is highlighted in **yellow** for quick stage visibility.
 
 ### Live Options
 
@@ -826,7 +832,7 @@ one and every Setlist or Song using it updates.*
 *⚠️ **Tip:** Need more than 30 Songs in a set? Split it across
 Setlists stored next to each other in the **Setlist Library** — e.g.
 **Friday 1/3**, **Friday 2/3**, **Friday 3/3** — then set **Settings →
-Songs → At Setlist Ends** to **Next Setlist**. When the last Song
+Play → Songs → At Setlist Ends** to **Next Setlist**. When the last Song
 of **1/3** ends, Graviton moves straight on to **2/3**.*
 
 ## Songs › Playing Song
@@ -845,18 +851,20 @@ Optional short labels (up to 8 characters — **Intro**, **Verse**, **Chorus**, 
 
 Settings for **this Song** and the **Playing Song** layout:
 
+- **On Enter** — a Preset sent automatically when this Song loads:
+    - **Default (Play Setting)** — follows **Settings › Play › Songs › Default on Song Enter**.
+    - **Off** — explicitly suppresses auto-load for this Song.
+    - **Song Preset** — **1st**–**20th** from this Song.
+    - **Global Preset** — any of the 1,200 Presets in the **Preset Library**.
+- **On Exit** — **Off**, **Song Preset** (**1st**–**20th**), or **Global Preset** sent automatically whenever you leave this Song.
 - **Song BPM** — the tempo set when the Song loads. **Off** stops the
 clock instead of keeping the previous Song's tempo. Quarter-BPM steps
 are supported.
-- **Startup Preset** — a Preset sent automatically when the Song loads:
-    - **None**
-    - **Song Preset** — **1st**–**20th** from this Song.
-    - **Global Preset** — any of the 1,200 Presets in the **Preset Library**.
 - **Layout** — how **Playing Song** displays slots **1–20**: **Grid**, **List**, or **Stage List**.
 
-*📝 **Note:** Settings that apply to **all** Songs — **At Song Ends**,
-**At Setlist Ends**, **Reset All States on Song Change**, and **Slot Arrangement** — are in
-**Settings → Songs**.*
+*📝 **Note:** Settings that apply to **all** Songs — **Reset States on Song Change**, **Default on Song Enter**, **At Song Ends**,
+**At Setlist Ends**, and **Slot Arrange** — are in
+**[Settings › Play › Songs](#_settings_song_mode)**.*
 
 ## Songs › Playing Setlist
 
@@ -904,7 +912,7 @@ Buttons](#_twviy2in6jo0)).
 - **Knobs** — assign Actions or messages directly (Easy mode), or drive **Encoder** messages inside a Preset (Advanced mode). Pushing a knob works like a button and sends an Action.
 - **Expression messages** — sent as you sweep a pedal.
 
-**Modeler** on the same tab opens Graviton's dedicated **Modeler** control screens covering **30 brands and 106 hardware models** — with live bidirectional links for **Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, **Eventide**, **Neural DSP** (Nano Cortex, Quad Cortex, Quad Cortex Mini), and **IK Multimedia TONEX ONE / ONE+**, plus ready-to-play MIDI control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Strymon**, **Meris**, **Source Audio**, and more — see [Control › Modeler](#_control_modeler).
+**Modeler** on the same tab opens Graviton's dedicated **Modeler** control screens covering **30 brands and 107 hardware models** — with live bidirectional links for **Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, **Eventide**, **Neural DSP** (Nano Cortex, Quad Cortex, Quad Cortex Mini), **IK Multimedia TONEX ONE / ONE+**, and **Valeton GP-5**, plus ready-to-play MIDI control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Strymon**, **Meris**, **Source Audio**, and more — see [Control › Modeler](#_control_modeler).
 
 *📝 **Note:** Buttons work the same in every view — the same Actions,
 Multi-Tap, and settings. See [Control › Button Settings](#_control_button_settings)
@@ -1082,10 +1090,10 @@ An **Encoder** message can control the message right after it:
 - **Control Voltage**
 - **Clock** (BPM)
 - **Pitch Bend**
-- **Preset Chain** (scroll target preset/bank; runs the chain each detent)
+- **Preset Control** (scroll target preset/bank; runs the target each detent)
 - **SysEx**, **Keystroke**, **Switch** (scroll library slot/page, key, or relay state/jack; sends are rate-limited when you turn fast)
 - **Action** (Bank/Preset ±, jumps, Song Preset select, setlist/song/live navigation)
-- **LFO** — responds to **Rate Nudge** and **Param Nudge**; each click moves the value by this Encoder's **Step** (other LFO operations are ignored on turn). See [Utilities › LFO](#_utilities_lfo).
+- **LFO** — responds to **Rate Nudge** and **Param Nudge**; each click moves the value by this Encoder's **Step** (other LFO operations are ignored on turn). See [Tools › LFO](#_utilities_lfo).
 
 ### EC knobs settings
 
@@ -1128,7 +1136,7 @@ one knob for coarse and one for fine adjustment.
 **Scroll CC Number.** When enabled on an Encoder message, the knob
 changes the **CC number** instead of the value, and **Min** / **Max** /
 **Step** / **Wrap Around** apply to the number. The same option steps
-**bank** (Preset Chain), **SysEx page**, or **Switch jack** when the
+**bank** (Preset Control), **SysEx page**, or **Switch jack** when the
 follower is one of those types. Stack it with a second Encoder to pick a
 parameter with one knob and adjust it with the other.
 
@@ -1258,9 +1266,9 @@ receiving 10 recalls Preset 11, set **Offset** to **−1**.
 
 ## Control › Modeler
 
-Dedicated live control screens for **30 brands and 106 hardware models** — covering **5 bidirectional SysEx engines** (**Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, and **Eventide** — 57 hardware models), **bidirectional native links** for **Neural DSP** (**Nano Cortex** over wireless Bluetooth and **Quad Cortex / Quad Cortex Mini** over direct USB) and **IK Multimedia** (**TONEX ONE** & **TONEX ONE+** over direct USB), and **49 MIDI control screens** for multi-effects, boutique pedals, loopers, and MIDI amps.
+Dedicated live control screens for **30 brands and 107 hardware models** — covering **5 bidirectional SysEx engines** (**Kemper**, **Fractal Audio**, **BOSS / Roland**, **Zoom**, and **Eventide** — 57 hardware models), **bidirectional native links** for **Neural DSP** (**Nano Cortex** over wireless Bluetooth and **Quad Cortex / Quad Cortex Mini** over direct USB), **IK Multimedia** (**TONEX ONE** & **TONEX ONE+** over direct USB), and **Valeton GP-5** (over USB & BLE SysEx), plus **46 MIDI TX/RX control screens** for multi-effects, boutique pedals, loopers, and MIDI amps.
 
-Every modeler screen shares the same bottom bar: your live **BPM** pill on the left (tap to open **Clock**), the active **Model** button (tap to open the **Select Modeler** overview with **Brand**, **Model**, and a concise cable/link setup hint for every supported device), **`<` / `>`** to step presets or scenes, **Tuner** (on supported models), **Morph** / **Tap** / **Sync**, and **Options**. Single-model brands switch in one tap; multi-model brands drill into that brand's models and return to the **Select Modeler** overview after picking. Graviton remembers your last active modeler plus each device's **MIDI Channel**, **View Mode**, and link settings, automatically selects an active linked rig when set to Auto, and displays live connection status right below the top title.
+Every modeler screen shares the same bottom bar: your live **BPM** pill on the left (tap to open **Clock**), the active **Model** button (tap to open the **Select Modeler** overview with **Brand**, **Model**, and a concise cable/link setup hint for every supported device), **`<` / `>`** to step presets or scenes, **Tuner** (on supported models — live tuner popups also auto-open in **Remote Control**), **Morph** / **Tap** / **Sync**, and **Options**. Single-model brands switch in one tap; multi-model brands drill into that brand's models and return to the **Select Modeler** overview after picking. Graviton remembers your last active modeler plus each device's **MIDI Channel**, **View Mode**, and link settings, automatically selects an active linked rig when set to Auto, and displays live connection status right below the top title.
 
 ### Two-Way Sync Support at a Glance
 
@@ -1268,14 +1276,15 @@ Graviton supports both MIDI transmit (TX) and receive (RX) across **DIN**, **USB
 
 | Platform / Brand | Two-Way Sync | What syncs back to Graviton automatically |
 | --- | --- | --- |
-| **Kemper** (Profiler / Player) | **Full (SysEx)** | Rig/slot names, active modules, Morph, live tuner pitch/cents |
-| **Fractal Audio** (9 models: Axe-Fx III / FM3 / FM9 / VP4 / AM4 / Axe-Fx II / AX8 / Std / Ultra) | **Full (SysEx)** | Preset & scene names, live effect block layout & channels, live tuner pitch/cents |
-| **BOSS / Roland** (22 models) | **Full (SysEx)** | Patch names, live effect block states (plus live FX chain slots & tuner on GX-100 / GX-10) |
-| **Zoom** (19 models) | **Full (SysEx)** | Patch names, effect slot bypass states, live tuner overlay on compatible models |
+| **Kemper** (Profiler / Player) | **Full (SysEx)** | Rig/slot names, active modules, Morph, live on-screen tuner pitch/cents |
+| **Fractal Audio** (9 models: Axe-Fx III / FM3 / FM9 / VP4 / AM4 / Axe-Fx II / AX8 / Std / Ultra) | **Full (SysEx)** | Preset & scene names, live effect block layout & channels, live on-screen tuner pitch/cents |
+| **BOSS / Roland** (22 models) | **Full (SysEx)** | Patch names, live effect block states (plus live FX chain slots & live on-screen pitch/cents tuner popup on **GX-100 / GX-10**) |
+| **Zoom** (19 models) | **Full (SysEx)** | Patch names, effect slot bypass states, live on-screen tuner overlay on compatible models |
 | **Eventide** (H9 / H9 Max, TimeFactor, ModFactor, PitchFactor, Space) | **Full (SysEx)** | Preset number & live preset names, plus incoming PC/CC state mirroring |
-| **Neural DSP Nano Cortex** | **Full (Wireless BLE Link)** + MIDI | With **BLE Link** On: all 64 preset names, Capture/Cab/FX block states, pedal-side preset changes, and live tuner. Falls back to standard MIDI PC/CC when off or disconnected. |
-| **Neural DSP Quad Cortex & QC Mini** | **Full (Direct USB Link)** + MIDI | Over **USB-A Host** with **USB Link** On: live preset names, all 8 scene labels, per-scene stomp states, and live tuner. Falls back to standard MIDI PC/CC when unlinked. |
-| **IK Multimedia TONEX ONE & TONEX ONE+** | **Full (Direct USB Link)** + MIDI | Over **USB-A Host** with **USB Link** On: all 20 preset names, live Preset/Gate/Comp/Mod/Delay/Reverb/Amp/Cab states, transparent MIDI-to-USB bridge & Master Clock BPM sync on Original TONEX ONE, and live tuner on TONEX ONE+. Falls back to 3.5 mm TRS MIDI on TONEX ONE+ when unlinked. |
+| **Neural DSP Nano Cortex** | **Full (Wireless BLE Link)** + MIDI | With **BLE Link** On: all 64 preset names, Capture/Cab/FX block states, pedal-side preset changes, and live on-screen tuner popup. Falls back to standard MIDI PC/CC when off or disconnected. |
+| **Neural DSP Quad Cortex & QC Mini** | **Full (Direct USB Link)** + MIDI | Over **USB-A Host** with **USB Link** On: live preset names, all 8 scene labels, per-scene stomp states, and live on-screen tuner popup. Falls back to standard MIDI PC/CC when unlinked. |
+| **IK Multimedia TONEX ONE & TONEX ONE+** | **Full (Direct USB Link)** + MIDI | Over **USB-A Host** with **USB Link** On: all 20 preset names, live Preset/Gate/Comp/Mod/Delay/Reverb/Amp/Cab states, transparent MIDI-to-USB bridge & Master Clock BPM sync on Original TONEX ONE, and live on-screen tuner popup on TONEX ONE+. Falls back to 3.5 mm TRS MIDI on TONEX ONE+ when unlinked. |
+| **Valeton GP-5** | **Full (USB & BLE SysEx Link)** + MIDI | Over **USB-A Host** or **BLE Central** with **Link** On: all 100 patch names (`00–99`), live FX module states, and pedal-side patch changes. Falls back to standard MIDI CC control when unlinked. |
 | **Line 6 Helix / HX** | **Partial (auto MIDI PC/CC)** | With **MIDI PC Tx** & **Snapshot CC Send** On: preset number (`PC`) & active snapshot (`CC 69`). |
 | **Other MIDI Modelers, Pedals, Loopers & Amps** | **MIDI TX + RX Mirror** | Follows matching incoming `PC`/`CC` on the device's channel (for example from a DAW, another controller, or custom MIDI Out messages on the unit). |
 
@@ -1318,8 +1327,8 @@ Control **9 Fractal Audio units** with live two-way feedback — **Axe-Fx III**,
 1. Connect MIDI **both ways** (**USB**, **DIN**, or **BLE**) and enable both **In** and **Out** for that port in [MIDI Routing](#_midi_routing).
 2. Pick your unit under **BOSS** in the **Model** picker, then tap **Options** → turn **Link** **On** and match **Port** and **Channel**.
 
-- **Patches & Blocks:** Tap the patch name in the top bar to jump directly to any patch on the keypad, or use **`<` / `>`** to step patches. Tap any tile on the 5×2 grid to toggle that effect block live (**GX-100** and **GX-10** dynamically show your active chain's effect slots and support **Tuner** right from the bottom bar).
-- **Sync:** Tap **Sync** in the bottom bar anytime to refresh the current patch name and all block states from the unit.
+- **Patches & Blocks:** Tap the patch name in the top bar to jump directly to any patch on the keypad, or use **`<` / `>`** to step patches. Tap any tile on the 5×2 grid to toggle that effect block live (**GX-100** and **GX-10** dynamically show your active chain's effect slots and open a **live on-screen pitch/cents tuner popup** right from the **Tuner** button).
+- **Sync:** Tap **Sync** in the bottom bar anytime to refresh the current patch name and all block states from the unit. **BOSS Link** commands can also be triggered directly from Preset steps in the built-in **Catalog**.
 
 ### Zoom (19 MultiStomp & Multi-FX Models)
 
@@ -1329,7 +1338,7 @@ Control **9 Fractal Audio units** with live two-way feedback — **Axe-Fx III**,
 2. Pick your pedal under **Zoom** in the **Model** picker, then tap **Options** → turn **Link** **On** and match **Port** and **Channel**.
 
 - **Patches & Effect Slots:** Tap the top-bar patch name to jump to a patch, or use **`<` / `>`** to step patches. Tap **S1–S9** tiles (matching your pedal's slot count) to bypass or engage each effect live.
-- **Tuner & Sync:** Tap **Tuner** to open the live on-screen tuner overlay on compatible modern Zoom units (or toggle the unit's tuner on legacy models); tap **Sync** to pull a fresh patch snapshot.
+- **Tuner & Sync:** Tap **Tuner** to open the live on-screen tuner overlay on compatible modern Zoom units (or toggle the unit's tuner on legacy models); tap **Sync** to pull a fresh patch snapshot. **Zoom Link** commands can also be triggered directly from Preset steps in the built-in **Catalog**.
 
 ### Eventide (H9 / H9 Max & Factor Series)
 
@@ -1344,24 +1353,34 @@ Control **9 Fractal Audio units** with live two-way feedback — **Axe-Fx III**,
 ### Neural DSP (Nano Cortex, Quad Cortex & Quad Cortex Mini)
 
 - **Nano Cortex (Wireless BLE Link + MIDI):**
-  - **Wireless BLE Link:** Open **Options** and turn **BLE Link** **On** to connect directly to your Nano Cortex over Bluetooth with no cables — syncing all **64 preset names** (**1A–16D**), live **Gate / Capture / Cab / FX 1–5** block states, preset changes made on the Nano Cortex, and the live tuner.
+  - **Wireless BLE Link:** Open **Options** and turn **BLE Link** **On** to connect directly to your Nano Cortex over Bluetooth with no cables — syncing all **64 preset names** (**1A–16D**), live **Gate / Capture / Cab / FX 1–5** block states, preset changes made on the Nano Cortex, and a **live on-screen pitch/cents tuner popup** (`<` = flat, `>` = sharp).
   - **Standard MIDI fallback:** When **BLE Link** is **Off** or out of range, Graviton seamlessly controls the Nano Cortex over TRS/USB MIDI (NanOS 2.1+) on your chosen **MIDI Channel**, with **Mirror → Reset** in **Options** if local tile LEDs ever need a reset.
 
 - **Quad Cortex & Quad Cortex Mini (Direct USB Link + MIDI):**
-  - **Direct USB Link:** Plug your **Quad Cortex** or **Quad Cortex Mini** into Graviton's **USB-A Host** port (with **Settings › General › USB › Mode** set to **Host**). **USB Link** is **On** by default in **Options** and automatically syncs live preset names, all **8 scene labels**, per-scene stomp states, and the live tuner.
+  - **Direct USB Link:** Plug your **Quad Cortex** or **Quad Cortex Mini** into Graviton's **USB-A Host** port (with **Settings › System › USB › Mode** set to **Host**). **USB Link** is **On** by default in **Options** and automatically syncs live preset names, all **8 scene labels**, per-scene stomp states, and a **live on-screen pitch/cents tuner popup**.
   - **Presets & View Mode:** Covers all **256 Presets** (**1A–32H**, Bank Select `CC 32` + `PC`), with **View Mode** in **Options** switching between **Scenes** (**Scene A–H**) and **Stomps** (**Stomp A–H**), plus **Tuner**, **Tap**, and MIDI fallback whenever USB Link is turned **Off** or unplugged.
 
 ### IK Multimedia TONEX ONE & TONEX ONE+
 
 Control both the **Original TONEX ONE** and **TONEX ONE+** over a single USB cable with live two-way feedback — syncing all **20 preset names**, live block states, and (on **TONEX ONE+**) the live on-screen tuner.
 
-1. Set **Settings › General › USB › Mode** to **Host**, power your TONEX ONE / ONE+ via its **9V DC jack** (recommended to avoid USB bus brownouts), and plug its USB-C port into Graviton's **USB-A Host** port.
+1. Set **Settings › System › USB › Mode** to **Host**, power your TONEX ONE / ONE+ via its **9V DC jack** (recommended to avoid USB bus brownouts), and plug its USB-C port into Graviton's **USB-A Host** port.
 2. Pick **IK Multimedia → TONEX ONE** or **TONEX ONE+** from the **Model** button in the bottom bar. **USB Link** is **On** by default in **Options** and automatically detects **TONEX ONE** or **TONEX ONE+**.
 
 - **Presets & Live FX Grid:** Tap the top-bar preset name to jump directly to any of the **20 presets** (`1–20`), or step with **`<` / `>`**. The 4×2 grid syncs live with **Preset Active**, **Noise Gate**, **Comp**, **Mod**, **Delay**, **Reverb**, **Amp**, and **Cab Sim**, and automatically updates if you press the pedal's footswitch.
 - **Tuner & Tap:** On **TONEX ONE+**, **Tuner** opens Graviton's live on-screen pitch/cents tuner (`<` = flat, `>` = sharp; closing exits tuner mode on the pedal). On **Original TONEX ONE**, **Tap** updates tempo over USB and Graviton's **Master Clock** automatically pushes BPM updates over USB whenever MIDI Clock Out to USB is enabled.
 - **Transparent MIDI Bridge (Original TONEX ONE):** Even though the Original TONEX ONE has no MIDI jack or USB-MIDI port, any Graviton Bank/Song Preset, Action, or **MIDI Through → USB** message sent on TONEX ONE's **MIDI Channel** (`PC 0–19`, `CC 12 / 14 / 18 / 32 / 2 / 75 / 105 / 117 / 10 / 86 / 87 / 102 / 103 / 120–122 / 127`) is automatically translated over USB.
 - **TRS MIDI Fallback (TONEX ONE+):** When **USB Link** is **Off** or unplugged, Graviton controls **TONEX ONE+** over its 3.5 mm TRS Type-A MIDI port using standard `PC`/`CC` on your chosen **MIDI Channel**.
+
+### Valeton GP-5 (USB & BLE SysEx Link)
+
+Control the **Valeton GP-5** with live two-way SysEx feedback over **USB-A Host** or wireless **Bluetooth Central** — syncing all **100 patch names** (`00–99`), live FX block states, and pedal-side patch changes.
+
+1. Connect the GP-5 to Graviton's **USB-A Host** port (**Settings › System › USB › Mode → Host**, with Graviton powered via 9V DC) **or** pair it wirelessly under **Settings › System › Bluetooth › Mode → Central**. Enable **In** and **Out** on that port in [MIDI Routing](#_midi_routing).
+2. Pick **Valeton → GP-5** from the **Model** button in the bottom bar, then open **Options** and turn **Link** **On**.
+
+- **Patches & View Mode:** Tap the top-bar patch name to jump to any patch (**00–99**), or step with **`<` / `>`**. Switch **View Mode** in **Options** between **FX Modules** (**PRE**, **DST**, **AMP**, **CAB**, **EQ**, **MOD**, **DLY**, **RVB**) and **Alt / NAM** (**NR**, **NAM**, **PRE**, **DST**, **MOD**, **DLY**, **RVB**, **CTL**), plus **Tuner** from the bottom bar.
+- **Preset Steps:** GP-5 patch jumps and module toggles are also available directly in the built-in **Catalog** for use inside Graviton Presets.
 
 ### MIDI Modelers, Flagship Pedals, Loopers & MIDI Amps
 
@@ -1385,12 +1404,12 @@ All remaining modelers, boutique pedals, loopers, and MIDI amps share the same f
 
 ### MIDI Tuner (One-Stomp Rig & Custom SysEx Tuner)
 
-Assign **Action → More → MIDI Tuner** to any footswitch, XY button, EC push, or MIDI In trigger to open a live tuner from **any** screen (Live, Presets, Songs, Control, or Modeler):
+Assign **Action → More → MIDI Tuner** to any footswitch, XY button, EC push, or MIDI In trigger to open a live tuner from **any** screen (Live, Presets, Songs, Control, or Modeler — and live tuners also auto-open in **Remote Control**):
 
-- **Works Out of the Box with 4 Linked Rigs:** Pressing your **MIDI Tuner** switch closes any open tuner first. Otherwise, if a linked rig with live tuner feedback (**Kemper**, **Fractal Audio**, **Zoom** live-tuner models, or **TONEX ONE+**) is connected, it automatically toggles that rig's built-in live tuner right on Graviton's screen.
-- **Custom SysEx MIDI Tuner (Advanced / DAW Integration):** When none of those rigs are linked, Graviton opens its generic **MIDI Tuner** overlay (`<` = flat, `>` = sharp, `--` when silent) over **USB**, **DIN**, or **BLE MIDI** and sends Tuner On (`F0 7D 47 52 54 02 01 F7`) / Off (`02 00`) on enabled MIDI Out ports. Note that standard DAW tuners do not send this automatically — a custom script, plugin, or Max for Live device must send `F0 7D 47 52 54 01 <note> <cents> F7` (`<note>` = `0–11` chromatic or `12–126` MIDI note number, `127` = silent; `<cents>` = `0–127`, centered at `64` = 0 ct). Incoming tuner frames open the overlay automatically when no other popup is active and are filtered before MIDI Through so they never loop.
+- **Works Out of the Box with 7 Linked Rig Platforms:** Pressing your **MIDI Tuner** switch closes any open tuner first. Otherwise, if a linked rig with live tuner feedback is connected (**Kemper**, **Fractal Audio**, **Zoom** live-tuner models, **BOSS GX-100 / GX-10**, **IK Multimedia TONEX ONE+**, **Neural DSP Quad Cortex / QC Mini** via USB Link, or **Nano Cortex** via BLE Link), Graviton automatically toggles that rig's built-in live tuner right on screen.
+- **Custom SysEx MIDI Tuner (Advanced / DAW Integration):** When none of those rigs are linked, Graviton opens its generic **MIDI Tuner** overlay (`<` = flat, `>` = sharp, `--` when silent) over **USB**, **DIN**, or **BLE MIDI** and sends Tuner On (`F0 7D 47 52 54 02 01 F7`) / Off (`02 00`) on enabled MIDI Out ports. Note that standard DAW tuners do not send this automatically — a custom script, plugin, or Max for Live device (such as the included `Graviton_Tuner.amxd` for Ableton Live) must send `F0 7D 47 52 54 01 <note> <cents> F7` (`<note>` = `0–11` chromatic or `12–126` MIDI note number, `127` = silent; `<cents>` = `0–127`, centered at `64` = 0 ct). Incoming tuner frames open the overlay automatically when no other popup is active and are filtered before MIDI Through so they never loop.
 
-## Utilities Views
+## Tools Views
 
 | View | Shows | Use it to… |
 | --- | --- | --- |
@@ -1401,7 +1420,7 @@ Assign **Action → More → MIDI Tuner** to any footswitch, XY button, EC push,
 | **Bulk Edit** | 6 bulk-editing tools | Bulk copy presets, messages, songs, setlists, and SysEx; edit preset settings; switch channels; find & replace; manage libraries; and import from backups |
 | **Remote Control** | Wi-Fi connection setup for browser control & editing | Edit and play Graviton wirelessly from a phone, tablet, or computer |
 
-## Utilities › LFO
+## Tools › LFO
 
 Want a filter sweep, tremolo, or delay-mix swell that keeps breathing
 even when you change Presets or Songs? Graviton gives you **ten global
@@ -1491,7 +1510,7 @@ to **Rate Nudge** or **Param Nudge**. Each knob click moves by the
 Encoder's **Step** (**Min**, **Max**, and **Wrap Around** are ignored;
 other LFO operations do nothing on turn).
 
-## Utilities › Tracking
+## Tools › Tracking
 
 Tracking shows the **real, current** state of your other MIDI gear on
 Graviton's screen — patch number, effect on/off, delay mix — no matter
@@ -1534,7 +1553,7 @@ What you'll see:
 | Turn FX1 on from Graviton       | Graviton → device: CC 1 = 127 | **CC 1 = 127** (on)   |
 | Turn FX1 off on the device      | Device → Graviton: CC 1 = 0 | **CC 1 = 0** (off)      |
 
-## Utilities › MIDI Monitor
+## Tools › MIDI Monitor
 
 **MIDI Monitor** is the "is anything even arriving?" screen for
 troubleshooting connections and verifying incoming MIDI from active
@@ -1554,22 +1573,22 @@ interfaces (**5-pin**, **USB**, **BLE**), including a live incoming
 SysEx shows a short hex preview in **Value** — tap it for the full
 message.
 
-## Utilities › Backup & Import Export
+## Tools › Backup & Import Export
 
 Save all your data — **Presets**, **Songs**, **Setlists**, **Settings**, and more — into up to **10 Backup slots** (e.g. one per rig) and switch between them in seconds.
 
 - **Slot info & cross-model loading:** Long-touching a populated slot shows its **Device**, **Software Version**, and **Size** alongside **Save**, **Load**, **Rename**, **Copy**, **Swap**, and **Delete**. Loading a backup from a different Graviton model (e.g. M1 onto M2) asks for an extra confirmation; **all Graviton M2 units count as the same device**.
-- **Auto Backup:** By default, Graviton automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** — without overwriting any other backup (if an **Auto Backup** slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). Toggle in **Settings → General → Data → Auto Backup**.
-- **IMPORT / EXPORT (Wi-Fi):** Reboots into Wi-Fi Import / Export mode so you can **Save**, **Load**, **Export (.bak)**, **Import (.bak)**, **Rename**, or **Delete** backup slots from a browser under **Utilities › Backup**.
+- **Auto Backup:** By default, Graviton automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **OTA firmware update** — without overwriting any other backup (if an **Auto Backup** slot already exists, it updates that slot; if all 10 slots are full with other backups, it skips). Toggle in **Settings → System → Data → Auto Backup**.
+- **IMPORT / EXPORT (Wi-Fi):** Reboots into Wi-Fi Import / Export mode so you can **Save**, **Load**, **Export (.bak)**, **Import (.bak)**, **Rename**, or **Delete** backup slots from a browser under **Tools › Backup**.
 - **USB Flash Drive (Backup Only):** In **USB → Mode → Host** (unit powered from 9V DC), plugging in a **FAT16 / FAT32** USB flash drive automatically adds **Export to USB** and **Import from USB** to the Backup slot menu (on empty slots, **Save** and **Import from USB**).
     - **Export to USB** saves the selected slot as a `.bak` file in the `/Graviton/` folder on the drive.
     - **Import from USB** lists `.bak` files from `/Graviton/` and the drive root (4 per page), asks for overwrite confirmation on populated slots, and verifies the backup header and CRC before writing.
-    - If a drive is formatted as exFAT/NTFS or unreadable, **Settings → General → USB** shows **Mode (USB: Format FAT32)** or **Mode (USB Drive Error)**.
+    - If a drive is formatted as exFAT/NTFS or unreadable, **Settings → System → USB** shows **Mode (USB: Format FAT32)** or **Mode (USB Drive Error)**.
     - *Backup only:* USB flash drives are strictly for `.bak` backup files — firmware updates remain **Wi-Fi OTA only** (`.bin` and non-`.bak` files are ignored).
 
-## Utilities › Bulk Edit
+## Tools › Bulk Edit
 
-Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open **Select a View → Utilities → Bulk Edit** (or **Preset Library → Options → Bulk Edit Bank** to start pre-filled for the current bank). Six tools sit along the bottom bar — **Bulk Copy**, **Edit Presets**, **Switch Channel**, **Find & Replace**, **Manage Library**, and **From Backup** — and the exact same 6 tools are available in **Remote Control**.
+Make sweeping changes across your rig without editing Presets, Songs, Setlists, or SysEx one by one. Open **Select a View → Tools → Bulk Edit** (or **Preset Library → Options → Bulk Edit Bank** to start pre-filled for the current bank). Six tools sit along the bottom bar — **Bulk Copy**, **Edit Presets**, **Switch Channel**, **Find & Replace**, **Manage Library**, and **From Backup** — and the exact same 6 tools are available in **Remote Control**.
 
 Where a tool asks for a specific live **Preset**, **Song**, **Setlist**, or **SysEx** slot, tapping the field opens the live library target screen so you can pick the slot visually instead of typing numbers. Every tab uses **PREVIEW & APPLY** in the top-right corner to confirm changes (with dry-run match counts on scan-based tabs) before modifying anything, and all Bulk Edit actions respect **Save Lock**.
 
@@ -1627,7 +1646,7 @@ Import selected items directly out of any saved on-device Backup slot without ov
 - **Copy What:** Choose **1 Bank**, **Bank Range**, **1 Preset**, **1 Song / Song Range / All Songs**, **1 Setlist / Setlist Range / All Setlists**, or **1 SysEx / SysEx Range / All SysEx**.
 - **Source & Dest:** Pick the source item or range from the backup and the live **Dest** slot or range (single live **Preset**, **Song**, **Setlist**, and **SysEx** destinations open the visual target picker). **Includes** summarizes the data that will be copied before you tap **PREVIEW & APPLY**.
 
-## Utilities › Remote Control
+## Tools › Remote Control
 
 **Remote Control** lets you use up to two phones, tablets, or computers
 alongside Graviton's built-in touchscreen — giving you **up to 3 displays
@@ -1652,7 +1671,7 @@ to replace the oldest connected browser session.
 
 Your rig stays live while **Remote Control** is open. When you change a
 Bank, Preset, Song, Modeler state, or Clock tempo on the pedal or any connected browser,
-the others update to match — including live **BPM / Clock** and **LFO** visual sync. Edits sync live and save automatically, and **Search Gear** is built directly into the popup title bar for fast keyboard search from a browser.
+the others update to match — including live **BPM / Clock**, **LFO** visual sync, and automatic **Tuner** popups whenever a linked rig tuner opens. Edits sync live and save automatically, and **Search** is built directly into the popup title bar for fast keyboard search from a browser.
 
 If the browser loses connection with the pedal, the blue **Wi-Fi** logo
 in the browser's title bar turns gray and pulses until the connection is
@@ -1683,7 +1702,7 @@ Switching between **Router Wi-Fi** and **Direct Wi-Fi** restarts Graviton into t
 
 ### Status Icons & Exiting
 
-Graviton's touchscreen stays fully usable while **Remote Control** is running. Reopen **Utilities → Remote Control** any time to check the address, switch Wi-Fi modes, or tap **Exit Remote** to restart into normal mode.
+Graviton's touchscreen stays fully usable while **Remote Control** is running. Reopen **Tools → Remote Control** any time to check the address, switch Wi-Fi modes, or tap **Exit Remote** to restart into normal mode.
 
 > **Title bar status icons (Wi-Fi & Bluetooth):** While **Remote Control** is running, a **Wi-Fi** logo appears in the title bar — **gray** when waiting for a browser to connect, and **light blue** once a browser is connected. When a Bluetooth MIDI device is connected, a **light blue Bluetooth** logo appears next to it (before any wireless controller battery percentage).
 
@@ -1691,24 +1710,22 @@ Graviton's touchscreen stays fully usable while **Remote Control** is running. R
 
 | Screen | What it covers |
 | --- | --- |
-| **General** | **Display**, **TRS**, **Pedals**, **USB** (page 1); **Bluetooth**, **Pairing**, **Data**, **About** (page 2) |
-| **MIDI** | Page 1: **MIDI Options** (**Message Delay**, **PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**, **Same-Port Thru**). Page 2: **Port Routing** (**Out** / **In** / **Through** / **Clock**). Page 3: **Thru Filter**. Page 4: **Channel Filter** |
-| **Gestures** | **Touch** (library/control tap mode), **Double** (double-tap timing, delayed 1st tap, hide tile), and **Hold** (hold/repeat timing, hide tile) |
-| **Songs** | Song Mode behavior at the end of a Song or Setlist and Preset self-reset on Song change |
-| **Colors** | Customize the **16-color palette** (RGB/HSL sliders, Hex entry, and per-slot factory Reset) |
+| **System** | **Display**, **TRS**, **Pedals**, **USB** (page 1); **Bluetooth**, **Pairing**, **Data**, **About** (page 2) |
+| **MIDI** | Page 1: **MIDI Options** (**Message Delay**, **PC Offset**, **Redundant PC**, **Auto-Sync PC**, **Exp / LFO Rate**, **Exp on Switch**, **Same-Port Thru**). Page 2: **Port Routing** (**Out** / **In** / **Through** / **Clock**). Page 3: **Thru Filter**. Page 4: **Channel Filter** |
+| **Editor** *(labeled **Edit** in Select a View)* | **Touch Gestures** (single-touch Edit vs. Send/Select) and **MIDI Steps** (**Send on Slider Move**, **Default MIDI Channel**, **Default CC Value**, **Default New Step Type**) |
+| **Play** | **Stage** (**Playing Mode**, **Touch Lock**, **Save Lock**), **Banks** (**Reset States on Bank Change**, **Default on Bank Enter**), **Songs** (**Reset States on Song Change**, **Default on Song Enter**, **At Song Ends**, **At Setlist Ends**, **Slot Arrange**), and **Timing** (**Double Tap**, **Wait for Double Tap**, **Hold**, **Hold Repeat**) |
+| **Look** | **Themes** (**Default** / **Monochrome**), **Tiles** (**Dynamic Tiles (A/B & Rotation)**, **Auto-Hide Double Tile**, **Auto-Hide Hold Tile**), and **Colors** (customizable 16-color palette) |
 | **Update** | Over-the-air firmware **Update / Rollback** over Wi-Fi |
 
-### General
+### System
 
 #### Display
 
 - **Brightness:** LCD brightness, from **1** to **10**.
-- **Touch Lock:** **Off** or **On** — when **On**, after **5 seconds** of no touch,
-the screen locks so a stray touch cannot change anything.
-Footswitches, XY/EC, and other controllers keep working. When locked,
-the back button turns **red** — **double-tap** it to unlock.
 - **Rotate 180:** Flip the display **180** degrees (upside down).
 - **Calibrate:** Tap **Start** if touch accuracy drifts. Follow the four corner targets (**Top-Left**, **Top-Right**, **Bottom-Right**, **Bottom-Left** — hold each until it turns green), then tap anywhere on **Verify Calibration** to check alignment and choose **Save**, **Retry**, **Default** (restore factory defaults), or **Cancel** (automatically cancels and restores your previous calibration if left idle).
+
+*📝 **Note:** **Touch Lock** and **Save Lock** live in **[Settings › Play › Stage](#_settings_song_mode)** (and in the **Playing Mode** popup).*
 
 #### TRS
 
@@ -1743,7 +1760,7 @@ the layout is chosen automatically.
 - **Universal**: A generic resistor-ladder pedal — use **Learn** (see
 Universal Footswitch Learning).
 
-Calibration, debounce, and expression curves are in **General ›
+Calibration, debounce, and expression curves are in **System ›
 Pedals**, once **TRS** has set the **Mode** / **Type**.
 
 > ⚠️ **Switch Out** (switching directly over a TRS jack) is meant for
@@ -1839,7 +1856,7 @@ devices — for example **Mode (Connected)**, **Mode (Connected: 2)**,
     and mouse input respects **Touch Lock** and **Touch Calibration**.
     - **USB Flash Drive (FAT16 / FAT32 — Backup Only):** Plug in a FAT32 USB
     drive to **Export to USB** and **Import from USB** `.bak` backup files
-    directly inside [Utilities › Backup & Import Export](#_utilities_backup).
+    directly inside [Tools › Backup & Import Export](#_utilities_backup).
     Firmware updates remain **Wi-Fi OTA only**.
 
 > Host mode needs the M1/M2 powered from 9V. It can also power connected
@@ -2007,7 +2024,7 @@ a UWP MIDI app from the Microsoft Store, for example:
 ##### Other Bluetooth MIDI devices (advertising)
 
 - Set the M1/M2 to **Central** mode.
-- **General › Bluetooth › Search** → **Start** → tap the device
+- **System › Bluetooth › Search** → **Start** → tap the device
 name in the list to connect.
 
 #### Pairing
@@ -2030,14 +2047,14 @@ another channel (**Change Pairing Channel**). **All** paired XY/EC
 Controllers and wireless footswitches must be re-paired after a
 channel change.
 - **Share › Setup (Wireless Pair Sharing)**: Control multiple Graviton units simultaneously with the same paired wireless controllers (**F10W**, **F6W**, **XY**, or **EC**) without re-pairing each unit — ideal for dual-unit, multi-rig, or backup stage setups.
-    - Open **Settings › General › Pairing › Share › Setup** on both units, tap **Send Pairs** on your main Graviton, and tap **Receive Pairs** on each additional Graviton.
+    - Open **Settings › System › Pairing › Share › Setup** on both units, tap **Send Pairs** on your main Graviton, and tap **Receive Pairs** on each additional Graviton.
     - Once linked, a receiving unit shows its mirrored channel and controller counts along with **Re-Sync** (pull updated pairings from the main unit) and **Unlink** (restore its factory wireless ID; mirrored controllers stop working).
 
-Double-tap, Hold, and touch settings are in [Settings ›
-Gestures](#_settings_gestures). Footswitch debounce and calibration are
-in **General › Pedals**. MIDI timing and options (**Message Delay**, **PC Offset**, **Redundant PC**, **Exp / LFO Rate**, **Exp on Switch**, **Same-Port Thru**) are in [Settings ›
+Touch tap modes and MIDI step defaults are in [Settings ›
+Editor](#_settings_gestures); Double-tap and Hold timing are in [Settings › Play › Timing](#_settings_song_mode). Footswitch debounce and calibration are
+in **System › Pedals**. MIDI timing and options (**Message Delay**, **PC Offset**, **Redundant PC**, **Auto-Sync PC**, **Exp / LFO Rate**, **Exp on Switch**, **Same-Port Thru**) are in [Settings ›
 MIDI › MIDI Options](#_midi_options). Backups and Wi-Fi **Import
-Export** are in [Utilities › Backup & Import Export](#_utilities_backup).
+Export** are in [Tools › Backup & Import Export](#_utilities_backup).
 
 #### Data
 
@@ -2087,6 +2104,7 @@ so you can match pedals that number patches starting at 1.
 Program Change, or **Ignore** to skip re-sending the exact same Program
 Change back-to-back on the same MIDI channel (handy for amps or
 multi-effects that cut audio briefly when reloading the current patch).
+- **Auto-Sync PC:** When **On** (default), sending any regular **PC** on a channel automatically updates that channel's **Counter PC** to match, so your next **Counter PC + / −** steps cleanly from the current patch instead of jumping back to an older counter value. Turn **Off** to keep **Counter PC** completely independent of regular **PC** messages.
 - **Exp / LFO Rate:** Minimum interval between continuous MIDI updates
 from Expression pedals and LFOs (**8 ms (Fast)**, **15 ms**, **25 ms**,
 or **50 ms (Slow)**; default **8 ms (Fast)**). Raising the interval
@@ -2192,12 +2210,13 @@ Choose which **MIDI channels (1–16)** each port may send (**Out**) and forward
 > on TRS 2, so each Program Change reaches only the device it's meant
 > for.
 
-### Gestures
+### Editor
 
-Fine-tune how touchscreen taps, double-taps, and button holds feel across
-your rig. Three tabs sit along the left side:
+Customize how touchscreen taps behave and what default values new MIDI
+steps start with. Two tabs sit along the left side (**Touch Gestures**
+and **MIDI Steps**):
 
-#### Touch
+#### Touch Gestures
 
 Choose what a single tap on the touchscreen does on library and control
 grids:
@@ -2222,93 +2241,77 @@ open the editor.
     the Song or Setlist as the one that is playing while you stay on the
     list; a double tap opens **Playing Song** or **Playing Setlist**.
 
-#### Double
+#### MIDI Steps
 
-- **Double Tap Timing:** The maximum gap between two presses that still
-counts as a **Double Tap** (**150–500 ms**, default **300 ms**).
-- **Delayed 1st Tap:**
-    - **On (Double skips 1st Tap)** *(default)* — waits for the
-    double-tap window before firing **1st Tap**, so a **Double Tap**
-    runs cleanly without firing **1st Tap** first.
-    - **Off (Double fires 1st Tap too)** — fires **1st Tap** immediately
-    on the first release for zero latency; a second press still fires
-    **Double Tap**.
-- **Auto-Hide Double Tile** *(located in **Settings › Look › Tiles**)*:
-After a **Double Tap**, controls whether the on-screen tile briefly
-flashes the Double Tap label and then snaps back to the tap you were on
-(**1st**, **2nd**, or **3rd**) — visual only, without resetting your
-multi-tap position:
-    - **Auto (Hide Non-Preset)** *(default)* — snaps back for any
-    non-preset action (Bank +, Tap Tempo, Clock, Direct MIDI, Relay,
-    LFO, etc.), while staying on the Double Tap label when it recalled
-    a Preset.
-    - **Always** — always snaps back to the previous tap, even for
-    Presets and Per-Preset Tap Markers.
-    - **Off** — stays on the **Double Tap** label until you press the
-    button again.
+Speed up programming in **Preset Editor** with editor-wide defaults:
 
-#### Hold
+- **Send on Slider Move:** **On** or **Off** — when **On**, dragging a
+CC, CV, or Pitch Bend value slider sends live MIDI updates immediately
+so you can hear parameter changes in real time while editing.
+- **Default MIDI Channel:** **Last Used** or a fixed channel (**Ch 1**–**Ch 16**) pre-selected whenever you add a new MIDI step.
+- **Default CC Value:** Initial value (**0**, **64**, or **127**) for newly created **CC** steps.
+- **Default New Step Type:** Choose what tapping **+** in **Preset Editor** does — **Ask** (open **Select a Type** every time), **CC**, **PC**, **Note**, or **Last Used**.
 
-- **Hold Timing:** How long a button must be held to fire its **Hold**
-action (**300–2000 ms**, default **500 ms**).
-- **Hold Repeat Timing:** While a button stays held, how often its
-action repeats (**300–2000 ms**, default **1000 ms**, or **Off** for
-no repeat).
-- **Auto-Hide Hold Tile** *(located in **Settings › Look › Tiles**)*:
-Same three choices as **Auto-Hide Double Tile** (**Auto (Hide
-Non-Preset)**, **Always**, **Off**) for what the tile displays after a
-**Hold** action fires.
+### Play
 
-### Song Mode
+Live performance behavior across **Bank Mode** and **Song Mode**. Four
+tabs sit along the left side (**Stage**, **Banks**, **Songs**, and
+**Timing**):
 
-These settings only apply in **Song Mode**, not **Bank Mode**.
+#### Stage
 
-#### At Song Ends
+- **Playing Mode:** Switch between **Bank Mode** and **Song Mode** (same as tapping **BANK MODE** / **SONG MODE** in the title bar).
+- **Touch Lock:** **Off** or **On** — when **On**, after **5 seconds** of no touch, the screen locks so a stray touch cannot change anything (footswitches, XY/EC, and MIDI In keep working). When locked, the top-left **Back (`<`)** chevron turns **yellow** — **double-tap** it to unlock.
+- **Save Lock:** **Off** or **On** — when **On**, flash storage is held read-only to prevent accidental edits or overwrites during a gig, and a **yellow** **Save Lock** indicator appears in the title bar.
 
-What happens when you scroll past the end (or beginning) of the current Song:
+#### Banks
 
-- **Off**: Nothing.
-- **Wrap Back**: Jump to the first (or last) Song Preset.
-- **Next Song**: Jump to the next (or previous) Song.
+- **Reset States on Bank Change:** Resets **Toggle** and **Rotation** states across the Bank you're entering (**Off**, **To On**, **To Off**, **To On+Send**, or **To Off+Send**; **Momentary** Presets are left alone). See [Summary of All Reset Layers](#_reset_layers).
+- **Default on Bank Enter:** Automatic Preset recall whenever you switch Banks — **Off**, **1st Preset** (1st Preset in Bank), **Last Used** (Last Used Preset in Bank), or **Same Slot** (Same Slot Number as the previous Bank). Any individual Bank can override this in **Preset Library → Options → On Enter** (set to **Off**, a **Bank Preset**, or a **Global Preset**).
 
-#### At Setlist Ends
+#### Songs
 
-What happens when you scroll past the end (or beginning) of the current Setlist:
+- **Reset States on Song Change:** What happens to Preset **Toggle** and **Rotation** states in a Song when you load that Song (**Momentary** Presets are left alone):
+    - **Off:** States stay as they are.
+    - **To On:** All Toggle Presets reset to **On** and Rotation Presets reset to **R1**, silently (next press fires that starting state).
+    - **To Off:** All Toggle Presets reset to **Off** and Rotation Presets reset to **R1**, silently.
+    - **To On+Send:** Resets and sends each Preset's **On** (or **R1**) messages right away.
+    - **To Off+Send:** Resets and sends each Preset's **Off** (or **R1**) messages right away.
+- **Default on Song Enter:** Automatic Preset recall when loading a Song — **Off** or **1st Preset** (1st Preset in Song). Any individual Song can override this in **Playing Song → Song Options → On Enter** (set to **Off**, a **Song Preset**, or a **Global Preset**).
+- **At Song Ends:** What happens when you scroll past the end (or beginning) of the current Song — **Off**, **Wrap Back**, or **Next Song**.
+- **At Setlist Ends:** What happens when you scroll past the end (or beginning) of the current Setlist — **Off**, **Wrap Back**, or **Next Setlist**.
+- **Slot Arrange:** How **Playing Song** and **Playing Setlist** handle empty slots when you add, insert, or remove entries — **Auto Rearrange (No Empty Slots)** *(default on new units)* or **Free (Keep Empty Slots)**.
 
-- **Off**: Nothing.
-- **Wrap Back**: Jump to the first (or last) Song.
-- **Next Setlist**: Jump to the next (or previous) Setlist.
+Each Song's own **On Enter**, **On Exit**, **Song BPM**, and **Playing Song** **Layout** (**Grid**, **List**, or **Stage List**) are set on [Songs › Playing Song](#_rzew6a8z6yak) → **Song Options**.
 
-#### Reset States on Song Change
+#### Timing
 
-What happens to Preset **Toggle** and **Rotation** states in a Song
-when you load that Song (**Momentary** Presets are left alone):
+- **Double Tap Timing:** The maximum gap between two presses that still counts as a **Double Tap** (**150–500 ms**, default **300 ms**).
+- **Wait for Double Tap:**
+    - **On** *(default)* — waits for the double-tap window before firing **1st Tap**, so a **Double Tap** runs cleanly without firing **1st Tap** first.
+    - **Off** — fires **1st Tap** immediately on the first release for zero latency; a second press still fires **Double Tap** (buttons that have *only* a **Double Tap** action and no 1st Tap still fire immediately without waiting).
+- **Hold Timing:** How long a button must be held to fire its **Hold** action (**300–2000 ms**, default **500 ms**).
+- **Hold Repeat Timing:** While a button stays held, how often its action repeats (**300–2000 ms**, default **1000 ms**, or **Off** for no repeat).
 
-- **Off:** States stay as they are.
-- **To On:** All Toggle Presets reset to **On** and Rotation Presets
-reset to **R1**, silently (next press fires that starting state).
-- **To Off:** All Toggle Presets reset to **Off** and Rotation Presets
-reset to **R1**, silently.
-- **To On+Send:** Resets and sends each Preset's **On** (or **R1**)
-messages right away.
-- **To Off+Send:** Resets and sends each Preset's **Off** (or **R1**)
-messages right away.
+### Look
 
-In **Bank Mode**, the matching bank-level option — **Reset States on
-Bank Change** — lives in **Settings › Play › Banks** with the same five
-choices. See [Summary of All Reset Layers](#_reset_layers) for the full
-overview.
+Control visual styling, tile badges, and the 16-color palette across three tabs (**Themes**, **Tiles**, and **Colors**):
 
-#### Slot Arrangement
+#### Themes
 
-How **Playing Song** and **Playing Setlist** handle empty slots when you add, insert, or remove entries:
+- **Theme:** Switch between **Default** (full color palette across tiles and MIDI channels) and **Monochrome** (high-contrast monochrome styling across all screens and tiles).
+- *(Custom Themes & Images: Coming Soon.)*
 
-- **Auto Rearrange (No Empty Slots):** Automatically closes gaps so entries stay packed from slot **1** *(default on new units)*.
-- **Free (Keep Empty Slots):** Keeps empty **+** slots at fixed positions *(preserved when updating from earlier firmware)*.
+#### Tiles
 
-Each Song's own **Song BPM** and **Startup Preset**, plus the **Playing Song** **Layout** (**Grid**, **List**, or **Stage List**), are set on [Songs › Playing Song](#_rzew6a8z6yak) → **Song Options**.
+- **Dynamic Tiles (A/B & Rotation):** **On** *(default)* or **Off** — when **On**, tiles dynamically reflect each Preset's live state (showing **A/B** Toggle LED state, inherited active color/text, and **Rotation** step badges `R1`–`R16` across Control screens, Preset Library, and Playing Song).
+- **Auto-Hide Double Tile:** After a **Double Tap**, controls whether the on-screen tile briefly flashes the Double Tap label and then snaps back to the tap you were on (**1st**, **2nd**, or **3rd**) — visual only, without resetting your multi-tap position:
+    - **Auto (Hide Non-Preset)** *(default)* — snaps back for any non-preset action (Bank +, Tap Tempo, Clock, Direct MIDI, Relay, LFO, etc.), while staying on the Double Tap label when it recalled a Preset.
+    - **Always** — always snaps back to the previous tap, even for Presets and Per-Preset Tap Markers.
+    - **Off** — stays on the **Double Tap** label until you press the button again.
+- **Auto-Hide Hold Tile:** Same three choices (**Auto (Hide Non-Preset)**, **Always**, **Off**) for what the tile displays after a **Hold** action fires.
 
-### Colors
+#### Colors
 
 Customize Graviton's **16-color palette** (**Color 1**–**Color 16**) using **RGB** (**0–255**), **HSL** (**H 0–359**, **S/L 0–100**), or **Hex (`#RRGGBB`)** entry, or tap **Reset** to restore a slot's factory default. Changes preview live, update every Preset/Channel/tile using that slot, and save when you exit (or immediately in **Remote Control**).
 
@@ -2356,7 +2359,7 @@ independently so you only reset what your rig needs.
 
 | Layer | What it resets | When it triggers | Where to find it |
 | --- | --- | --- | --- |
-| **Preset Self Reset** | That single Preset's **Toggle** (`On` / `Off`) or **Rotation** (`R1`) state | When you select a *different* non-Stomp Preset | **Preset Editor → Toggle Mode → Self Reset / Self Reset+Send** (or **Utilities → Bulk Edit → Edit Presets → Toggle**) |
+| **Preset Self Reset** | That single Preset's **Toggle** (`On` / `Off`) or **Rotation** (`R1`) state | When you select a *different* non-Stomp Preset | **Preset Editor → Toggle Mode → Self Reset / Self Reset+Send** (or **Tools → Bulk Edit → Edit Presets → Toggle**) |
 | **Reset States on Bank Change** | All **Toggle** and **Rotation** Presets in the Bank you're entering *(Momentary Presets untouched)* | On any live Bank change (**Bank +/−**, **Bank Jump**, **Bank Toggle**, **Preset +/−** crossing a bank, Bank Picker, or **Remote Control**) for controllers with **Global Bank = On** | **Settings → Play → Banks → Reset States on Bank Change** |
 | **Reset States on Song Change** | All **Toggle** and **Rotation** Presets in the Song you're entering *(Momentary Presets untouched)* | Whenever you switch to another Song in **Song Mode** | **Settings → Play → Songs → Reset States on Song Change** |
 | **Reset to 1st Tap** *(per controller)* | A button's **2nd / 3rd Tap** position (and its Preset's Per-Preset Tap Markers) back to **1st Tap** | When you press a *different* button (or turn an **EC** knob) | Any Control view (**Footswitch**, **XY**, **EC**) → bottom bar **Options** → **Reset to 1st Tap** *(not shown on MIDI In)* |
@@ -2423,14 +2426,14 @@ backup **before** turning Bluetooth or USB Host back on, in case
 they're what's causing the crash.
 - **More Options**:
     - **Import Export**: Send a backup off the unit over Wi-Fi (same as
-    **Utilities › Backup › IMPORT / EXPORT**).
+    **Tools › Backup › IMPORT / EXPORT**).
     - **Update / Rollback**: Open Wi-Fi firmware update right from
     recovery to install a fix or roll back to a previous release.
     - **Reset Settings**: Restores default settings only. Presets,
-    Songs, Setlists, Actions, and Backups are kept (same as **General
+    Songs, Setlists, Actions, and Backups are kept (same as **System
     › Data › Settings**).
     - **Reset All**: Full user-data wipe. **Backup** slots are kept
-    (same as **General › Data › All**).
+    (same as **System › Data › All**).
 
 Use **Continue** first and export a backup while you still can. Only
 use **Reset Settings** or **Reset All** if a normal boot keeps
@@ -2440,18 +2443,18 @@ failing and Safe Mode doesn't fix it.
 
 | Symptom | What to check |
 | --- | --- |
-| **TRS MIDI device doesn't respond** | Set **Settings › General › TRS** → jack **Mode** to **MIDI Out** and match **Type** (**Type A**, **Type B**, **Tip Active**, or **Ring Active**). Also verify **Out** and channels in **Settings › MIDI › Port Routing / Channel Filter**. |
+| **TRS MIDI device doesn't respond** | Set **Settings › System › TRS** → jack **Mode** to **MIDI Out** and match **Type** (**Type A**, **Type B**, **Tip Active**, or **Ring Active**). Also verify **Out** and channels in **Settings › MIDI › Port Routing / Channel Filter**. |
 | **USB MIDI doesn't work** | Connect **either** **USB** (Type-C, **USB → Mode → Device**) **or** **USB Host** (Type-A, **USB → Mode → Host** with 9VDC power) — never both at once. |
 | **USB flash drive shows "Format FAT32"** | Reformat the USB drive as **FAT32** (exFAT and NTFS are not supported). Place `.bak` backup files in `/Graviton/` or the drive root; firmware updates are Wi-Fi OTA only. |
 | **Bluetooth keyboard doesn't type after switching mode** | Forget Graviton in your computer or tablet's Bluetooth settings, then pair again after switching to **Bluetooth → Mode → Peripheral + Keyboard**. |
 | **XY / EC / FxW stop working during Remote Control** | Wireless controllers only work in **Direct Wi-Fi** mode (not **Router Wi-Fi**). Switch to **Direct Wi-Fi** or tap **Exit Remote**. |
-| **Tapping a Preset tile opens the editor instead of playing** | By default (**Settings › Gestures › Touch**), single touch opens **Preset Editor** (**Edit**). Set a row to **Send** (or **Select** for Songs/Setlists) to trigger on single touch, or use **Live** view / a footswitch. |
+| **Tapping a Preset tile opens the editor instead of playing** | By default (**Settings › Editor › Touch Gestures**), single touch opens **Preset Editor** (**Edit**). Set a row to **Send** (or **Select** for Songs/Setlists) to trigger on single touch, or use **Live** view / a footswitch. |
 | **Patch numbers are off by 1** | Change **PC Offset** between **`0 - 127`** and **`1 - 128`** in **Settings › MIDI › MIDI Options**. (For Relative MIDI In triggers, adjust **Offset**.) |
-| **MIDI In, Tracking, or Modeler Link not receiving** | Enable **In** for that port (**DIN**, **USB**, or **BLE**) in **Settings › MIDI › Port Routing**; on **M2**, use either 5-pin **or** 3.5mm MIDI In (not both). Check incoming messages in **Utilities › MIDI Monitor**. |
+| **MIDI In, Tracking, or Modeler Link not receiving** | Enable **In** for that port (**DIN**, **USB**, or **BLE**) in **Settings › MIDI › Port Routing**; on **M2**, use either 5-pin **or** 3.5mm MIDI In (not both). Check incoming messages in **Tools › MIDI Monitor**. |
 | **MIDI messages loop or repeat endlessly** | Disable **Through** on any port that loops back to Graviton's MIDI In (**Settings › MIDI › Port Routing**), or block specific types in **Thru Filter**. |
-| **Expression pedal jitters, jumps, or reads backwards** | Calibrate it in **Settings › General › Pedals**; adjust **Noise Filter**, **Toe / Heel**, and **Response Curve**. Set **Exp on Switch** (**MIDI Options**) to **On Move** if switching Presets shouldn't send immediately. |
+| **Expression pedal jitters, jumps, or reads backwards** | Calibrate it in **Settings › System › Pedals**; adjust **Noise Filter**, **Toe / Heel**, and **Response Curve**. Set **Exp on Switch** (**MIDI Options**) to **On Move** if switching Presets shouldn't send immediately. |
 | **Windows shows BLE MIDI as "Disconnected"** | Normal for Windows BLE MIDI — open a UWP MIDI app (e.g. **MIDIberry BLE**) to activate the link. |
-| **Wireless dropouts on XY / EC / FxW** | Change channel in **Settings › General › Pairing › Channel › Change**, then re-pair all wireless controllers. |
+| **Wireless dropouts on XY / EC / FxW** | Change channel in **Settings › System › Pairing › Channel › Change**, then re-pair all wireless controllers. |
 
 # Chapter D: Glossary
 
@@ -2490,10 +2493,10 @@ Library.
 **Playing Mode**). Button Actions are stored separately for each
 mode.
 - **LFO**: One of ten global engines that sweep MIDI on their
-own. See [Utilities › LFO](#_utilities_lfo).
+own. See [Tools › LFO](#_utilities_lfo).
 - **Thru Filter**: Page 3 of **Settings › MIDI**. Blocks Clock,
 Start/Stop, SysEx, or Notes/CC/PC from passing **Through**, per port.
-- **Remote Control**: Built-in wireless browser interface (**Utilities ›
+- **Remote Control**: Built-in wireless browser interface (**Tools ›
 Remote Control**) that mirrors the Graviton UI 1:1 for live playing and
 editing over Router Wi-Fi or Direct Wi-Fi (**XY / EC / FxW** wireless
 controllers work in Direct Wi-Fi mode).
@@ -2509,13 +2512,13 @@ Available message types under **Preset Editor → Select a Type** (**Page 1** an
 
 | Page  | Tab         | Choices on that tab                                                                                     |
 | ----- | ----------- | ------------------------------------------------------------------------------------------------------- |
-| **1** | **Catalog** | **Browse >**, **Search >** (185 brands, 855 models, 30,000+ ready-made commands)                        |
+| **1** | **Catalog** | **Browse >**, **Search >** (230 brands, 1,054 models, 30,000+ ready-made commands)                      |
 | **1** | **MIDI**    | **CC**, **PC**, **CC >** (Counter CC), **PC >** (Counter PC), **Note >** (category), **SysEx**          |
 | **1** | **EXP**     | **Expression >** (category), **Toe/Heel >** (category), **Assign Expression**                           |
 | **1** | **Mod**     | **LFO**, **Encoder**                                                                                    |
 | **1** | **Clock**   | **MIDI Clock**, **Tap Tempo**, **BPM +/-**, **Clock Scale**, **Analog Clock**, **More >**               |
 | **2** | **Outputs** | **Switch**, **Control Voltage**, **Keystroke**                                                          |
-| **2** | **Flow**    | **Preset Chain**, **A/B**, **Pause**, **View Jump**                                                     |
+| **2** | **Flow**    | **Preset Control**, **A/B**, **Pause**, **View Jump**, **Logic >**, **Set Flag**                        |
 | **2** | **Tap**     | **2nd Tap**, **3rd Tap**, **Hold**, **Double Tap**, **Release**                                         |
 | **2** | **Bank**    | **Bank −**, **Bank +**, **Preset −**, **Preset +**, **Bank Jump**                                       |
 | **2** | **Song**    | **Song Preset >**, **Setlist Library >**, **Song Library >**, **Song Jump**                             |
@@ -2524,8 +2527,9 @@ Available message types under **Preset Editor → Select a Type** (**Page 1** an
 
 #### Catalog (tab)
 
-- **Browse >**: Pick a brand (with **A–Z** quick jump), model, and ready-made command from the built-in **Catalog** (185 brands, 855 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, IK Multimedia TONEX / TONEX ONE, Line 6, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, and switchers).
+- **Browse >**: Pick a brand (with **A–Z** quick jump), model, and ready-made command from the built-in **Catalog** (230 brands, 1,054 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, IK Multimedia TONEX / TONEX ONE, Line 6, Valeton, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, switchers, guitar software plugins such as Helix Native / AmpliTube 5 / TH-U / GENOME / Axiom / S-Gear, DAW / Mackie Control & MainStage, and DMX lighting controllers).
 - **Search >**: Type part of a brand or model name to jump straight to its commands.
+- **USE EXP / FIXED VALUE:** For sweepable Catalog CC commands, tap **USE EXP** inside the **Value** keypad to bind the command to an Expression pedal while preserving its Brand, Model, and Command name (tap **FIXED VALUE** in the range popup to switch back).
 
 #### MIDI (tab)
 
@@ -2584,7 +2588,7 @@ Each **Counter CC** / **Counter PC** message does one of three things:
 - **Expression Pitch Bend**: Pitch bend follows pedal position (**Min**–**Max**).
 - **Expression LFO**: Heel-to-toe sweeps one LFO parameter
 (**Rate Hz**, **Rate Div**, **Depth**, **Offset**, **PW**, or
-**Skew**) without saving over the engine. See [Utilities ›
+**Skew**) without saving over the engine. See [Tools ›
 LFO](#_utilities_lfo).
 
 ##### Toe/Heel (Toe / Heel Type)
@@ -2602,7 +2606,7 @@ expression jack.
 #### Mod (tab)
 
 - **LFO**: Start, stop, or edit a global LFO engine from this
-Preset. Same operations as a button **LFO** action. See [Utilities ›
+Preset. Same operations as a button **LFO** action. See [Tools ›
 LFO](#_utilities_lfo).
 - **Encoder**: Used internally for **EC** encoder input (see **Encoder**).
 
@@ -2617,7 +2621,7 @@ overrides **global BPM** when this Preset runs.
 Toggle**, **Double Toggle**, **Half (/2)**, **Normal (x1)**, or **Double
 (x2)**. Works in Master, Slave, Sync, or Auto; clamped to 40–300 BPM. See
 [Clock Scale](#_clock_scale).
-- **Analog Clock**: Tap-tempo pulses at a BPM (**General › TRS** → **Switch
+- **Analog Clock**: Tap-tempo pulses at a BPM (**System › TRS** → **Switch
 Out**; **Analog Tap Clock Cycle** in **Clock Options → General**).
 - **More >** (**More Clock**):
     - **Start Stop Continue**: MIDI transport Start / Stop / Continue (not
@@ -2631,15 +2635,15 @@ Out**; **Analog Tap Clock Cycle** in **Clock Options → General**).
 
 - **Switch**: Set relay / TRS switch state (**M2** or **RV Adapter**).
 - **Control Voltage**: Output a CV level (**M2** CV or **RV Adapter**).
-- **Keystroke**: Send a USB or Bluetooth keyboard key press (**Settings › General › USB › Mode → Device + Keystroke**, or **Settings › General › Bluetooth › Mode → Peripheral + Keyboard**). Combine optional modifiers (**Control**, **Shift**, **Option / Alt**, **Command / Windows**) with any character or **Special Keys** (**Return**, **Delete**, **Tab**, **Space**, **Arrow keys**, **Page Up**, **Page Down**, **Home**, **End**, **Esc**, **Insert**, **Caps Lock**, and **F1–F12**) — works from Presets, Direct Messages, and the EC Knob.
+- **Keystroke**: Send a USB or Bluetooth keyboard key press (**Settings › System › USB › Mode → Device + Keystroke**, or **Settings › System › Bluetooth › Mode → Peripheral + Keyboard**). Combine optional modifiers (**Control**, **Shift**, **Option / Alt**, **Command / Windows**) with any character or **Special Keys** (**Return**, **Delete**, **Tab**, **Space**, **Arrow keys**, **Page Up**, **Page Down**, **Home**, **End**, **Esc**, **Insert**, **Caps Lock**, and **F1–F12**) — works from Presets, Direct Messages, and the EC Knob.
 
 #### Flow (tab)
 
-- **Preset Chain**: Run another library Preset when this message plays.
+- **Preset Control**: Run or change the state of another library Preset when this message plays.
 
 | Mode                                   | Behavior                                                  |
 | -------------------------------------- | --------------------------------------------------------- |
-| **Trigger Preset**                     | Run the chained Preset (with Toggle on, also flips state and sends) |
+| **Trigger Preset**                     | Run the target Preset (with Toggle on, also flips state and sends) |
 | **Send On State** / **Send Off State** | Send that state’s messages                                |
 | **Send Current State**                 | Send the target’s current On/Off state                    |
 | **Toggle On/Off**                      | Flip On/Off **without** sending                           |
@@ -2649,6 +2653,14 @@ Out**; **Analog Tap Clock Cycle** in **Clock Options → General**).
 / **Momentary**).
 - **Pause**: Wait **0–382 ms** before the next line (default **30**).
 - **View Jump**: Switch to a chosen screen when the Preset runs.
+- **Logic >**: Add inline conditional branching inside a Preset's 16 steps (combine consecutive conditions with **IF**, **AND**, or **OR**):
+    - **IF Preset**: Test any library Preset's state (**On**, **Off**, **Playing**, **Not Play**, **Rot == R1–R16**, or **Rot != R1–R16**).
+    - **IF PC**: Compare a MIDI channel's current Program Change (`==`, `!=`, `<`, `<=`, `>`, `>=`).
+    - **IF CC**: Compare a MIDI channel's tracked CC value (`==`, `!=`, `<`, `<=`, `>`, `>=`).
+    - **IF Flag**: Test whether one of the **16 global flags** (**Flag 1**–**Flag 16**) is **On** or **Off**.
+    - **IF System**: Test live unit state (**Bank ==**, **Bank !=**, **Clk Run**, **Clk Stop**, **LFO Run**, or **LFO Stop**).
+    - **Else / End If**: Flow-control step — **Else** (run when the preceding `IF` was false), **End If** (close the conditional block), or **Stop** (end Preset execution immediately).
+- **Set Flag**: Set any of the **16 global boolean flags** (**Flag 1**–**Flag 16**) to **On**, **Off**, **Flip** (toggle), or **Clear All**. Flags are shared across all Presets for building custom scenes, conditional boosts, or multi-switch state machines.
 
 #### Tap (tab)
 
@@ -2808,7 +2820,7 @@ pedalboards and recording studios.
 
 - Large **3.5-inch touchscreen LCD** for intuitive control
 - **No PC editor required** — plus built-in wireless **Remote Control** for any phone, tablet, or computer browser
-- Built-in **Catalog** (**185 brands**, **855 models**, **30,000+ commands** — including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more) with **A–Z** browsing and instant **Search**
+- Built-in **Catalog** (**230 brands**, **1,054 models**, **30,000+ commands** — including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, Guitar Software Plugins, DAW / Mackie Control, and DMX Lighting) with **A–Z** browsing, instant **Search**, and **USE EXP / FIXED VALUE** expression conversion
 - Built-in SysEx library / editor on the touchscreen
 
 ### Wireless Remote Control
@@ -2857,11 +2869,12 @@ footswitch inputs
     - Expression CC/PC, Clock BPM
     - Expression LFO (pedal sweeps an LFO parameter)
     - Ten global LFO engines (CC, CC14, NRPN, PC), plus LFO steps on buttons, Presets, and encoders
-    - Dedicated **Modeler** control screens for **30 brands and 106 models**: bidirectional SysEx links for **Kemper** (Profiler / Player), **Fractal Audio** (9 models: Axe-Fx III / FM3 / FM9 / VP4 / AM4 / Axe-Fx II / AX8 / Std / Ultra), **BOSS / Roland** (22 models), **Zoom** (19 models), and **Eventide** (H9 / H9 Max / Factor series); bidirectional native links for **Neural DSP** (**Nano Cortex** wireless BLE Link & **Quad Cortex / QC Mini** direct USB Link) and **IK Multimedia** (**TONEX ONE / TONEX ONE+** direct USB Link); plus MIDI TX/RX control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Valeton**, **Mooer**, **Darkglass**, **NUX**, **TC Electronic**, **Two Notes**, **Strymon**, **Meris**, **Source Audio**, **Walrus Audio**, **Chase Bliss**, **Hologram**, **Empress**, **GFI System**, **Red Panda**, **DigiTech**, **Singular Sound**, **Hughes & Kettner**, and **Revv**
-    - One-stomp **MIDI Tuner** action (**Action → More → MIDI Tuner**) for linked **Kemper**, **Fractal Audio**, **Zoom** (live-tuner models), and **TONEX ONE+** rigs, plus custom SysEx tuner input
+    - Inline **Logic** steps (**IF Preset**, **IF PC**, **IF CC**, **IF Flag**, **IF System**, **Else / End If / Stop**) with **IF / AND / OR** chaining and **16 global boolean flags** (**Set Flag**)
+    - Dedicated **Modeler** control screens for **30 brands and 107 models**: bidirectional SysEx links for **Kemper** (Profiler / Player), **Fractal Audio** (9 models: Axe-Fx III / FM3 / FM9 / VP4 / AM4 / Axe-Fx II / AX8 / Std / Ultra), **BOSS / Roland** (22 models), **Zoom** (19 models), and **Eventide** (H9 / H9 Max / Factor series); bidirectional native/SysEx links for **Neural DSP** (**Nano Cortex** wireless BLE Link & **Quad Cortex / QC Mini** direct USB Link), **IK Multimedia** (**TONEX ONE / TONEX ONE+** direct USB Link), and **Valeton GP-5** (USB & BLE SysEx Link); plus MIDI TX/RX control screens for **Line 6**, **IK Multimedia TONEX**, **Fender Tone Master Pro**, **Hotone**, **HeadRush**, **Valeton GP-200**, **Mooer**, **Darkglass**, **NUX**, **TC Electronic**, **Two Notes**, **Strymon**, **Meris**, **Source Audio**, **Walrus Audio**, **Chase Bliss**, **Hologram**, **Empress**, **GFI System**, **Red Panda**, **DigiTech**, **Singular Sound**, **Hughes & Kettner**, and **Revv**
+    - One-stomp **MIDI Tuner** action (**Action → More → MIDI Tuner**) with live on-screen tuners across **7 linked rig platforms** (**Kemper**, **Fractal Audio**, **Zoom** live-tuner models, **BOSS GX-100 / GX-10**, **TONEX ONE+**, **Quad Cortex / QC Mini**, and **Nano Cortex BLE**), plus custom SysEx / Ableton Max for Live tuner input
     - Clock screen with CC Clock, and Master / Slave / Sync / Auto (external-priority Sync with automatic internal Song/Manual BPM fallback)
-    - MIDI **Thru Filter** (block Clock, Start/Stop, SysEx, or Notes/CC/PC per port)
-    - Customizable 16-color palette (RGB/HSL sliders and Hex entry)
+    - MIDI **Thru Filter** (block Clock, Start/Stop, SysEx, or Notes/CC/PC per port) and **Auto-Sync PC** counter tracking
+    - **Dynamic Tiles (A/B & Rotation)** (`R1`–`R16` step badges), **Monochrome** theme, customizable 16-color palette (RGB/HSL/Hex), and **Bank & Song On Enter / On Exit** presets
     - Expression-triggered Presets (Toe/Heel Down)
     - Preset-triggered Expressions
     - And many more
