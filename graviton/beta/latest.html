@@ -1265,7 +1265,7 @@ Mode</em><em> and </em><em>Song Mode</em><em>, so each mode can be set up its ow
 <p><img class="ui-shot" alt="" src="assets/ui_popup-select-type-main.png"></p>
 <ul>
 <li><strong>Built-in Catalog (Catalog tab):</strong> Pick your gear directly by <strong>Brand</strong>, <strong>Model</strong>, and <strong>Command</strong> without looking up MIDI CC/PC charts — over <strong>30,000 commands</strong> across <strong>230 brands</strong> and <strong>1,054 models</strong> (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, Guitar Software Plugins, DAW / Mackie Control, and DMX Lighting). Use <strong>Browse &gt;</strong> with the <strong>A–Z</strong> jump bar, or <strong>Search &gt;</strong> to find a brand or model by name.</li>
-<li><strong>Catalog CC with Expression (<code>USE EXP</code> / <code>FIXED VALUE</code>):</strong> When editing a sweepable Catalog CC step's <strong>Value</strong>, tap <strong>USE EXP</strong> in the top-right corner of the keypad to turn that step into an Expression-controlled CC while preserving its <strong>Brand</strong>, <strong>Model</strong>, and <strong>Command</strong> name. Tap <strong>FIXED VALUE</strong> in the range popup anytime to convert it back to a fixed CC value.</li>
+<li><strong>Catalog CC with Expression (<code>USE EXP</code> / <code>FIXED VALUE</code>):</strong> When editing a sweepable Catalog CC step's <strong>Value</strong>, tap <strong>USE EXP</strong> in the top-right corner of the keypad to turn that step into an Expression-controlled CC while preserving its <strong>Brand</strong>, <strong>Model</strong>, and <strong>Command</strong> name (set <strong>Min</strong> higher than <strong>Max</strong>, e.g. <code>127 → 0</code>, for a reversed sweep). Tap <strong>FIXED VALUE</strong> in the range popup anytime to convert it back to a fixed CC value.</li>
 </ul>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-select-type-gear.png"></p>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-select-brand.png"></p>
@@ -1445,6 +1445,7 @@ across Presets, Songs, Setlists, SysEx, Expression, Tracking, and LFO
 libraries.</p>
 </blockquote>
 <h3 id="_bank_options">Bank Options</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_popup-bank-options.png"></p>
 <p>Every Bank (<strong>Bank 1</strong>–<strong>Bank 120</strong>) can have its own <strong>On Enter</strong> and <strong>On Exit</strong> Preset, configured from <strong>Home › Preset Library → Options</strong> (in the bottom bar):</p>
 <ul>
 <li><strong>On Enter</strong> — a Preset sent automatically whenever you switch <em>into</em> this Bank:<ul>
@@ -2460,11 +2461,12 @@ Kemper or </em><em>(Offline)</em><em> if no response is heard. Changing </em><em
 </ol>
 <ul>
 <li><strong>Presets &amp; Live FX Grid:</strong> Tap the top-bar preset name to jump directly to any of the <strong>20 presets</strong> (<code>1–20</code>), or step with <strong><code>&lt;</code> / <code>&gt;</code></strong>. The 4×2 grid syncs live with <strong>Preset Active</strong>, <strong>Noise Gate</strong>, <strong>Comp</strong>, <strong>Mod</strong>, <strong>Delay</strong>, <strong>Reverb</strong>, <strong>Amp</strong>, and <strong>Cab Sim</strong>, and automatically updates if you press the pedal's footswitch.</li>
-<li><strong>Tuner &amp; Tap:</strong> On <strong>TONEX ONE+</strong>, <strong>Tuner</strong> opens Graviton's live on-screen pitch/cents tuner (<code>&lt;</code> = flat, <code>&gt;</code> = sharp; closing exits tuner mode on the pedal). On <strong>Original TONEX ONE</strong>, <strong>Tap</strong> updates tempo over USB and Graviton's <strong>Master Clock</strong> automatically pushes BPM updates over USB whenever MIDI Clock Out to USB is enabled.</li>
+<li><strong>Tuner, BPM &amp; Tap:</strong> On <strong>TONEX ONE+</strong>, <strong>Tuner</strong> opens Graviton's live on-screen pitch/cents tuner (<code>&lt;</code> = flat, <code>&gt;</code> = sharp; closing exits tuner mode on the pedal, and exiting tuner on the pedal closes Graviton's popup automatically). Live <strong>BPM &amp; tempo beat blink</strong> display on screen, <strong>Tap</strong> updates tempo over USB, and Graviton's <strong>Master Clock</strong> automatically pushes BPM updates over USB whenever MIDI Clock Out to USB is enabled. <em>(Expanded </em><em>TONEX</em><em>, </em><em>TONEX ONE+</em><em>, and </em><em>TONEX Board</em><em> profiles are also available in the Preset &amp; Expression </em><em>Catalog</em><em>.)</em></li>
 <li><strong>Transparent MIDI Bridge (Original TONEX ONE):</strong> Even though the Original TONEX ONE has no MIDI jack or USB-MIDI port, any Graviton Bank/Song Preset, Action, or <strong>MIDI Through → USB</strong> message sent on TONEX ONE's <strong>MIDI Channel</strong> (<code>PC 0–19</code>, <code>CC 12 / 14 / 18 / 32 / 2 / 75 / 105 / 117 / 10 / 86 / 87 / 102 / 103 / 120–122 / 127</code>) is automatically translated over USB.</li>
 <li><strong>TRS MIDI Fallback (TONEX ONE+):</strong> When <strong>USB Link</strong> is <strong>Off</strong> or unplugged, Graviton controls <strong>TONEX ONE+</strong> over its 3.5 mm TRS Type-A MIDI port using standard <code>PC</code>/<code>CC</code> on your chosen <strong>MIDI Channel</strong>.</li>
 </ul>
 <h3 id="_control_valeton_gp5">Valeton GP-5 (USB &amp; BLE SysEx Link)</h3>
+<p><img class="ui-shot" alt="" src="assets/ui_control-valeton-gp5.png"></p>
 <p>Control the <strong>Valeton GP-5</strong> with live two-way SysEx feedback over <strong>USB-A Host</strong> or wireless <strong>Bluetooth Central</strong> — syncing all <strong>100 patch names</strong> (<code>00–99</code>), live FX block states, and pedal-side patch changes.</p>
 <ol>
 <li>Connect the GP-5 to Graviton's <strong>USB-A Host</strong> port (<strong>Settings › System › USB › Mode → Host</strong>, with Graviton powered via 9V DC) <strong>or</strong> pair it wirelessly under <strong>Settings › System › Bluetooth › Mode → Central</strong>. Enable <strong>In</strong> and <strong>Out</strong> on that port in <a href="#_midi_routing">MIDI Routing</a>.</li>
@@ -3477,6 +3479,7 @@ double tap opens <strong>Playing Song</strong> or <strong>Playing Setlist</stron
 </li>
 </ul>
 <h4>MIDI Steps</h4>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-editor-midi-steps.png"></p>
 <p>Defaults used whenever you edit or add steps in <strong>Preset Editor</strong>:</p>
 <ul>
 <li><strong>Send on Slider Move:</strong> <strong>Off</strong> <em>(default)</em> or <strong>On</strong> — when <strong>On</strong>,
@@ -3548,6 +3551,7 @@ Exit</strong> Preset in <strong>Home › Preset Library → Options</strong> —
 <a href="#_bank_options">Bank Options</a> for details.</p>
 </blockquote>
 <h4>Songs</h4>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-play-songs.png"></p>
 <p>Applies in <strong>Song Mode</strong>:</p>
 <ul>
 <li><strong>Reset States on Song Change:</strong> What happens to Preset <strong>Toggle</strong> and
@@ -3585,7 +3589,6 @@ Song</strong> <strong>Layout</strong> (<strong>Grid</strong>, <strong>List</stro
 <a href="#_rzew6a8z6yak">Songs › Playing Song</a> → <strong>Song Options</strong>.</p>
 <h4>Timing</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-gestures-double.png"></p>
-<p><img class="ui-shot" alt="" src="assets/ui_settings-gestures-hold.png"></p>
 <ul>
 <li><strong>Double Tap Timing:</strong> The maximum gap between two presses that still
 counts as a <strong>Double Tap</strong> (<strong>150–500 ms</strong>, default <strong>300 ms</strong>).</li>
@@ -3606,11 +3609,10 @@ action repeats (<strong>300–2000 ms</strong>, default <strong>1000 ms</strong>
 no repeat).</li>
 </ul>
 <h3 id="_settings_colors">Look</h3>
-<p><img class="ui-shot" alt="" src="assets/ui_settings-colors.png"></p>
-<p><img class="ui-shot" alt="" src="assets/ui_settings-color-edit.png"></p>
 <p>Control visual styling, live tile labels/badges, and the 16-color
 palette across three tabs (<strong>Themes</strong>, <strong>Tiles</strong>, and <strong>Colors</strong>):</p>
 <h4>Themes</h4>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-look-themes.png"></p>
 <ul>
 <li><strong>Theme:</strong><ul>
 <li><strong>Default</strong> <em>(default)</em> — full color palette across tiles, Presets,
@@ -3623,6 +3625,7 @@ palette colors so you can edit them anytime).</li>
 <li><em>(Custom Themes &amp; Images: Coming Soon.)</em></li>
 </ul>
 <h4>Tiles</h4>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-gestures-hold.png"></p>
 <ul>
 <li><strong>Dynamic Tiles (A/B &amp; Rotation):</strong> <strong>On</strong> <em>(default)</em> or <strong>Off</strong> —
 controls how <strong>A/B Toggle</strong> and <strong>Rotation</strong> Presets display on
@@ -3666,6 +3669,8 @@ Non-Preset)</strong>, <strong>Always</strong>, <strong>Off</strong>) for what th
 <strong>Hold</strong> action fires.</li>
 </ul>
 <h4>Colors</h4>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-colors.png"></p>
+<p><img class="ui-shot" alt="" src="assets/ui_settings-color-edit.png"></p>
 <p>Customize Graviton's <strong>16-color palette</strong> (<strong>Color 1</strong>–<strong>Color 16</strong>) using <strong>RGB</strong> (<strong>0–255</strong>), <strong>HSL</strong> (<strong>H 0–359</strong>, <strong>S/L 0–100</strong>), or <strong>Hex (<code>#RRGGBB</code>)</strong> entry, or tap <strong>Reset</strong> to restore a slot's factory default. Changes preview live, update every Preset/Channel/tile using that slot, and save when you exit (or immediately in <strong>Remote Control</strong>).</p>
 <h3 id="_settings_update">Update</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-update.png"></p>
@@ -4012,7 +4017,7 @@ or ⅛” sizes.</li>
 <ul>
 <li><strong>Browse &gt;</strong>: Pick a brand (with <strong>A–Z</strong> quick jump), model, and ready-made command from the built-in <strong>Catalog</strong> (230 brands, 1,054 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, IK Multimedia TONEX / TONEX ONE, Line 6, Valeton, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, switchers, guitar software plugins such as Helix Native / AmpliTube 5 / TH-U / GENOME / Axiom / S-Gear, DAW / Mackie Control &amp; MainStage, and DMX lighting controllers).</li>
 <li><strong>Search &gt;</strong>: Type part of a brand or model name to jump straight to its commands.</li>
-<li><strong>USE EXP / FIXED VALUE:</strong> For sweepable Catalog CC commands, tap <strong>USE EXP</strong> inside the <strong>Value</strong> keypad to bind the command to an Expression pedal while preserving its Brand, Model, and Command name (tap <strong>FIXED VALUE</strong> in the range popup to switch back).</li>
+<li><strong>USE EXP / FIXED VALUE:</strong> For sweepable Catalog CC commands, tap <strong>USE EXP</strong> inside the <strong>Value</strong> keypad to bind the command to an Expression pedal while preserving its Brand, Model, and Command name (set <strong>Min &gt; Max</strong> to invert the sweep; tap <strong>FIXED VALUE</strong> in the range popup to switch back).</li>
 </ul>
 <h4>MIDI (tab)</h4>
 <ul>

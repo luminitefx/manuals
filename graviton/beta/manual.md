@@ -493,7 +493,7 @@ Build a Preset with up to **16 Messages** sent in sequence when triggered. **Lon
 ### Editing a Message
 
 - **Built-in Catalog (Catalog tab):** Pick your gear directly by **Brand**, **Model**, and **Command** without looking up MIDI CC/PC charts — over **30,000 commands** across **230 brands** and **1,054 models** (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, Guitar Software Plugins, DAW / Mackie Control, and DMX Lighting). Use **Browse >** with the **A–Z** jump bar, or **Search >** to find a brand or model by name.
-- **Catalog CC with Expression (`USE EXP` / `FIXED VALUE`):** When editing a sweepable Catalog CC step's **Value**, tap **USE EXP** in the top-right corner of the keypad to turn that step into an Expression-controlled CC while preserving its **Brand**, **Model**, and **Command** name. Tap **FIXED VALUE** in the range popup anytime to convert it back to a fixed CC value.
+- **Catalog CC with Expression (`USE EXP` / `FIXED VALUE`):** When editing a sweepable Catalog CC step's **Value**, tap **USE EXP** in the top-right corner of the keypad to turn that step into an Expression-controlled CC while preserving its **Brand**, **Model**, and **Command** name (set **Min** higher than **Max**, e.g. `127 → 0`, for a reversed sweep). Tap **FIXED VALUE** in the range popup anytime to convert it back to a fixed CC value.
 
 - **Labels (List picker):** For **CC**, **PC**, **Counter CC/PC**, and **Note**, switch to **List** (top right) to attach up to **255** custom labels, filter with **Labels Only**, or **Swap Labels** between MIDI channels.
 
@@ -1391,7 +1391,7 @@ Control both the **Original TONEX ONE** and **TONEX ONE+** over a single USB cab
 2. Pick **IK Multimedia → TONEX ONE** or **TONEX ONE+** from the **Model** button in the bottom bar. **USB Link** is **On** by default in **Options** and automatically detects **TONEX ONE** or **TONEX ONE+**.
 
 - **Presets & Live FX Grid:** Tap the top-bar preset name to jump directly to any of the **20 presets** (`1–20`), or step with **`<` / `>`**. The 4×2 grid syncs live with **Preset Active**, **Noise Gate**, **Comp**, **Mod**, **Delay**, **Reverb**, **Amp**, and **Cab Sim**, and automatically updates if you press the pedal's footswitch.
-- **Tuner & Tap:** On **TONEX ONE+**, **Tuner** opens Graviton's live on-screen pitch/cents tuner (`<` = flat, `>` = sharp; closing exits tuner mode on the pedal). On **Original TONEX ONE**, **Tap** updates tempo over USB and Graviton's **Master Clock** automatically pushes BPM updates over USB whenever MIDI Clock Out to USB is enabled.
+- **Tuner, BPM & Tap:** On **TONEX ONE+**, **Tuner** opens Graviton's live on-screen pitch/cents tuner (`<` = flat, `>` = sharp; closing exits tuner mode on the pedal, and exiting tuner on the pedal closes Graviton's popup automatically). Live **BPM & tempo beat blink** display on screen, **Tap** updates tempo over USB, and Graviton's **Master Clock** automatically pushes BPM updates over USB whenever MIDI Clock Out to USB is enabled. *(Expanded **TONEX**, **TONEX ONE+**, and **TONEX Board** profiles are also available in the Preset & Expression **Catalog**.)*
 - **Transparent MIDI Bridge (Original TONEX ONE):** Even though the Original TONEX ONE has no MIDI jack or USB-MIDI port, any Graviton Bank/Song Preset, Action, or **MIDI Through → USB** message sent on TONEX ONE's **MIDI Channel** (`PC 0–19`, `CC 12 / 14 / 18 / 32 / 2 / 75 / 105 / 117 / 10 / 86 / 87 / 102 / 103 / 120–122 / 127`) is automatically translated over USB.
 - **TRS MIDI Fallback (TONEX ONE+):** When **USB Link** is **Off** or unplugged, Graviton controls **TONEX ONE+** over its 3.5 mm TRS Type-A MIDI port using standard `PC`/`CC` on your chosen **MIDI Channel**.
 
@@ -2656,7 +2656,7 @@ Available message types under **Preset Editor → Select a Type** (**Page 1** an
 
 - **Browse >**: Pick a brand (with **A–Z** quick jump), model, and ready-made command from the built-in **Catalog** (230 brands, 1,054 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, IK Multimedia TONEX / TONEX ONE, Line 6, Valeton, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, switchers, guitar software plugins such as Helix Native / AmpliTube 5 / TH-U / GENOME / Axiom / S-Gear, DAW / Mackie Control & MainStage, and DMX lighting controllers).
 - **Search >**: Type part of a brand or model name to jump straight to its commands.
-- **USE EXP / FIXED VALUE:** For sweepable Catalog CC commands, tap **USE EXP** inside the **Value** keypad to bind the command to an Expression pedal while preserving its Brand, Model, and Command name (tap **FIXED VALUE** in the range popup to switch back).
+- **USE EXP / FIXED VALUE:** For sweepable Catalog CC commands, tap **USE EXP** inside the **Value** keypad to bind the command to an Expression pedal while preserving its Brand, Model, and Command name (set **Min > Max** to invert the sweep; tap **FIXED VALUE** in the range popup to switch back).
 
 #### MIDI (tab)
 
