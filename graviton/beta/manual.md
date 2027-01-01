@@ -635,10 +635,7 @@ allowed for that pedal (0-3.3V, 0-5V, or 0-9V).
 The Preset Library holds all **1,200 Presets** (120 Banks × 10), shared across every controller and Song in both **Bank Mode** and **Song Mode**.
 
 - **Toggle LED** — shows **On** / **Off** for **Toggle On** and **Momentary On** Presets, or the current step badge (`R1`–`R16`) for **Rotation On** (when **Dynamic Tiles** is enabled in **[Settings › Look › Tiles](#_settings_colors)**).
-- Tap the Bank number at the top right for [Bank Management](#_bank_management), or tap **Options** in the bottom bar for **Bank Options**:
-    - **On Enter:** Preset sent automatically when entering this Bank — **Default (Play Setting)** (follows **Settings › Play › Banks › Default on Bank Enter**), **Off** (explicitly suppresses auto-load for this Bank), **Bank Preset** (**1st**–**10th**), or **Global Preset** (any of the 1,200 Presets).
-    - **On Exit:** **Off**, **Bank Preset**, or **Global Preset** — sent automatically whenever you leave this Bank.
-    - **Layout:** Switch **Preset Library** between **Grid** and **List**.
+- Tap the Bank number at the top right for [Bank Management](#_bank_management), or tap **Options** in the bottom bar for [Bank Options](#_bank_options).
 
 > Example: to start Bank 2 with the same clean tone as Bank 1,
 > long-touch Preset 1 → **Copy Preset** → tap Preset 11 → **Confirm**, then
@@ -649,9 +646,33 @@ The Preset Library holds all **1,200 Presets** (120 Banks × 10), shared across 
 > across Presets, Songs, Setlists, SysEx, Expression, Tracking, and LFO
 > libraries.
 
+### Bank Options
+
+Every Bank (**Bank 1**–**Bank 120**) can have its own **On Enter** and **On Exit** Preset, configured from **Home › Preset Library → Options** (in the bottom bar):
+
+- **On Enter** — a Preset sent automatically whenever you switch *into* this Bank:
+    - **Default (Play Setting)** *(default)* — follows **[Settings › Play › Banks › Default on Bank Enter](#_settings_song_mode)** (displays as `Auto: Off`, `Auto: 1st`, `Auto: Last`, or `Auto: Same`).
+    - **Off** — explicitly suppresses auto-load for *this* Bank, even if **Default on Bank Enter** is turned on globally.
+    - **Bank Preset** — pick a specific slot (**1st**–**10th**) inside this Bank.
+    - **Global Preset** — pick any of the 1,200 Presets in the **Preset Library**.
+- **On Exit** — **Off** *(default)*, **Bank Preset** (**1st**–**10th**), or **Global Preset** — sent automatically whenever you leave *this* Bank for another Bank (handy for bypassing an effect, muting a synth layer, or resetting an external pedal before moving on).
+- **Layout** — switch **Preset Library** between **Grid** and **List**.
+
+**Bank-change order:** Whenever you switch Banks (via **Bank +/−**, **Bank Jump**, **Bank Toggle**, **Bank A/B**, **Preset +/−** crossing a bank, Bank Picker, or **Remote Control**), Graviton runs three steps in order:
+
+1. Previous Bank's **On Exit** Preset *(if set)*
+2. Destination Bank's **Reset States on Bank Change** *(if enabled in **Settings › Play › Banks**)*
+3. Destination Bank's **On Enter** Preset *(or **Default on Bank Enter** when set to Default)*
+
+> Example: set **Default on Bank Enter** to **1st Preset in Bank** so
+> every Bank normally recalls its main rhythm tone on entry, set Bank 5's
+> **On Enter** to **Off** when you only want to peek at utility stomps
+> silently, and set Bank 3's **On Exit** to a global *Synth Mute* Preset
+> so your synth pad cuts cleanly whenever you leave Bank 3.
+
 ### Bank Management
 
-Organize whole banks of 10 Presets at once (**Rename**, **Copy**, **Swap**, or **Reset**). Toggle between the numeric keypad and the 120-bank grid with **SHOW LIST** / **SHOW KEYPAD** (remembered automatically). **Copy Bank** and **Swap Bank** include all 10 Presets (messages, names, colors, MIDI Out, and Stomp settings) plus custom bank names; clear a bank's text in **Rename Bank** to remove its custom name.
+Organize whole banks of 10 Presets at once (**Rename**, **Copy**, **Swap**, or **Reset**). Toggle between the numeric keypad and the 120-bank grid with **SHOW LIST** / **SHOW KEYPAD** (remembered automatically). **Copy Bank** and **Swap Bank** include all 10 Presets (messages, names, colors, MIDI Out, and Stomp settings), custom bank names, and each Bank's **On Enter / On Exit** Presets; **Reset Bank** clears them back to defaults, and clearing a bank's text in **Rename Bank** removes its custom name.
 
 ## Home › SysEx Library
 
@@ -852,15 +873,17 @@ Optional short labels (up to 8 characters — **Intro**, **Verse**, **Chorus**, 
 Settings for **this Song** and the **Playing Song** layout:
 
 - **On Enter** — a Preset sent automatically when this Song loads:
-    - **Default (Play Setting)** — follows **Settings › Play › Songs › Default on Song Enter**.
-    - **Off** — explicitly suppresses auto-load for this Song.
+    - **Default (Play Setting)** *(default)* — follows **Settings › Play › Songs › Default on Song Enter** (displays as `Auto: Off` or `Auto: 1st`).
+    - **Off** — explicitly suppresses auto-load for *this* Song, even if **Default on Song Enter** is turned on globally.
     - **Song Preset** — **1st**–**20th** from this Song.
     - **Global Preset** — any of the 1,200 Presets in the **Preset Library**.
-- **On Exit** — **Off**, **Song Preset** (**1st**–**20th**), or **Global Preset** sent automatically whenever you leave this Song.
+- **On Exit** — **Off** *(default)*, **Song Preset** (**1st**–**20th**), or **Global Preset** sent automatically whenever you leave *this* Song for another Song.
 - **Song BPM** — the tempo set when the Song loads. **Off** stops the
 clock instead of keeping the previous Song's tempo. Quarter-BPM steps
 are supported.
 - **Layout** — how **Playing Song** displays slots **1–20**: **Grid**, **List**, or **Stage List**.
+
+**Song-change order:** Switching Songs runs the previous Song's **On Exit** Preset *(if set)* → resets the new Song's Preset states *(if enabled)* → runs the new Song's **On Enter** Preset *(or **Default on Song Enter**)* → applies **Song BPM**.
 
 *📝 **Note:** Settings that apply to **all** Songs — **Reset States on Song Change**, **Default on Song Enter**, **At Song Ends**,
 **At Setlist Ends**, and **Slot Arrange** — are in
@@ -2305,11 +2328,9 @@ to another Bank:
     - **Same Slot Number** — stays on the same slot position (e.g.
     moving from Bank 1 slot 3 → Bank 2 automatically loads Bank 2 slot 3).
 
-> *Per-Bank override:* Any individual Bank can override this in **Home ›
-> Preset Library → Options → On Enter** — leave it on **Default (Play
-> Setting)** to follow the rule above, set it to **Off** so that Bank
-> stays silent on entry, or pick a specific **Bank Preset** / **Global
-> Preset** (and optional **On Exit** Preset).
+> *Per-Bank override:* Every Bank can have its own **On Enter** and **On
+> Exit** Preset in **Home › Preset Library → Options** — see
+> [Bank Options](#_bank_options) for details.
 
 #### Songs
 
