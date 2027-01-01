@@ -785,6 +785,7 @@ a {
 <li><a href="#_settings_update">Update</a></li>
 </ul>
 </li>
+<li><a href="#_reset_layers">Summary of All Reset Layers</a></li>
 <li><a href="#_safe_mode_boot_issue">Safe Mode / Boot Issue</a></li>
 <li><a href="#_troubleshooting">Troubleshooting &amp; Quick Checks</a></li>
 </ul>
@@ -1207,7 +1208,7 @@ Mode</em><em> and </em><em>Song Mode</em><em>, so each mode can be set up its ow
 <h3>Stage Lock (Touch &amp; Save)</h3>
 <p>The bottom half of the <strong>Playing Mode</strong> popup gives quick stage protection toggles without leaving your performance flow:</p>
 <ul>
-<li><strong>Touch</strong> — turns <strong>Touch Lock</strong> on or off to guard the touchscreen against accidental taps on stage (uses the timeout configured in <strong>Settings › General › Display › Touch Lock</strong>, defaulting to <strong>10 s</strong>; double-tap the red <strong>Back (<code>&lt;</code>)</strong> button to unlock).</li>
+<li><strong>Touch</strong> — turns <strong>Touch Lock</strong> on or off to guard the touchscreen against accidental taps on stage (locks after <strong>5 s</strong> of no touch; double-tap the red <strong>Back (<code>&lt;</code>)</strong> button to unlock).</li>
 <li><strong>Save</strong> — turns <strong>Save Lock</strong> on or off to prevent accidental edits or overwrites during a gig.</li>
 </ul>
 <h2 id="_home_views">Home Views</h2>
@@ -1263,7 +1264,7 @@ Mode</em><em> and </em><em>Song Mode</em><em>, so each mode can be set up its ow
 <p><img class="ui-shot" alt="" src="assets/ui_home-preset-editor-step.png"></p>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-select-type-main.png"></p>
 <ul>
-<li><strong>Built-in Modeler Catalog (Modeler tab):</strong> Pick your gear directly by <strong>Brand</strong>, <strong>Model</strong>, and <strong>Command</strong> without looking up MIDI CC/PC charts — over <strong>30,000 commands</strong> across <strong>185 brands</strong> and <strong>855 models</strong> (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more). Use <strong>Browse &gt;</strong> with the <strong>A–Z</strong> jump bar, or <strong>Search &gt;</strong> to find a brand or model by name.</li>
+<li><strong>Built-in Catalog (Catalog tab):</strong> Pick your gear directly by <strong>Brand</strong>, <strong>Model</strong>, and <strong>Command</strong> without looking up MIDI CC/PC charts — over <strong>30,000 commands</strong> across <strong>185 brands</strong> and <strong>855 models</strong> (including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more). Use <strong>Browse &gt;</strong> with the <strong>A–Z</strong> jump bar, or <strong>Search &gt;</strong> to find a brand or model by name.</li>
 </ul>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-select-type-gear.png"></p>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-select-brand.png"></p>
@@ -1333,19 +1334,21 @@ On and Off need completely different messages.</li>
 </ul>
 <h4>Self Reset</h4>
 <p>When you move to a <strong>different</strong> Preset, this Preset quietly goes back
-to a starting state (nothing is sent):</p>
+to a starting state (nothing is sent), so your next press starts from
+that state:</p>
 <ul>
-<li><strong>(Toggle On) To On</strong> / <strong>To Off</strong> — returns to <strong>On</strong> or
-<strong>Off</strong>.</li>
-<li><strong>(Rotation On) To A</strong> — returns to the first step.</li>
+<li><strong>(Toggle On) To On</strong> / <strong>To Off</strong> — returns to <strong>On</strong> or <strong>Off</strong>.</li>
+<li><strong>(Rotation On) To R1</strong> — returns to step <strong>R1</strong> (the first step).</li>
 </ul>
-<h4>Self Reset + Send</h4>
-<p>Same as <strong>Self Reset</strong>, but the starting state is also <strong>sent</strong> — handy
-for keeping an external multi-effects unit in sync:</p>
+<h4>Self Reset+Send</h4>
+<p>Same as <strong>Self Reset</strong>, but the starting state is also <strong>sent</strong> when you
+leave the Preset — handy for keeping an external multi-effects unit in
+sync:</p>
 <ul>
-<li><strong>(Toggle On) To On + Send</strong> / <strong>To Off + Send</strong></li>
-<li><strong>(Rotation On) To A + Send</strong></li>
+<li><strong>(Toggle On) To On+Send</strong> / <strong>To Off+Send</strong></li>
+<li><strong>(Rotation On) To R1+Send</strong></li>
 </ul>
+<p><em>For how Preset Self Reset works alongside Bank Change, Song Change, and button tap resets, see <a href="#_reset_layers">Summary of All Reset Layers</a>.</em></p>
 <h3>Stomp On/Off</h3>
 <p>A Preset with <strong>Stomp On</strong> (shown with a <strong>lightning</strong> mark) still sends
 all of its messages, but it does <strong>not</strong> become the current Preset.
@@ -1928,10 +1931,11 @@ setting again.</li>
 </ul>
 </li>
 </ul>
-<h4>1st Tap Reset</h4>
-<p>Say a button is waiting on its <strong>2nd Tap</strong> or <strong>3rd Tap</strong>, and you
-press a different button. <strong>1st Tap Reset</strong> decides what happens to
-the first button:</p>
+<h4>Reset to 1st Tap</h4>
+<p>Say a button is currently on its <strong>2nd Tap</strong> or <strong>3rd Tap</strong> (either
+button-level multi-tap or a Preset's Per-Preset Tap Markers), and you
+press a different button or turn an EC knob. <strong>Reset to 1st Tap</strong>
+decides what happens to the first button:</p>
 <table>
 <thead>
 <tr>
@@ -1942,15 +1946,15 @@ the first button:</p>
 <tbody>
 <tr>
 <td><strong>Off</strong> <em>(default)</em></td>
-<td>Stays where it was — its next press is still the <strong>2nd</strong> / <strong>3rd Tap</strong></td>
+<td>Stays where it was — its next press continues from its current tap</td>
 </tr>
 <tr>
 <td><strong>On</strong></td>
-<td>Goes back to <strong>1st Tap</strong>, silently</td>
+<td>Goes back to <strong>1st Tap</strong> silently — its next press fires <strong>1st Tap</strong></td>
 </tr>
 <tr>
-<td><strong>On + Send</strong></td>
-<td>Goes back to <strong>1st Tap</strong> and sends its <strong>1st Tap</strong> Action</td>
+<td><strong>On+Send</strong></td>
+<td>Goes back to <strong>1st Tap</strong> and sends its <strong>1st Tap</strong> Action right away (only when leaving a <strong>2nd</strong> or <strong>3rd Tap</strong>)</td>
 </tr>
 </tbody>
 </table>
@@ -1958,9 +1962,11 @@ the first button:</p>
 <p>Example: button 1 steps through three delay times (<strong>1st</strong> /
 <strong>2nd</strong> / <strong>3rd Tap</strong>). With <strong>On</strong>, after pressing another button,
 button 1 starts over at the first delay time on its next press.
-With <strong>On + Send</strong>, the first delay time is sent right away.</p>
+With <strong>On+Send</strong>, the first delay time is sent right away.</p>
 </blockquote>
-<p>Set separately for each controller (the popup title is <strong>Reset to 1st Tap</strong>).</p>
+<p>Set separately for each controller (<strong>Footswitch</strong>, <strong>XY</strong>, and <strong>EC</strong>;
+not shown on <strong>MIDI In</strong>, which is single-trigger only). See also
+<a href="#_reset_layers">Summary of All Reset Layers</a>.</p>
 <h2 id="_s2ckdyge3yxl">Control › XY Controller</h2>
 <p><img class="ui-shot" alt="" src="assets/ui_xy-controller.png"></p>
 <p>The buttons of your paired <strong>XY Controllers</strong> — up to <strong>10</strong> (shared with <strong>EC Controllers</strong>), each with its own view and <strong>Layout</strong> (<strong>XY</strong>, <strong>Grid</strong>, or <strong>List</strong>). Buttons use the same settings as everywhere else — see <a href="#_control_button_settings">Control › Button Settings</a>.</p>
@@ -2258,7 +2264,7 @@ Value fires the Action, and the <strong>number received</strong> picks the targe
 receiving 10 recalls Preset 11, set <strong>Offset</strong> to <strong>−1</strong>.</p>
 <h2 id="_control_modeler">Control › Modeler</h2>
 <p>Dedicated live control screens for <strong>30 brands and 106 hardware models</strong> — covering <strong>5 bidirectional SysEx engines</strong> (<strong>Kemper</strong>, <strong>Fractal Audio</strong>, <strong>BOSS / Roland</strong>, <strong>Zoom</strong>, and <strong>Eventide</strong> — 57 hardware models), <strong>bidirectional native links</strong> for <strong>Neural DSP</strong> (<strong>Nano Cortex</strong> over wireless Bluetooth and <strong>Quad Cortex / Quad Cortex Mini</strong> over direct USB) and <strong>IK Multimedia</strong> (<strong>TONEX ONE</strong> &amp; <strong>TONEX ONE+</strong> over direct USB), and <strong>49 MIDI control screens</strong> for multi-effects, boutique pedals, loopers, and MIDI amps.</p>
-<p>Every modeler screen shares the same bottom bar: your live <strong>BPM</strong> pill on the left (tap to open <strong>Clock</strong>), the active <strong>Model</strong> button (tap to open the <strong>Select Modeler</strong> overview with <strong>Brand</strong>, <strong>Model</strong>, and a concise cable/link setup hint for every supported device), <strong><code>&lt;</code> / <code>&gt;</code></strong> to step presets or scenes, <strong>Tuner</strong> (on supported models), <strong>Morph</strong> / <strong>Tap</strong> / <strong>Sync</strong>, and <strong>Options</strong>. Single-model brands switch in one tap; multi-model brands drill into that brand's models and return to the <strong>Select Modeler</strong> overview after picking. Graviton remembers your last active modeler plus each device's <strong>MIDI Channel</strong>, <strong>Grid Mode</strong>, and link settings, automatically selects an active linked rig when set to Auto, and displays live connection status right below the top title.</p>
+<p>Every modeler screen shares the same bottom bar: your live <strong>BPM</strong> pill on the left (tap to open <strong>Clock</strong>), the active <strong>Model</strong> button (tap to open the <strong>Select Modeler</strong> overview with <strong>Brand</strong>, <strong>Model</strong>, and a concise cable/link setup hint for every supported device), <strong><code>&lt;</code> / <code>&gt;</code></strong> to step presets or scenes, <strong>Tuner</strong> (on supported models), <strong>Morph</strong> / <strong>Tap</strong> / <strong>Sync</strong>, and <strong>Options</strong>. Single-model brands switch in one tap; multi-model brands drill into that brand's models and return to the <strong>Select Modeler</strong> overview after picking. Graviton remembers your last active modeler plus each device's <strong>MIDI Channel</strong>, <strong>View Mode</strong>, and link settings, automatically selects an active linked rig when set to Auto, and displays live connection status right below the top title.</p>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-modeler-pick.png"></p>
 <h3 id="_control_modeler_sync">Two-Way Sync Support at a Glance</h3>
 <p>Graviton supports both MIDI transmit (TX) and receive (RX) across <strong>DIN</strong>, <strong>USB</strong> (Device &amp; Host), and <strong>BLE</strong>. What syncs back automatically depends on each hardware platform:</p>
@@ -2405,7 +2411,7 @@ Kemper or </em><em>(Offline)</em><em> if no response is heard. Changing </em><em
 <ul>
 <li><strong>Quad Cortex &amp; Quad Cortex Mini (Direct USB Link + MIDI):</strong></li>
 <li><strong>Direct USB Link:</strong> Plug your <strong>Quad Cortex</strong> or <strong>Quad Cortex Mini</strong> into Graviton's <strong>USB-A Host</strong> port (with <strong>Settings › General › USB › Mode</strong> set to <strong>Host</strong>). <strong>USB Link</strong> is <strong>On</strong> by default in <strong>Options</strong> and automatically syncs live preset names, all <strong>8 scene labels</strong>, per-scene stomp states, and the live tuner.</li>
-<li><strong>Presets &amp; Grid Mode:</strong> Covers all <strong>256 Presets</strong> (<strong>1A–32H</strong>, Bank Select <code>CC 32</code> + <code>PC</code>), with <strong>Grid Mode</strong> in <strong>Options</strong> switching between <strong>Scenes</strong> (<strong>Scene A–H</strong>) and <strong>Stomps</strong> (<strong>Stomp A–H</strong>), plus <strong>Tuner</strong>, <strong>Tap</strong>, and MIDI fallback whenever USB Link is turned <strong>Off</strong> or unplugged.</li>
+<li><strong>Presets &amp; View Mode:</strong> Covers all <strong>256 Presets</strong> (<strong>1A–32H</strong>, Bank Select <code>CC 32</code> + <code>PC</code>), with <strong>View Mode</strong> in <strong>Options</strong> switching between <strong>Scenes</strong> (<strong>Scene A–H</strong>) and <strong>Stomps</strong> (<strong>Stomp A–H</strong>), plus <strong>Tuner</strong>, <strong>Tap</strong>, and MIDI fallback whenever USB Link is turned <strong>Off</strong> or unplugged.</li>
 </ul>
 <h3 id="_control_tonex_one">IK Multimedia TONEX ONE &amp; TONEX ONE+</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_control-tonex-one.png"></p>
@@ -2426,7 +2432,7 @@ Kemper or </em><em>(Offline)</em><em> if no response is heard. Changing </em><em
 <p>All remaining modelers, boutique pedals, loopers, and MIDI amps share the same fast 4×2 live screen with per-device remembered <strong>MIDI Channel</strong> (1–16), preset/bank jumps, <strong>Tuner</strong> / <strong>Tap</strong> (where supported), and incoming PC/CC mirror sync on that device's channel.</p>
 <p><img class="ui-shot" alt="" src="assets/ui_popup-helix-options.png"></p>
 <ul>
-<li><strong>Options &amp; Grid Mode:</strong> Tap <strong>Options</strong> (or the <strong>Ch</strong> badge in the top right) to set the device's <strong>MIDI Channel</strong>, <strong>Reset</strong> the local <strong>Mirror</strong>, or switch <strong>Grid Mode</strong> on dual-mode devices (e.g. <strong>Snapshots</strong> vs. <strong>Stomps</strong> on Helix / HX, <strong>Footswitch</strong> vs. <strong>Scenes</strong> on Tone Master Pro, <strong>FX Slots</strong> vs. <strong>Scenes</strong> on Ampero II, or <strong>Control</strong> vs. <strong>Looper</strong> on Strymon TimeLine / Meris LVX / HX One / Microcosm).</li>
+<li><strong>Options &amp; View Mode:</strong> Tap <strong>Options</strong> (or the <strong>Ch</strong> badge in the top right) to set the device's <strong>MIDI Channel</strong>, <strong>Reset</strong> the local <strong>Mirror</strong>, or switch <strong>View Mode</strong> on dual-mode devices (e.g. <strong>Snapshots</strong> vs. <strong>Stomps</strong> on Helix / HX, <strong>Footswitch</strong> vs. <strong>Scenes</strong> on Tone Master Pro, <strong>FX Slots</strong> vs. <strong>Scenes</strong> on Ampero II, or <strong>Control</strong> vs. <strong>Looper</strong> on Strymon TimeLine / Meris LVX / HX One / Microcosm).</li>
 <li><strong>Presets &amp; Patches:</strong> Tap the top-bar title to jump directly to any preset/patch on the keypad, or use <strong><code>&lt;</code> / <code>&gt;</code></strong> in the bottom bar to step one at a time. Multi-bank units automatically send Bank Select before <code>PC</code>.</li>
 <li><strong>Supported MIDI Modelers &amp; Multi-FX:</strong></li>
 <li><strong>Line 6:</strong> <strong>Helix / HX</strong> (128 Presets, <strong>Snapshots 1–8</strong> or <strong>Stomps FS 1–8</strong>; enable <strong>MIDI PC Tx</strong> &amp; <strong>Snapshot CC Send</strong> on Helix for automatic two-way preset/snapshot tracking), <strong>Helix Stadium</strong>, <strong>POD Go</strong>, <strong>HX One</strong>, <strong>DL4 MkII</strong>.</li>
@@ -2864,8 +2870,8 @@ brief BLE latency.</p>
 <h4>Display</h4>
 <ul>
 <li><strong>Brightness:</strong> LCD brightness, from <strong>1</strong> to <strong>10</strong>.</li>
-<li><strong>Touch Lock:</strong> After <strong>5</strong> / <strong>10</strong> / <strong>30</strong> seconds of no touch (or
-<strong>Off</strong>), the screen locks so a stray touch cannot change anything.
+<li><strong>Touch Lock:</strong> <strong>Off</strong> or <strong>On</strong> — when <strong>On</strong>, after <strong>5 seconds</strong> of no touch,
+the screen locks so a stray touch cannot change anything.
 Footswitches, XY/EC, and other controllers keep working. When locked,
 the back button turns <strong>red</strong> — <strong>double-tap</strong> it to unlock.</li>
 <li><strong>Rotate 180:</strong> Flip the display <strong>180</strong> degrees (upside down).</li>
@@ -3439,13 +3445,19 @@ on the first release for zero latency; a second press still fires
 <strong>Double Tap</strong>.</li>
 </ul>
 </li>
-<li><strong>Hide Double Action Tile:</strong> After a <strong>Double Tap</strong>, controls whether
-the on-screen tile snaps back to showing the <strong>1st Tap</strong> label:<ul>
-<li><strong>Auto (Hide Non-Preset)</strong> <em>(default)</em> — snaps back for utility
-actions (like Bank + / Tap Tempo), but stays on the Double Tap
-label when it recalled a Preset.</li>
-<li><strong>Always</strong> — always snaps back to the <strong>1st Tap</strong> label.</li>
-<li><strong>Off</strong> — stays on the <strong>Double Tap</strong> label.</li>
+<li><strong>Auto-Hide Double Tile</strong> <em>(located in </em><em>Settings › Look › Tiles</em><em>)</em>:
+After a <strong>Double Tap</strong>, controls whether the on-screen tile briefly
+flashes the Double Tap label and then snaps back to the tap you were on
+(<strong>1st</strong>, <strong>2nd</strong>, or <strong>3rd</strong>) — visual only, without resetting your
+multi-tap position:<ul>
+<li><strong>Auto (Hide Non-Preset)</strong> <em>(default)</em> — snaps back for any
+non-preset action (Bank +, Tap Tempo, Clock, Direct MIDI, Relay,
+LFO, etc.), while staying on the Double Tap label when it recalled
+a Preset.</li>
+<li><strong>Always</strong> — always snaps back to the previous tap, even for
+Presets and Per-Preset Tap Markers.</li>
+<li><strong>Off</strong> — stays on the <strong>Double Tap</strong> label until you press the
+button again.</li>
 </ul>
 </li>
 </ul>
@@ -3457,9 +3469,10 @@ action (<strong>300–2000 ms</strong>, default <strong>500 ms</strong>).</li>
 <li><strong>Hold Repeat Timing:</strong> While a button stays held, how often its
 action repeats (<strong>300–2000 ms</strong>, default <strong>1000 ms</strong>, or <strong>Off</strong> for
 no repeat).</li>
-<li><strong>Hide Hold Action Tile:</strong> Same three choices as <strong>Hide Double Action
-Tile</strong> (<strong>Auto (Hide Non-Preset)</strong>, <strong>Always</strong>, <strong>Off</strong>) for what the
-tile displays after a <strong>Hold</strong> action fires.</li>
+<li><strong>Auto-Hide Hold Tile</strong> <em>(located in </em><em>Settings › Look › Tiles</em><em>)</em>:
+Same three choices as <strong>Auto-Hide Double Tile</strong> (<strong>Auto (Hide
+Non-Preset)</strong>, <strong>Always</strong>, <strong>Off</strong>) for what the tile displays after a
+<strong>Hold</strong> action fires.</li>
 </ul>
 <h3 id="_settings_song_mode">Song Mode</h3>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-song-mode.png"></p>
@@ -3478,17 +3491,24 @@ tile displays after a <strong>Hold</strong> action fires.</li>
 <li><strong>Wrap Back</strong>: Jump to the first (or last) Song.</li>
 <li><strong>Next Setlist</strong>: Jump to the next (or previous) Setlist.</li>
 </ul>
-<h4>Reset All States on Song Change</h4>
-<p>What happens to Preset <strong>Toggle</strong> / <strong>Rotation</strong> states when you load another Song:</p>
+<h4>Reset States on Song Change</h4>
+<p>What happens to Preset <strong>Toggle</strong> and <strong>Rotation</strong> states in a Song
+when you load that Song (<strong>Momentary</strong> Presets are left alone):</p>
 <ul>
-<li><strong>No Reset:</strong> States stay as they are.</li>
-<li><strong>To On:</strong> All Presets in the Song reset to <strong>On</strong>.</li>
-<li><strong>To Off:</strong> All Presets in the Song reset to <strong>Off</strong>.</li>
-<li><strong>To On+Send:</strong> Reset to <strong>On</strong> and send the On
-messages.</li>
-<li><strong>To Off+Send:</strong> Reset to <strong>Off</strong> and send the Off
-messages.</li>
+<li><strong>Off:</strong> States stay as they are.</li>
+<li><strong>To On:</strong> All Toggle Presets reset to <strong>On</strong> and Rotation Presets
+reset to <strong>R1</strong>, silently (next press fires that starting state).</li>
+<li><strong>To Off:</strong> All Toggle Presets reset to <strong>Off</strong> and Rotation Presets
+reset to <strong>R1</strong>, silently.</li>
+<li><strong>To On+Send:</strong> Resets and sends each Preset's <strong>On</strong> (or <strong>R1</strong>)
+messages right away.</li>
+<li><strong>To Off+Send:</strong> Resets and sends each Preset's <strong>Off</strong> (or <strong>R1</strong>)
+messages right away.</li>
 </ul>
+<p>In <strong>Bank Mode</strong>, the matching bank-level option — <strong>Reset States on
+Bank Change</strong> — lives in <strong>Settings › Play › Banks</strong> with the same five
+choices. See <a href="#_reset_layers">Summary of All Reset Layers</a> for the full
+overview.</p>
 <h4>Slot Arrangement</h4>
 <p>How <strong>Playing Song</strong> and <strong>Playing Setlist</strong> handle empty slots when you add, insert, or remove entries:</p>
 <ul>
@@ -3535,6 +3555,114 @@ Wi-Fi reception. Try a different power source.</li>
 <p>⚠️ <strong>Note:</strong> If you're updating from pre-4.6.5 and the update gets
 stuck in a crash loop, try turning off any connected Bluetooth
 devices. This was fixed in 4.6.5 and later.</p>
+</blockquote>
+<h2 id="_reset_layers">Summary of All Reset Layers</h2>
+<p>Graviton separates <strong>live performance resets</strong> (keeping Toggle,
+Rotation, and Multi-Tap states predictable while you play) from
+<strong>visual tile auto-hide</strong> and <strong>data/factory resets</strong>. Each layer works
+independently so you only reset what your rig needs.</p>
+<h3>At a Glance</h3>
+<table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>What it resets</th>
+<th>When it triggers</th>
+<th>Where to find it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Preset Self Reset</strong></td>
+<td>That single Preset's <strong>Toggle</strong> (<code>On</code> / <code>Off</code>) or <strong>Rotation</strong> (<code>R1</code>) state</td>
+<td>When you select a <em>different</em> non-Stomp Preset</td>
+<td><strong>Preset Editor → Toggle Mode → Self Reset / Self Reset+Send</strong> (or <strong>Utilities → Bulk Edit → Edit Presets → Toggle</strong>)</td>
+</tr>
+<tr>
+<td><strong>Reset States on Bank Change</strong></td>
+<td>All <strong>Toggle</strong> and <strong>Rotation</strong> Presets in the Bank you're entering <em>(Momentary Presets untouched)</em></td>
+<td>On any live Bank change (<strong>Bank +/−</strong>, <strong>Bank Jump</strong>, <strong>Bank Toggle</strong>, <strong>Preset +/−</strong> crossing a bank, Bank Picker, or <strong>Remote Control</strong>) for controllers with <strong>Global Bank = On</strong></td>
+<td><strong>Settings → Play → Banks → Reset States on Bank Change</strong></td>
+</tr>
+<tr>
+<td><strong>Reset States on Song Change</strong></td>
+<td>All <strong>Toggle</strong> and <strong>Rotation</strong> Presets in the Song you're entering <em>(Momentary Presets untouched)</em></td>
+<td>Whenever you switch to another Song in <strong>Song Mode</strong></td>
+<td><strong>Settings → Play → Songs → Reset States on Song Change</strong></td>
+</tr>
+<tr>
+<td><strong>Reset to 1st Tap</strong> <em>(per controller)</em></td>
+<td>A button's <strong>2nd / 3rd Tap</strong> position (and its Preset's Per-Preset Tap Markers) back to <strong>1st Tap</strong></td>
+<td>When you press a <em>different</em> button (or turn an <strong>EC</strong> knob)</td>
+<td>Any Control view (<strong>Footswitch</strong>, <strong>XY</strong>, <strong>EC</strong>) → bottom bar <strong>Options</strong> → <strong>Reset to 1st Tap</strong> <em>(not shown on MIDI In)</em></td>
+</tr>
+<tr>
+<td><strong>Auto-Hide Double / Hold Tile</strong> <em>(visual only)</em></td>
+<td>Returns the tile display to your previous tap (<code>1st</code> / <code>2nd</code> / <code>3rd</code>) after 200 ms — <strong>does not</strong> reset multi-tap state</td>
+<td>Right after a <strong>Double Tap</strong> or <strong>Hold</strong> fires</td>
+<td><strong>Settings → Look → Tiles → Auto-Hide Double Tile / Auto-Hide Hold Tile</strong></td>
+</tr>
+<tr>
+<td><strong>Automatic Runtime Resets</strong> <em>(built-in)</em></td>
+<td>Clears stale tap positions, rotations, and logic flags so nothing starts stuck mid-cycle</td>
+<td>Power-up, switching <strong>Bank Mode ↔ Song Mode</strong>, restoring a <strong>Backup</strong>, or switching a Preset into <strong>Rotation</strong> / adding a <strong>Tap</strong> marker</td>
+<td>Automatic (no setting needed)</td>
+</tr>
+<tr>
+<td><strong>Data / Factory Reset</strong> <em>(erases saved data)</em></td>
+<td>Restores settings, clears banks/libraries, or wipes the unit to factory defaults</td>
+<td>Manually triggered when clearing or troubleshooting</td>
+<td><strong>Settings → System → Data</strong> <em>(keeps Backups)</em> or recessed <strong>Factory Reset</strong> pinhole <em>(erases Backups too)</em></td>
+</tr>
+</tbody>
+</table>
+<h3>Silent Reset vs. <code>+Send</code> — What Happens on Your Next Press</h3>
+<p>Every live state reset offers a <strong>silent</strong> option and a <strong><code>+Send</code></strong>
+option so you can match how your pedals behave:</p>
+<ul>
+<li><strong>Silent reset</strong> (<strong>To On</strong>, <strong>To Off</strong>, <strong>To R1</strong>, or <strong>Reset to 1st
+Tap → On</strong>): Updates Graviton's internal state and LEDs without sending
+MIDI. Your very next press on that button triggers the starting state
+(<strong>1st Tap</strong>, <strong>R1</strong>, <strong>On</strong>, or <strong>Off</strong>) — it never skips straight to
+<strong>2nd Tap</strong> or <strong>R2</strong>.</li>
+<li><strong><code>+Send</code> reset</strong> (<strong>To On+Send</strong>, <strong>To Off+Send</strong>, <strong>To R1+Send</strong>,
+or <strong>Reset to 1st Tap → On+Send</strong>): Resets the state <em>and</em> immediately
+transmits that starting message so external pedals stay in sync.<ul>
+<li><strong>On Bank / Song Change <code>+Send</code> for Rotation Presets:</strong> Graviton
+sends <strong>R1</strong> as soon as you enter the Bank or Song, so your rig is
+already on <strong>R1</strong> and your first stomp advances cleanly to <strong>R2</strong>.</li>
+<li><strong>On Preset Self Reset → <code>(Rotation On) To R1+Send</code>:</strong> Graviton
+sends <strong>R1</strong> when you leave the Preset, and returning to it starts
+fresh at <strong>R1</strong>.</li>
+<li><strong>On Reset to 1st Tap → <code>On+Send</code>:</strong> Only sends <strong>1st Tap</strong> when
+you actually leave a <strong>2nd</strong> or <strong>3rd Tap</strong> — single-tap buttons
+already on <strong>1st Tap</strong> won't re-fire.</li>
+</ul>
+</li>
+</ul>
+<h3>Auto-Hide Tiles vs. Tap Reset</h3>
+<p><strong>Auto-Hide Double Tile</strong> and <strong>Auto-Hide Hold Tile</strong> (<strong>Settings ›
+Look › Tiles</strong>) are strictly <strong>visual</strong>:</p>
+<ul>
+<li><strong>Auto (Hide Non-Preset)</strong> <em>(default)</em> — briefly flashes non-preset
+actions (Bank +, Tap Tempo, Clock, Direct MIDI, Relay, LFO, etc.), then
+returns the tile to whatever tap (<code>1st</code>, <code>2nd</code>, or <code>3rd</code>) you were on.
+Preset actions stay visible.</li>
+<li><strong>Always</strong> — always returns the tile to your previous tap after a
+brief flash, even for Presets and Per-Preset Tap Markers, without
+resetting your multi-tap position.</li>
+<li><strong>Off</strong> — leaves the Double or Hold tile on screen until you press
+that button again.</li>
+</ul>
+<blockquote>
+<p><strong>Typical stage setup:</strong> Set <strong>Reset States on Bank Change</strong> (or
+<strong>Song Change</strong>) to <strong>To Off</strong> so every stomp starts fresh when you
+switch Songs/Banks, use <strong>Self Reset → To Off</strong> on a lead boost you
+want turned off whenever you change amp channels, turn <strong>Reset to 1st
+Tap</strong> to <strong>On</strong> on your main footswitch so multi-tap buttons always
+start back at <strong>1st Tap</strong>, and leave <strong>Auto-Hide Hold Tile</strong> on
+<strong>Auto (Hide Non-Preset)</strong> so holding a switch for <strong>Bank +</strong> or
+<strong>Tap Tempo</strong> snaps straight back to your preset name.</p>
 </blockquote>
 <h2 id="_safe_mode_boot_issue">Safe Mode / Boot Issue</h2>
 <p>If the unit keeps crashing and restarting on its own (a crash loop),
@@ -3682,7 +3810,7 @@ or ⅛” sizes.</li>
 <tbody>
 <tr>
 <td><strong>1</strong></td>
-<td><strong>Modeler</strong></td>
+<td><strong>Catalog</strong></td>
 <td><strong>Browse &gt;</strong>, <strong>Search &gt;</strong> (185 brands, 855 models, 30,000+ ready-made commands)</td>
 </tr>
 <tr>
@@ -3732,10 +3860,10 @@ or ⅛” sizes.</li>
 </tr>
 </tbody>
 </table>
-<h3>Page 1 — Modeler, MIDI, EXP, Mod, Clock</h3>
-<h4>Modeler (tab)</h4>
+<h3>Page 1 — Catalog, MIDI, EXP, Mod, Clock</h3>
+<h4>Catalog (tab)</h4>
 <ul>
-<li><strong>Browse &gt;</strong>: Pick a brand (with <strong>A–Z</strong> quick jump), model, and ready-made command from the built-in <strong>Modeler Catalog</strong> (185 brands, 855 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, IK Multimedia TONEX / TONEX ONE, Line 6, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, and switchers).</li>
+<li><strong>Browse &gt;</strong>: Pick a brand (with <strong>A–Z</strong> quick jump), model, and ready-made command from the built-in <strong>Catalog</strong> (185 brands, 855 models, 30,000+ commands — including Kemper, Fractal Audio, Neural DSP, IK Multimedia TONEX / TONEX ONE, Line 6, Strymon, Boss, Eventide, synths, drum machines, amps, loopers, and switchers).</li>
 <li><strong>Search &gt;</strong>: Type part of a brand or model name to jump straight to its commands.</li>
 </ul>
 <h4>MIDI (tab)</h4>
@@ -4044,7 +4172,7 @@ pedalboards and recording studios.</p>
 <ul>
 <li>Large <strong>3.5-inch touchscreen LCD</strong> for intuitive control</li>
 <li><strong>No PC editor required</strong> — plus built-in wireless <strong>Remote Control</strong> for any phone, tablet, or computer browser</li>
-<li>Built-in <strong>Modeler Catalog</strong> (<strong>185 brands</strong>, <strong>855 models</strong>, <strong>30,000+ commands</strong> — including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more) with <strong>A–Z</strong> browsing and instant <strong>Search</strong></li>
+<li>Built-in <strong>Catalog</strong> (<strong>185 brands</strong>, <strong>855 models</strong>, <strong>30,000+ commands</strong> — including Modelers, Pedals, Amps, Loopers, Switchers, Synths, Drum Machines, and more) with <strong>A–Z</strong> browsing and instant <strong>Search</strong></li>
 <li>Built-in SysEx library / editor on the touchscreen</li>
 </ul>
 <h3>Wireless Remote Control</h3>
