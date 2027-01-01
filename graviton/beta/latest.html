@@ -2918,8 +2918,8 @@ brief BLE latency.</p>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-general.png"></p>
 <h4>Display</h4>
 <ul>
-<li><strong>Brightness:</strong> LCD brightness, from <strong>1</strong> to <strong>10</strong>.</li>
-<li><strong>Rotate 180:</strong> Flip the display <strong>180</strong> degrees (upside down).</li>
+<li><strong>Brightness:</strong> LCD brightness, from <strong>2</strong> to <strong>10</strong> — <strong>10 (Default)</strong>.</li>
+<li><strong>Rotate 180:</strong> <strong>Off (Default)</strong> or <strong>On</strong> — flip the display <strong>180</strong> degrees (upside down).</li>
 <li><strong>Calibrate:</strong> Tap <strong>Start</strong> if touch accuracy drifts. Follow the four corner targets (<strong>Top-Left</strong>, <strong>Top-Right</strong>, <strong>Bottom-Right</strong>, <strong>Bottom-Left</strong> — hold each until it turns green), then tap anywhere on <strong>Verify Calibration</strong> to check alignment and choose <strong>Save</strong>, <strong>Retry</strong>, <strong>Default</strong> (restore factory defaults), or <strong>Cancel</strong> (automatically cancels and restores your previous calibration if left idle).</li>
 </ul>
 <p><em>📝 </em><em>Note:</em><em> </em><em>Touch Lock</em><em> and </em><em>Save Lock</em><em> live in </em><em><a href="#_settings_song_mode">Settings › Play › Stage</a></em><em> (and in the </em><em>Playing Mode</em><em> popup).</em></p>
@@ -2927,7 +2927,7 @@ brief BLE latency.</p>
 <p>Choose what each TRS jack does.</p>
 <p><strong>Mode</strong>:</p>
 <ul>
-<li><strong>MIDI Out</strong>: Send MIDI to other gear. Pick the <strong>Type</strong> that matches
+<li><strong>MIDI Out (Default)</strong>: Send MIDI to other gear. Pick the <strong>Type</strong> that matches
 the device's TRS wiring (if you're unsure, try each type).</li>
 <li><strong>Footswitch</strong>: A wired footswitch pedal.</li>
 <li><strong>Expression</strong>: A standard expression pedal.</li>
@@ -2940,7 +2940,7 @@ or channel-switch jack.</li>
 </ul>
 <p><strong>MIDI Out Type</strong>:</p>
 <ul>
-<li><strong>Type A</strong>: Tip: Signal, Ring: Power (the MIDI standard).</li>
+<li><strong>Type A (Default)</strong>: Tip: Signal, Ring: Power (the MIDI standard).</li>
 <li><strong>Type B</strong>: Ring: Signal, Tip: Power.</li>
 <li><strong>Tip Active</strong>: Tip: Signal, Ring: Floating.</li>
 <li><strong>Ring Active</strong>: Ring: Signal, Tip: Floating.</li>
@@ -2974,9 +2974,9 @@ in <strong>TRS</strong>.</p>
 <ul>
 <li><strong>Calibrate → Start</strong>: Fixes misaligned footswitches (e.g. pressing
 button 2 triggers action 3).</li>
-<li><strong>Debounce</strong>: Raise it (roughly <strong>1–8</strong>) if presses feel glitchy or
-double-fire. Higher filters more, but registers presses slightly
-slower.</li>
+<li><strong>Debounce</strong>: Level <strong>1–10</strong>, <strong>5 (Default)</strong>. Raise it if presses
+feel glitchy or double-fire. Higher filters more, but registers presses
+slightly slower.</li>
 </ul>
 <blockquote>
 <p>Digital footswitches (<strong>1/2/3-button</strong>) have nothing to calibrate.</p>
@@ -2987,13 +2987,14 @@ slower.</li>
 (potentiometer value, hot tip, or hot ring) and sets it up. Sweep the
 pedal fully when prompted.</li>
 <li><strong>Options</strong>:<ul>
-<li><strong>Noise Filter</strong>: Reduces value jitter while the pedal is still.
-Higher values reduce jitter more but can feel less smooth.</li>
-<li><strong>Toe / Heel</strong>: <strong>Normal</strong> or <strong>Reversed</strong> — flips which end of the
-sweep sends the higher value.</li>
-<li><strong>Response Curve</strong>: <strong>Linear</strong> (default), <strong>Log</strong> (simulate a volume
-pedal’s curve on a linear pedal), or <strong>Anti-Log</strong> (flatten a volume
-pedal’s curve so it behaves more linearly).</li>
+<li><strong>Noise Filter</strong>: Level <strong>1–10</strong>, <strong>3 (Default)</strong>. Reduces value
+jitter while the pedal is still. Higher values reduce jitter more
+but can feel less smooth.</li>
+<li><strong>Toe / Heel</strong>: <strong>Normal (Default)</strong> or <strong>Reversed</strong> — flips which
+end of the sweep sends the higher value.</li>
+<li><strong>Response Curve</strong>: <strong>Linear (Default)</strong>, <strong>Log</strong> (simulate a
+volume pedal’s curve on a linear pedal), or <strong>Anti-Log</strong> (flatten a
+volume pedal’s curve so it behaves more linearly).</li>
 </ul>
 </li>
 </ul>
@@ -3008,7 +3009,7 @@ Keystroke</strong>, or <strong>Host</strong> — switching modes asks <strong>Re
 <li><strong>Device</strong> (<em>MIDI to PC / Tablet</em>, USB Type-C port): Connect the M1/M2 as a USB MIDI device to a
 computer, phone, or tablet (these are always USB Hosts), or any other device
 with a USB Host port.</li>
-<li><strong>Device + Keystroke</strong> (<em>MIDI + Keystrokes to PC</em>, USB Type-C port): Combines USB MIDI with a virtual
+<li><strong>Device + Keystroke (Default)</strong> (<em>MIDI + Keystrokes to PC</em>, USB Type-C port): Combines USB MIDI with a virtual
 USB keyboard. Use it with <strong>Keystroke</strong> messages to send keyboard shortcuts to
 DAWs, computers, and iOS/Android devices — such as Ableton Live, Logic Pro, or
 presentation/chart apps. The status header shows <strong>Mode (Connected, KB)</strong> when
@@ -3020,7 +3021,7 @@ connected with a single USB-C cable (bus-powered). Make sure the host port
 can supply enough power (1A or more).</p>
 </blockquote>
 <ul>
-<li><strong>Rename</strong> (<strong>Off</strong> / <strong>On</strong>, Device modes): Tap <strong>Rename</strong> when <strong>Off</strong> to
+<li><strong>Rename</strong> (<strong>Off (Default)</strong> / <strong>On</strong>, Device modes): Tap <strong>Rename</strong> when <strong>Off</strong> to
 type a custom USB device name (the unit restarts). When <strong>On</strong>, tap <strong>Rename</strong>
 again to turn custom naming off and restore the default name. Useful when
 several Graviton M1/M2 units connect through a USB hub.</li>
@@ -3081,10 +3082,10 @@ as long as the other device supports it too. When a Bluetooth MIDI device
 is connected, a light blue <strong>Bluetooth</strong> logo appears in the title bar.</p>
 <ul>
 <li><strong>Mode</strong>: Tap to open the 2×2 <strong>Bluetooth Mode</strong> picker — <strong>Off</strong>,
-<strong>Peripheral</strong>, <strong>Peripheral + Keyboard</strong>, or <strong>Central</strong> (switching modes
+<strong>Peripheral (Default)</strong>, <strong>Peripheral + Keyboard</strong>, or <strong>Central</strong> (switching modes
 asks <strong>Restart to take effect ?</strong>).<ul>
 <li><strong>Off</strong> disables BLE.</li>
-<li><strong>Peripheral</strong> enables Bluetooth LE MIDI peripheral mode.</li>
+<li><strong>Peripheral (Default)</strong> enables Bluetooth LE MIDI peripheral mode.</li>
 <li><strong>Peripheral + Keyboard</strong> adds a wireless Bluetooth HID keyboard
 alongside BLE MIDI so <strong>Keystroke</strong> messages work wirelessly on macOS,
 Windows, iOS, iPadOS, and Android with no USB cable. When a host connects
@@ -3107,7 +3108,7 @@ Central role.</p>
 <li><strong>Advertising:</strong> Whether the Graviton M1/M2 is visible to unpaired
 Bluetooth devices when they scan.<ul>
 <li><strong>Off</strong>: Not visible to other Bluetooth scanners.</li>
-<li><strong>Auto</strong> (default): For connecting to a <strong>single</strong> Central
+<li><strong>Auto (Default)</strong>: For connecting to a <strong>single</strong> Central
 device. Advertising stops after a successful connection and
 resumes if disconnected.</li>
 <li><strong>Always</strong>: For connecting to <strong>multiple</strong> Central devices (up to 3 —
@@ -3117,7 +3118,7 @@ on a crowded stage, you can switch to <strong>Off</strong> after all devices are
 connected to prevent unpaired gear from grabbing an open slot.</li>
 </ul>
 </li>
-<li><strong>Rename</strong> (<strong>Off</strong> / <strong>On</strong>): Tap <strong>Rename</strong> when <strong>Off</strong> to type
+<li><strong>Rename</strong> (<strong>Off (Default)</strong> / <strong>On</strong>): Tap <strong>Rename</strong> when <strong>Off</strong> to type
 a custom advertising name (the unit restarts). When <strong>On</strong>, tap <strong>Rename</strong>
 again to turn custom naming off and restore the default name.</li>
 <li><strong>Paired › Manage:</strong> Lists bonded hosts (iPhone, iPad, Mac, and
@@ -3140,7 +3141,7 @@ Peripheral role).</p>
 <ul>
 <li><strong>Search › Start</strong>: Scan for nearby advertising Bluetooth MIDI
 devices, then tap a name in the scanned list to connect.</li>
-<li><strong>Reconnect</strong> (<strong>On</strong> by default / <strong>Off</strong>): Automatically reconnect
+<li><strong>Reconnect</strong> (<strong>On (Default)</strong> / <strong>Off</strong>): Automatically reconnect
 to paired Bluetooth MIDI peripherals when powered on or back in range.
 Turn <strong>Off</strong> when you prefer to connect manually.</li>
 <li><strong>Paired › Manage:</strong> Lists paired peripherals (up to 3). Tap one
@@ -3251,7 +3252,7 @@ footswitches</strong> together as prompted → <strong>Paired Successfully</stro
 and choose <strong>Rename</strong> to give it a custom name (shown in the <strong>Control</strong>
 bottom selector pill and Pairing list; save a blank name to restore the
 default), or <strong>Unpair</strong> to remove it.</li>
-<li><strong>Channel</strong> (shows current channel, e.g. <strong>Ch 1</strong>): If interference causes wireless dropouts, tap to pick
+<li><strong>Channel</strong> (<strong>Ch 1 (Default)</strong>): If interference causes wireless dropouts, tap to pick
 another channel (<strong>Change Pairing Channel</strong>). <strong>All</strong> paired XY/EC
 Controllers and wireless footswitches must be re-paired after a
 channel change.</li>
@@ -3290,7 +3291,7 @@ Export</strong> are in <a href="#_utilities_backup">Tools › Backup &amp; Impor
 </tbody>
 </table>
 <ul>
-<li><strong>Auto Backup</strong> (<strong>On</strong> by default / <strong>Off</strong>): Automatically saves your current data into a free slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>Update / Rollback</strong> firmware update — without overwriting any other backup. If an <strong>Auto Backup</strong> slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped).</li>
+<li><strong>Auto Backup</strong> (<strong>On (Default)</strong> / <strong>Off</strong>): Automatically saves your current data into a free slot named <strong>Auto Backup</strong> before <strong>Reset Settings</strong>, <strong>Reset All</strong>, or an <strong>Update / Rollback</strong> firmware update — without overwriting any other backup. If an <strong>Auto Backup</strong> slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped).</li>
 <li><strong>Hardware factory reset</strong> (pin hole on the unit): Restores the
 factory firmware and <strong>erases Backups</strong> too. Use it only as a last
 resort — <strong>Reset All</strong> is enough in most cases. See <a href="#_kjru78ytccq5">Graviton
@@ -3311,7 +3312,7 @@ M1</a> / <a href="#_fg8gkhmr94zb">Graviton M2</a>.</li>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-midi-options.png"></p>
 <p>Page 1 of <strong>MIDI</strong> holds global MIDI behavior and pacing options:</p>
 <ul>
-<li><strong>Message Delay:</strong> The short gap (<strong>0–8 ms</strong>, default <strong>2 ms</strong>)
+<li><strong>Message Delay:</strong> The short gap (<strong>0–8 ms</strong>, <strong>2 ms (Default)</strong>)
 between messages whenever Graviton sends a sequence (e.g. a Preset with
 multiple messages). Increase <strong>Message Delay</strong> if a receiving pedal
 misses messages because they arrive too fast.</li>
@@ -3323,22 +3324,22 @@ sending the sequence.</em></p>
 </blockquote>
 <ul>
 <li><strong>PC Offset:</strong> Choose whether Program Change numbers display and are
-entered as <strong>0 - 127</strong> (default) or <strong>1 - 128</strong> across Preset editors,
+entered as <strong>0 - 127 (Default)</strong> or <strong>1 - 128</strong> across Preset editors,
 Step editors, and Action tiles. This changes display and keypad entry
 only — actual MIDI bytes on the wire and saved Presets stay unchanged,
 so you can match pedals that number patches starting at 1.</li>
-<li><strong>Redundant PC:</strong> Choose <strong>Send</strong> (default) to always transmit a
+<li><strong>Redundant PC:</strong> Choose <strong>Send (Default)</strong> to always transmit a
 Program Change, or <strong>Ignore</strong> to skip re-sending the exact same Program
 Change back-to-back on the same MIDI channel (handy for amps or
 multi-effects that cut audio briefly when reloading the current patch).</li>
-<li><strong>Auto-Sync PC:</strong> When <strong>On</strong> (default), sending any regular <strong>PC</strong> on a channel automatically updates that channel's <strong>Counter PC</strong> to match, so your next <strong>Counter PC + / −</strong> steps cleanly from the current patch instead of jumping back to an older counter value. Turn <strong>Off</strong> to keep <strong>Counter PC</strong> completely independent of regular <strong>PC</strong> messages.</li>
+<li><strong>Auto-Sync PC:</strong> <strong>On (Default)</strong> or <strong>Off</strong> — when <strong>On</strong>, sending any regular <strong>PC</strong> on a channel automatically updates that channel's <strong>Counter PC</strong> to match, so your next <strong>Counter PC + / −</strong> steps cleanly from the current patch instead of jumping back to an older counter value. Turn <strong>Off</strong> to keep <strong>Counter PC</strong> completely independent of regular <strong>PC</strong> messages.</li>
 <li><strong>Exp / LFO Rate:</strong> Minimum interval between continuous MIDI updates
-from Expression pedals and LFOs (<strong>8 ms (Fast)</strong>, <strong>15 ms</strong>, <strong>25 ms</strong>,
-or <strong>50 ms (Slow)</strong>; default <strong>8 ms (Fast)</strong>). Raising the interval
+from Expression pedals and LFOs — <strong>8 ms (Fast) (Default)</strong>, <strong>15 ms</strong>,
+<strong>25 ms</strong>, or <strong>50 ms (Slow)</strong>. Raising the interval
 reduces MIDI traffic for older pedals that lag under dense CC streams,
 while still sending exact heel/toe endpoints (<strong>0</strong> and <strong>127</strong>)
 immediately.</li>
-<li><strong>Exp on Switch:</strong> Choose <strong>Send</strong> (default) to immediately send the
+<li><strong>Exp on Switch:</strong> Choose <strong>Send (Default)</strong> to immediately send the
 expression pedal's current position when switching into a Preset with
 its own <strong>Expression</strong> steps or an <strong>Assign Expression</strong> step (matching
 your foot position right away, e.g. for volume or wah), or <strong>On Move</strong>
@@ -3346,7 +3347,7 @@ to stay silent on preset switch and only start sending continuous
 Expression messages (CC, Pitch Bend, Clock, CV, and LFO) once the
 expression pedal is moved (keeping recalled target parameters untouched
 until you move the pedal).</li>
-<li><strong>Same-Port Thru:</strong> By default (<strong>Off</strong>), <strong>Through</strong> never echoes incoming MIDI back out the same USB or Bluetooth port it arrived on. Tap <strong>Same-Port Thru</strong> to enable same-port forwarding independently for <strong>USB -&gt; USB (Host)</strong> (route MIDI between multiple USB devices on a hub in USB Host mode) and <strong>BLE -&gt; BLE</strong> (forward between paired Bluetooth MIDI devices). Keep this <strong>Off</strong> unless your rig specifically needs it, to avoid MIDI loops.</li>
+<li><strong>Same-Port Thru:</strong> <strong>Off (Default)</strong> for both <strong>USB -&gt; USB (Host)</strong> and <strong>BLE -&gt; BLE</strong> — by default, <strong>Through</strong> never echoes incoming MIDI back out the same USB or Bluetooth port it arrived on. Tap <strong>Same-Port Thru</strong> to enable same-port forwarding independently for <strong>USB -&gt; USB (Host)</strong> (route MIDI between multiple USB devices on a hub in USB Host mode) and <strong>BLE -&gt; BLE</strong> (forward between paired Bluetooth MIDI devices). Keep this <strong>Off</strong> unless your rig specifically needs it, to avoid MIDI loops.</li>
 </ul>
 <h4 id="_midi_routing">Port Routing</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-midi-routing.png"></p>
@@ -3375,19 +3376,19 @@ carry MIDI Clock. Columns match <a href="#_channel_filter">Channel Filter</a> an
 one column because they share the same wired output path.</p>
 <p>Each cell is <strong>On</strong> or <strong>Off</strong> for that port and direction:</p>
 <ul>
-<li><strong>Out</strong> (enabled by default): Graviton <strong>sends its own</strong> messages on
+<li><strong>Out</strong> (<strong>On (Default)</strong>): Graviton <strong>sends its own</strong> messages on
 that port (Presets, Actions, Expression, Tracking, etc.). Disable it to
 mute that jack without changing any Presets. Per-Preset <strong>MIDI Out</strong> can
 narrow further while a Preset is active.</li>
-<li><strong>In</strong> (enabled by default): Graviton <strong>accepts</strong> MIDI on that port
+<li><strong>In</strong> (<strong>On (Default)</strong>): Graviton <strong>accepts</strong> MIDI on that port
 (MIDI In Actions, Tracking feedback, SysEx capture, etc.). Incoming MIDI
 must arrive on a port with <strong>In</strong> enabled before anything else can act on
 it — including <strong>Through</strong>. <strong>In</strong> appears only on the <strong>DIN</strong> column
 (5-pin and, on <strong>M2</strong>, 3.5 mm MIDI In), <strong>USB</strong>, and <strong>BLE</strong> — TRS jacks
 used as MIDI Out do not receive MIDI; those columns show <strong>—</strong> instead of an <strong>In</strong> toggle.</li>
-<li><strong>Through</strong> (disabled by default): passes incoming MIDI on to your
+<li><strong>Through</strong> (<strong>Off (Default)</strong>): passes incoming MIDI on to your
 other ports. See <a href="#_midi_routing_through">Through</a> below.</li>
-<li><strong>Clock</strong> (enabled by default): Graviton may <strong>send</strong> MIDI Clock on
+<li><strong>Clock</strong> (<strong>On (Default)</strong>): Graviton may <strong>send</strong> MIDI Clock on
 that port. The BPM comes from the <strong>Clock</strong> screen or a
 Preset's <strong>MIDI Clock</strong> message; <strong>Clock Options → General</strong> decides
 whether clocks keep running when you switch Presets. An external clock is
@@ -3423,8 +3424,8 @@ port, use <a href="#_channel_filter">Channel Filter</a> (below).</li>
 <h4 id="_midi_routing_through_filter">Thru Filter</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-thru-filter.png"></p>
 <p>Page 3 of <strong>MIDI</strong> lets you filter which <em>types</em> of incoming MIDI
-<strong>Through</strong> may forward to each output port. Everything passes by
-default, so existing rigs work unchanged until you block something.</p>
+<strong>Through</strong> may forward to each output port. Every cell is <strong>On (Default)</strong>
+(all message types pass), so existing rigs work unchanged until you block something.</p>
 <p>Each column is an output port (same order as <strong>Port Routing</strong>). The four
 rows are <strong>Clock</strong>, <strong>Start Stop</strong>, <strong>SysEx</strong>, and <strong>Notes CC/PC</strong>. A
 highlighted cell allows that message type through on that port; tap it
@@ -3439,7 +3440,7 @@ Through</a>.</p>
 </blockquote>
 <h4 id="_channel_filter">Channel Filter</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-channel-filter.png"></p>
-<p>Choose which <strong>MIDI channels (1–16)</strong> each port may send (<strong>Out</strong>) and forward (<strong>Thru</strong> — the same as <strong>Through</strong> on <a href="#_midi_routing">Port Routing</a>), using the same port columns as <strong>Port Routing</strong>. <strong>ALL</strong> (top right) allows every channel; <strong>In</strong> is controlled from <strong>Port Routing</strong>.</p>
+<p>Choose which <strong>MIDI channels (1–16)</strong> each port may send (<strong>Out</strong>) and forward (<strong>Thru</strong> — the same as <strong>Through</strong> on <a href="#_midi_routing">Port Routing</a>), using the same port columns as <strong>Port Routing</strong>. All 16 channels are <strong>On / ALL (Default)</strong>; tap <strong>ALL</strong> (top right) to re-enable every channel, and control <strong>In</strong> from <strong>Port Routing</strong>.</p>
 <blockquote>
 <p>Example: your amp on TRS 1 listens on channel 1 and your delay on
 TRS 2 on channel 2. Allow only channel 1 on TRS 1 and only channel 2
@@ -3456,7 +3457,7 @@ programming with editor-wide defaults. Two tabs sit along the left side
 grids:</p>
 <ul>
 <li><strong>Preset Library:</strong><ul>
-<li><strong>Edit (Single Touch)</strong> <em>(default)</em> — tapping a Preset tile opens
+<li><strong>Edit (Single Touch) (Default)</strong> — tapping a Preset tile opens
 it straight in <strong>Preset Editor</strong> (fast when programming).</li>
 <li><strong>Send (Single Touch) / Edit (Double Touch)</strong> — tapping a tile
 sends the Preset; double-tapping opens <strong>Preset Editor</strong> (handy
@@ -3464,13 +3465,13 @@ for auditioning sounds live).</li>
 </ul>
 </li>
 <li><strong>Control Screens:</strong> Same two choices for controller grids (<strong>FS</strong>,
-<strong>XY</strong>, <strong>EC</strong>, <strong>MIDI In</strong>). Default is <strong>Edit (Single Touch)</strong>.</li>
-<li><strong>Playing Song:</strong> Same two choices for Song Preset tiles. Default is
-<strong>Edit (Single Touch)</strong>. Switch to <strong>Send</strong> when you want a single touch
-to play the Preset and a double touch to open the editor.</li>
+<strong>XY</strong>, <strong>EC</strong>, <strong>MIDI In</strong>) — <strong>Edit (Single Touch) (Default)</strong>.</li>
+<li><strong>Playing Song:</strong> Same two choices for Song Preset tiles — <strong>Edit (Single Touch) (Default)</strong>. Switch to <strong>Send</strong>
+when you want a single touch to play the Preset and a double touch to
+open the editor.</li>
 <li><strong>Song/Setlist Library:</strong> Applies to <strong>Song Library</strong>, <strong>Playing
 Setlist</strong>, and <strong>Setlist Library</strong>.<ul>
-<li><strong>Edit (Single Touch)</strong> <em>(default)</em> — a tap opens the Song or
+<li><strong>Edit (Single Touch) (Default)</strong> — a tap opens the Song or
 Setlist.</li>
 <li><strong>Select (Single Touch) / Edit (Double Touch)</strong> — a tap loads
 the Song or Setlist as the active one while you stay on the list; a
@@ -3482,21 +3483,21 @@ double tap opens <strong>Playing Song</strong> or <strong>Playing Setlist</stron
 <p><img class="ui-shot" alt="" src="assets/ui_settings-editor-midi-steps.png"></p>
 <p>Defaults used whenever you edit or add steps in <strong>Preset Editor</strong>:</p>
 <ul>
-<li><strong>Send on Slider Move:</strong> <strong>Off</strong> <em>(default)</em> or <strong>On</strong> — when <strong>On</strong>,
+<li><strong>Send on Slider Move:</strong> <strong>Off (Default)</strong> or <strong>On</strong> — when <strong>On</strong>,
 dragging a value slider in <strong>Preset Editor</strong> (for <strong>CC</strong>, <strong>Counter CC</strong>,
 <strong>PC</strong>, <strong>Note</strong>, <strong>Aftertouch</strong>, <strong>Pitch Bend</strong>, <strong>CV</strong>, <strong>Song Select</strong>,
 or <strong>Catalog</strong> steps) sends live MIDI immediately as you move it, so you
 can dial in levels, gain, or mix by ear without leaving the editor.</li>
-<li><strong>Default MIDI Channel:</strong> <strong>Last Used</strong> <em>(default)</em> or a fixed channel
+<li><strong>Default MIDI Channel:</strong> <strong>Last Used (Default)</strong> or a fixed channel
 (<strong>Ch 1</strong>–<strong>Ch 16</strong>) — sets the starting channel on newly added MIDI
 steps. <strong>Last Used</strong> copies the channel from your previous step so
 multi-message Presets for one pedal take fewer taps.</li>
-<li><strong>Default CC Value:</strong> <strong>0 (Off / Min)</strong> <em>(default)</em>, <strong>64 (Mid)</strong>, or
+<li><strong>Default CC Value:</strong> <strong>0 (Off / Min) (Default)</strong>, <strong>64 (Mid)</strong>, or
 <strong>127 (On / Max)</strong> — sets the initial value whenever you create a new
 <strong>CC</strong> step (handy if most of your CCs turn effects <strong>On</strong> at <code>127</code>).</li>
 <li><strong>Default New Step Type:</strong> Controls what happens when you tap <strong>+</strong> to
 add a step in <strong>Preset Editor</strong>:<ul>
-<li><strong>Ask Every Time</strong> <em>(default)</em> — opens <strong>Select a Type</strong> so you
+<li><strong>Ask Every Time (Default)</strong> — opens <strong>Select a Type</strong> so you
 pick the step type each time.</li>
 <li><strong>CC</strong> / <strong>PC</strong> / <strong>Note On</strong> — skips the picker and inserts that
 step type directly (tap <strong>Type</strong> anytime to change it).</li>
@@ -3511,14 +3512,14 @@ tabs sit along the left side (<strong>Stage</strong>, <strong>Banks</strong>, <s
 <strong>Timing</strong>):</p>
 <h4>Stage</h4>
 <ul>
-<li><strong>Playing Mode:</strong> Switch between <strong>Bank Mode</strong> and <strong>Song Mode</strong> (same
+<li><strong>Playing Mode:</strong> <strong>Bank Mode (Default)</strong> or <strong>Song Mode</strong> (same
 as tapping <strong>BANK MODE</strong> / <strong>SONG MODE</strong> in the title bar).</li>
-<li><strong>Touch Lock:</strong> <strong>Off</strong> <em>(default)</em> or <strong>On</strong> — when <strong>On</strong>, after
+<li><strong>Touch Lock:</strong> <strong>Off (Default)</strong> or <strong>On</strong> — when <strong>On</strong>, after
 <strong>5 seconds</strong> of no touch, the touchscreen locks so a stray tap cannot
 change anything (footswitches, XY/EC, and MIDI In keep working). When
 locked, the top-left <strong>Back (<code>&lt;</code>)</strong> chevron turns <strong>yellow</strong> —
 <strong>double-tap</strong> it to unlock.</li>
-<li><strong>Save Lock:</strong> <strong>Off</strong> <em>(default)</em> or <strong>On</strong> — stage protection for
+<li><strong>Save Lock:</strong> <strong>Off (Default)</strong> or <strong>On</strong> — stage protection for
 your saved rig. While <strong>On</strong>, flash storage is held read-only (a
 <strong>yellow</strong> <strong>Save Lock</strong> indicator shows in the title bar): accidental
 edits or counter drifts during a gig are not written to flash (any
@@ -3529,12 +3530,12 @@ blocked until you turn <strong>Save Lock</strong> back <strong>Off</strong>.</li
 <p>Applies when switching Banks in <strong>Bank Mode</strong>:</p>
 <ul>
 <li><strong>Reset States on Bank Change:</strong> Resets <strong>Toggle</strong> and <strong>Rotation</strong>
-states across the Bank you're entering (<strong>Off</strong> <em>(default)</em>, <strong>To On</strong>,
-<strong>To Off</strong>, <strong>To On+Send</strong>, or <strong>To Off+Send</strong>; <strong>Momentary</strong> Presets
+states across the Bank you're entering — <strong>Off (Default)</strong>, <strong>To On</strong>,
+<strong>To Off</strong>, <strong>To On+Send</strong>, or <strong>To Off+Send</strong> (<strong>Momentary</strong> Presets
 are left alone). See <a href="#_reset_layers">Summary of All Reset Layers</a>.</li>
 <li><strong>Default on Bank Enter:</strong> Automatic Preset recall whenever you switch
 to another Bank:<ul>
-<li><strong>Off</strong> <em>(default)</em> — switching Banks does not send a Preset until
+<li><strong>Off (Default)</strong> — switching Banks does not send a Preset until
 you press a button.</li>
 <li><strong>1st Preset in Bank</strong> — automatically loads slot <strong>1</strong> of the new
 Bank.</li>
@@ -3557,7 +3558,7 @@ Exit</strong> Preset in <strong>Home › Preset Library → Options</strong> —
 <li><strong>Reset States on Song Change:</strong> What happens to Preset <strong>Toggle</strong> and
 <strong>Rotation</strong> states in a Song when you load that Song (<strong>Momentary</strong>
 Presets are left alone):<ul>
-<li><strong>Off</strong> <em>(default)</em>: States stay as they are.</li>
+<li><strong>Off (Default):</strong> States stay as they are.</li>
 <li><strong>To On:</strong> All Toggle Presets reset to <strong>On</strong> and Rotation Presets
 reset to <strong>R1</strong>, silently (next press fires that starting state).</li>
 <li><strong>To Off:</strong> All Toggle Presets reset to <strong>Off</strong> and Rotation Presets
@@ -3569,20 +3570,17 @@ messages right away.</li>
 </ul>
 </li>
 <li><strong>Default on Song Enter:</strong> Automatic Preset recall whenever you load a
-Song — <strong>Off</strong> <em>(default)</em> or <strong>1st Preset in Song</strong> (loads slot 1
+Song — <strong>Off (Default)</strong> or <strong>1st Preset in Song</strong> (loads slot 1
 automatically). Any individual Song can override this in <strong>Songs ›
 Playing Song → Song Options → On Enter</strong> (<strong>Default (Play Setting)</strong>,
 <strong>Off</strong>, <strong>Song Preset</strong>, or <strong>Global Preset</strong>, plus optional <strong>On Exit</strong>).</li>
 <li><strong>At Song Ends:</strong> What happens when you scroll past the end (or
-beginning) of the current Song — <strong>Off</strong> <em>(default)</em>, <strong>Wrap Back</strong>, or
-<strong>Next Song</strong>.</li>
+beginning) of the current Song — <strong>Off</strong>, <strong>Wrap Back</strong>, or <strong>Next Song (Default)</strong>.</li>
 <li><strong>At Setlist Ends:</strong> What happens when you scroll past the end (or
-beginning) of the current Setlist — <strong>Off</strong> <em>(default)</em>, <strong>Wrap Back</strong>,
-or <strong>Next Setlist</strong>.</li>
+beginning) of the current Setlist — <strong>Off</strong>, <strong>Wrap Back</strong>, or <strong>Next Setlist (Default)</strong>.</li>
 <li><strong>Slot Arrange:</strong> How <strong>Playing Song</strong> and <strong>Playing Setlist</strong> handle
 empty slots when you add, insert, or remove entries — <strong>Auto Rearrange
-(No Empty Slots)</strong> <em>(default on new units)</em> or <strong>Free (Keep Empty
-Slots)</strong>.</li>
+(No Empty Slots) (Default on new units)</strong> or <strong>Free (Keep Empty Slots)</strong>.</li>
 </ul>
 <p>Each Song's own <strong>On Enter</strong>, <strong>On Exit</strong>, <strong>Song BPM</strong>, and <strong>Playing
 Song</strong> <strong>Layout</strong> (<strong>Grid</strong>, <strong>List</strong>, or <strong>Stage List</strong>) are set on
@@ -3591,9 +3589,9 @@ Song</strong> <strong>Layout</strong> (<strong>Grid</strong>, <strong>List</stro
 <p><img class="ui-shot" alt="" src="assets/ui_settings-gestures-double.png"></p>
 <ul>
 <li><strong>Double Tap Timing:</strong> The maximum gap between two presses that still
-counts as a <strong>Double Tap</strong> (<strong>150–500 ms</strong>, default <strong>300 ms</strong>).</li>
+counts as a <strong>Double Tap</strong> (<strong>150–500 ms</strong>, <strong>300 ms (Default)</strong>).</li>
 <li><strong>Wait for Double Tap:</strong><ul>
-<li><strong>On (Double skips 1st Tap)</strong> <em>(default)</em> — waits for the
+<li><strong>On (Double skips 1st Tap) (Default)</strong> — waits for the
 double-tap window before firing <strong>1st Tap</strong>, so a <strong>Double Tap</strong>
 runs cleanly without firing <strong>1st Tap</strong> first.</li>
 <li><strong>Off (Double fires 1st Tap too)</strong> — fires <strong>1st Tap</strong> immediately
@@ -3603,10 +3601,9 @@ no 1st Tap still fire immediately without waiting).</li>
 </ul>
 </li>
 <li><strong>Hold Timing:</strong> How long a button must be held to fire its <strong>Hold</strong>
-action (<strong>300–2000 ms</strong>, default <strong>500 ms</strong>).</li>
+action (<strong>300–2000 ms</strong>, <strong>500 ms (Default)</strong>).</li>
 <li><strong>Hold Repeat Timing:</strong> While a button stays held, how often its
-action repeats (<strong>300–2000 ms</strong>, default <strong>1000 ms</strong>, or <strong>Off</strong> for
-no repeat).</li>
+action repeats (<strong>300–2000 ms</strong> or <strong>Off</strong>, <strong>1000 ms (Default)</strong>).</li>
 </ul>
 <h3 id="_settings_colors">Look</h3>
 <p>Control visual styling, live tile labels/badges, and the 16-color
@@ -3615,7 +3612,7 @@ palette across three tabs (<strong>Themes</strong>, <strong>Tiles</strong>, and 
 <p><img class="ui-shot" alt="" src="assets/ui_settings-look-themes.png"></p>
 <ul>
 <li><strong>Theme:</strong><ul>
-<li><strong>Default</strong> <em>(default)</em> — full color palette across tiles, Presets,
+<li><strong>Default</strong> <em>(factory default)</em> — full color palette across tiles, Presets,
 and MIDI channels.</li>
 <li><strong>Monochrome</strong> — clean high-contrast monochrome styling across
 screens and tiles (the <strong>Colors</strong> tab below still displays your real
@@ -3627,7 +3624,7 @@ palette colors so you can edit them anytime).</li>
 <h4>Tiles</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-gestures-hold.png"></p>
 <ul>
-<li><strong>Dynamic Tiles (A/B &amp; Rotation):</strong> <strong>On</strong> <em>(default)</em> or <strong>Off</strong> —
+<li><strong>Dynamic Tiles (A/B &amp; Rotation):</strong> <strong>On (Default)</strong> or <strong>Off</strong> —
 controls how <strong>A/B Toggle</strong> and <strong>Rotation</strong> Presets display on
 <strong>Control</strong> screens, <strong>Preset Library</strong>, and <strong>Playing Song</strong>:<ul>
 <li>When <strong>On</strong>, the tile automatically inherits the <strong>name and color</strong>
@@ -3654,7 +3651,7 @@ on every stomp.</p>
 the on-screen tile briefly flashes the Double Tap label and then snaps
 back to the tap you were on (<strong>1st</strong>, <strong>2nd</strong>, or <strong>3rd</strong>) — visual
 only, without resetting your multi-tap position:<ul>
-<li><strong>Auto (Hide Non-Preset)</strong> <em>(default)</em> — snaps back for any
+<li><strong>Auto (Hide Non-Preset) (Default)</strong> — snaps back for any
 non-preset action (Bank +, Tap Tempo, Clock, Direct MIDI, Relay,
 LFO, etc.), while staying on the Double Tap label when it recalled
 a Preset.</li>
@@ -3664,9 +3661,7 @@ Presets and Per-Preset Tap Markers.</li>
 button again.</li>
 </ul>
 </li>
-<li><strong>Auto-Hide Hold Tile:</strong> Same three choices (<strong>Auto (Hide
-Non-Preset)</strong>, <strong>Always</strong>, <strong>Off</strong>) for what the tile displays after a
-<strong>Hold</strong> action fires.</li>
+<li><strong>Auto-Hide Hold Tile:</strong> Same three choices — <strong>Auto (Hide Non-Preset) (Default)</strong>, <strong>Always</strong>, or <strong>Off</strong> — for what the tile displays after a <strong>Hold</strong> action fires.</li>
 </ul>
 <h4>Colors</h4>
 <p><img class="ui-shot" alt="" src="assets/ui_settings-colors.png"></p>

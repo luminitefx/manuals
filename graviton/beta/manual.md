@@ -1744,8 +1744,8 @@ Graviton's touchscreen stays fully usable while **Remote Control** is running. R
 
 #### Display
 
-- **Brightness:** LCD brightness, from **1** to **10**.
-- **Rotate 180:** Flip the display **180** degrees (upside down).
+- **Brightness:** LCD brightness, from **2** to **10** — **10 (Default)**.
+- **Rotate 180:** **Off (Default)** or **On** — flip the display **180** degrees (upside down).
 - **Calibrate:** Tap **Start** if touch accuracy drifts. Follow the four corner targets (**Top-Left**, **Top-Right**, **Bottom-Right**, **Bottom-Left** — hold each until it turns green), then tap anywhere on **Verify Calibration** to check alignment and choose **Save**, **Retry**, **Default** (restore factory defaults), or **Cancel** (automatically cancels and restores your previous calibration if left idle).
 
 *📝 **Note:** **Touch Lock** and **Save Lock** live in **[Settings › Play › Stage](#_settings_song_mode)** (and in the **Playing Mode** popup).*
@@ -1756,7 +1756,7 @@ Choose what each TRS jack does.
 
 **Mode**:
 
-- **MIDI Out**: Send MIDI to other gear. Pick the **Type** that matches
+- **MIDI Out (Default)**: Send MIDI to other gear. Pick the **Type** that matches
 the device's TRS wiring (if you're unsure, try each type).
 - **Footswitch**: A wired footswitch pedal.
 - **Expression**: A standard expression pedal.
@@ -1769,7 +1769,7 @@ or channel-switch jack.
 
 **MIDI Out Type**:
 
-- **Type A**: Tip: Signal, Ring: Power (the MIDI standard).
+- **Type A (Default)**: Tip: Signal, Ring: Power (the MIDI standard).
 - **Type B**: Ring: Signal, Tip: Power.
 - **Tip Active**: Tip: Signal, Ring: Floating.
 - **Ring Active**: Ring: Signal, Tip: Floating.
@@ -1806,9 +1806,9 @@ in **TRS**.
 
 - **Calibrate → Start**: Fixes misaligned footswitches (e.g. pressing
 button 2 triggers action 3).
-- **Debounce**: Raise it (roughly **1–8**) if presses feel glitchy or
-double-fire. Higher filters more, but registers presses slightly
-slower.
+- **Debounce**: Level **1–10**, **5 (Default)**. Raise it if presses
+feel glitchy or double-fire. Higher filters more, but registers presses
+slightly slower.
 
 > Digital footswitches (**1/2/3-button**) have nothing to calibrate.
 
@@ -1818,13 +1818,14 @@ slower.
 (potentiometer value, hot tip, or hot ring) and sets it up. Sweep the
 pedal fully when prompted.
 - **Options**:
-    - **Noise Filter**: Reduces value jitter while the pedal is still.
-    Higher values reduce jitter more but can feel less smooth.
-    - **Toe / Heel**: **Normal** or **Reversed** — flips which end of the
-    sweep sends the higher value.
-    - **Response Curve**: **Linear** (default), **Log** (simulate a volume
-    pedal’s curve on a linear pedal), or **Anti-Log** (flatten a volume
-    pedal’s curve so it behaves more linearly).
+    - **Noise Filter**: Level **1–10**, **3 (Default)**. Reduces value
+    jitter while the pedal is still. Higher values reduce jitter more
+    but can feel less smooth.
+    - **Toe / Heel**: **Normal (Default)** or **Reversed** — flips which
+    end of the sweep sends the higher value.
+    - **Response Curve**: **Linear (Default)**, **Log** (simulate a
+    volume pedal’s curve on a linear pedal), or **Anti-Log** (flatten a
+    volume pedal’s curve so it behaves more linearly).
 
 #### USB
 
@@ -1836,7 +1837,7 @@ Keystroke**, or **Host** — switching modes asks **Restart to take effect ?**).
 - **Device** (*MIDI to PC / Tablet*, USB Type-C port): Connect the M1/M2 as a USB MIDI device to a
 computer, phone, or tablet (these are always USB Hosts), or any other device
 with a USB Host port.
-- **Device + Keystroke** (*MIDI + Keystrokes to PC*, USB Type-C port): Combines USB MIDI with a virtual
+- **Device + Keystroke (Default)** (*MIDI + Keystrokes to PC*, USB Type-C port): Combines USB MIDI with a virtual
 USB keyboard. Use it with **Keystroke** messages to send keyboard shortcuts to
 DAWs, computers, and iOS/Android devices — such as Ableton Live, Logic Pro, or
 presentation/chart apps. The status header shows **Mode (Connected, KB)** when
@@ -1846,7 +1847,7 @@ connected.
 > connected with a single USB-C cable (bus-powered). Make sure the host port
 > can supply enough power (1A or more).
 
-- **Rename** (**Off** / **On**, Device modes): Tap **Rename** when **Off** to
+- **Rename** (**Off (Default)** / **On**, Device modes): Tap **Rename** when **Off** to
 type a custom USB device name (the unit restarts). When **On**, tap **Rename**
 again to turn custom naming off and restore the default name. Useful when
 several Graviton M1/M2 units connect through a USB hub.
@@ -1903,10 +1904,10 @@ as long as the other device supports it too. When a Bluetooth MIDI device
 is connected, a light blue **Bluetooth** logo appears in the title bar.
 
 - **Mode**: Tap to open the 2×2 **Bluetooth Mode** picker — **Off**,
-**Peripheral**, **Peripheral + Keyboard**, or **Central** (switching modes
+**Peripheral (Default)**, **Peripheral + Keyboard**, or **Central** (switching modes
 asks **Restart to take effect ?**).
     - **Off** disables BLE.
-    - **Peripheral** enables Bluetooth LE MIDI peripheral mode.
+    - **Peripheral (Default)** enables Bluetooth LE MIDI peripheral mode.
     - **Peripheral + Keyboard** adds a wireless Bluetooth HID keyboard
     alongside BLE MIDI so **Keystroke** messages work wirelessly on macOS,
     Windows, iOS, iPadOS, and Android with no USB cable. When a host connects
@@ -1927,7 +1928,7 @@ Central role.
 - **Advertising:** Whether the Graviton M1/M2 is visible to unpaired
 Bluetooth devices when they scan.
     - **Off**: Not visible to other Bluetooth scanners.
-    - **Auto** (default): For connecting to a **single** Central
+    - **Auto (Default)**: For connecting to a **single** Central
     device. Advertising stops after a successful connection and
     resumes if disconnected.
     - **Always**: For connecting to **multiple** Central devices (up to 3 —
@@ -1935,7 +1936,7 @@ Bluetooth devices when they scan.
     you want multiple Central devices to auto-reconnect after a power cycle;
     on a crowded stage, you can switch to **Off** after all devices are
     connected to prevent unpaired gear from grabbing an open slot.
-- **Rename** (**Off** / **On**): Tap **Rename** when **Off** to type
+- **Rename** (**Off (Default)** / **On**): Tap **Rename** when **Off** to type
 a custom advertising name (the unit restarts). When **On**, tap **Rename**
 again to turn custom naming off and restore the default name.
 - **Paired › Manage:** Lists bonded hosts (iPhone, iPad, Mac, and
@@ -1958,7 +1959,7 @@ Peripheral role).
 
 - **Search › Start**: Scan for nearby advertising Bluetooth MIDI
 devices, then tap a name in the scanned list to connect.
-- **Reconnect** (**On** by default / **Off**): Automatically reconnect
+- **Reconnect** (**On (Default)** / **Off**): Automatically reconnect
 to paired Bluetooth MIDI peripherals when powered on or back in range.
 Turn **Off** when you prefer to connect manually.
 - **Paired › Manage:** Lists paired peripherals (up to 3). Tap one
@@ -2065,7 +2066,7 @@ footswitches** together as prompted → **Paired Successfully**.
 and choose **Rename** to give it a custom name (shown in the **Control**
 bottom selector pill and Pairing list; save a blank name to restore the
 default), or **Unpair** to remove it.
-- **Channel** (shows current channel, e.g. **Ch 1**): If interference causes wireless dropouts, tap to pick
+- **Channel** (**Ch 1 (Default)**): If interference causes wireless dropouts, tap to pick
 another channel (**Change Pairing Channel**). **All** paired XY/EC
 Controllers and wireless footswitches must be re-paired after a
 channel change.
@@ -2086,7 +2087,7 @@ Export** are in [Tools › Backup & Import Export](#_utilities_backup).
 | **Settings** | Reset Settings to Default — everything else preserved | Presets, Songs, Setlists, Actions, Backups, and footswitch / expression calibration |
 | **All** | Reset All — Backups will be preserved | **Backups only** — everything else is erased |
 
-- **Auto Backup** (**On** by default / **Off**): Automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **Update / Rollback** firmware update — without overwriting any other backup. If an **Auto Backup** slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped).
+- **Auto Backup** (**On (Default)** / **Off**): Automatically saves your current data into a free slot named **Auto Backup** before **Reset Settings**, **Reset All**, or an **Update / Rollback** firmware update — without overwriting any other backup. If an **Auto Backup** slot already exists, it is updated; otherwise the first empty slot is used (if all 10 slots are full with other backups, the auto backup is skipped).
 - **Hardware factory reset** (pin hole on the unit): Restores the
 factory firmware and **erases Backups** too. Use it only as a last
 resort — **Reset All** is enough in most cases. See [Graviton
@@ -2109,7 +2110,7 @@ Shows unit information and built-in diagnostics at a glance:
 
 Page 1 of **MIDI** holds global MIDI behavior and pacing options:
 
-- **Message Delay:** The short gap (**0–8 ms**, default **2 ms**)
+- **Message Delay:** The short gap (**0–8 ms**, **2 ms (Default)**)
 between messages whenever Graviton sends a sequence (e.g. a Preset with
 multiple messages). Increase **Message Delay** if a receiving pedal
 misses messages because they arrive too fast.
@@ -2119,22 +2120,22 @@ misses messages because they arrive too fast.
 > sending the sequence.*
 
 - **PC Offset:** Choose whether Program Change numbers display and are
-entered as **0 - 127** (default) or **1 - 128** across Preset editors,
+entered as **0 - 127 (Default)** or **1 - 128** across Preset editors,
 Step editors, and Action tiles. This changes display and keypad entry
 only — actual MIDI bytes on the wire and saved Presets stay unchanged,
 so you can match pedals that number patches starting at 1.
-- **Redundant PC:** Choose **Send** (default) to always transmit a
+- **Redundant PC:** Choose **Send (Default)** to always transmit a
 Program Change, or **Ignore** to skip re-sending the exact same Program
 Change back-to-back on the same MIDI channel (handy for amps or
 multi-effects that cut audio briefly when reloading the current patch).
-- **Auto-Sync PC:** When **On** (default), sending any regular **PC** on a channel automatically updates that channel's **Counter PC** to match, so your next **Counter PC + / −** steps cleanly from the current patch instead of jumping back to an older counter value. Turn **Off** to keep **Counter PC** completely independent of regular **PC** messages.
+- **Auto-Sync PC:** **On (Default)** or **Off** — when **On**, sending any regular **PC** on a channel automatically updates that channel's **Counter PC** to match, so your next **Counter PC + / −** steps cleanly from the current patch instead of jumping back to an older counter value. Turn **Off** to keep **Counter PC** completely independent of regular **PC** messages.
 - **Exp / LFO Rate:** Minimum interval between continuous MIDI updates
-from Expression pedals and LFOs (**8 ms (Fast)**, **15 ms**, **25 ms**,
-or **50 ms (Slow)**; default **8 ms (Fast)**). Raising the interval
+from Expression pedals and LFOs — **8 ms (Fast) (Default)**, **15 ms**,
+**25 ms**, or **50 ms (Slow)**. Raising the interval
 reduces MIDI traffic for older pedals that lag under dense CC streams,
 while still sending exact heel/toe endpoints (**0** and **127**)
 immediately.
-- **Exp on Switch:** Choose **Send** (default) to immediately send the
+- **Exp on Switch:** Choose **Send (Default)** to immediately send the
 expression pedal's current position when switching into a Preset with
 its own **Expression** steps or an **Assign Expression** step (matching
 your foot position right away, e.g. for volume or wah), or **On Move**
@@ -2142,7 +2143,7 @@ to stay silent on preset switch and only start sending continuous
 Expression messages (CC, Pitch Bend, Clock, CV, and LFO) once the
 expression pedal is moved (keeping recalled target parameters untouched
 until you move the pedal).
-- **Same-Port Thru:** By default (**Off**), **Through** never echoes incoming MIDI back out the same USB or Bluetooth port it arrived on. Tap **Same-Port Thru** to enable same-port forwarding independently for **USB -> USB (Host)** (route MIDI between multiple USB devices on a hub in USB Host mode) and **BLE -> BLE** (forward between paired Bluetooth MIDI devices). Keep this **Off** unless your rig specifically needs it, to avoid MIDI loops.
+- **Same-Port Thru:** **Off (Default)** for both **USB -> USB (Host)** and **BLE -> BLE** — by default, **Through** never echoes incoming MIDI back out the same USB or Bluetooth port it arrived on. Tap **Same-Port Thru** to enable same-port forwarding independently for **USB -> USB (Host)** (route MIDI between multiple USB devices on a hub in USB Host mode) and **BLE -> BLE** (forward between paired Bluetooth MIDI devices). Keep this **Off** unless your rig specifically needs it, to avoid MIDI loops.
 
 #### Port Routing
 
@@ -2160,19 +2161,19 @@ one column because they share the same wired output path.
 
 Each cell is **On** or **Off** for that port and direction:
 
-- **Out** (enabled by default): Graviton **sends its own** messages on
+- **Out** (**On (Default)**): Graviton **sends its own** messages on
 that port (Presets, Actions, Expression, Tracking, etc.). Disable it to
 mute that jack without changing any Presets. Per-Preset **MIDI Out** can
 narrow further while a Preset is active.
-- **In** (enabled by default): Graviton **accepts** MIDI on that port
+- **In** (**On (Default)**): Graviton **accepts** MIDI on that port
 (MIDI In Actions, Tracking feedback, SysEx capture, etc.). Incoming MIDI
 must arrive on a port with **In** enabled before anything else can act on
 it — including **Through**. **In** appears only on the **DIN** column
 (5-pin and, on **M2**, 3.5 mm MIDI In), **USB**, and **BLE** — TRS jacks
 used as MIDI Out do not receive MIDI; those columns show **—** instead of an **In** toggle.
-- **Through** (disabled by default): passes incoming MIDI on to your
+- **Through** (**Off (Default)**): passes incoming MIDI on to your
 other ports. See [Through](#_midi_routing_through) below.
-- **Clock** (enabled by default): Graviton may **send** MIDI Clock on
+- **Clock** (**On (Default)**): Graviton may **send** MIDI Clock on
 that port. The BPM comes from the **Clock** screen or a
 Preset's **MIDI Clock** message; **Clock Options → General** decides
 whether clocks keep running when you switch Presets. An external clock is
@@ -2209,8 +2210,8 @@ port, use [Channel Filter](#_channel_filter) (below).
 #### Thru Filter
 
 Page 3 of **MIDI** lets you filter which *types* of incoming MIDI
-**Through** may forward to each output port. Everything passes by
-default, so existing rigs work unchanged until you block something.
+**Through** may forward to each output port. Every cell is **On (Default)**
+(all message types pass), so existing rigs work unchanged until you block something.
 
 Each column is an output port (same order as **Port Routing**). The four
 rows are **Clock**, **Start Stop**, **SysEx**, and **Notes CC/PC**. A
@@ -2226,7 +2227,7 @@ to block it.
 
 #### Channel Filter
 
-Choose which **MIDI channels (1–16)** each port may send (**Out**) and forward (**Thru** — the same as **Through** on [Port Routing](#_midi_routing)), using the same port columns as **Port Routing**. **ALL** (top right) allows every channel; **In** is controlled from **Port Routing**.
+Choose which **MIDI channels (1–16)** each port may send (**Out**) and forward (**Thru** — the same as **Through** on [Port Routing](#_midi_routing)), using the same port columns as **Port Routing**. All 16 channels are **On / ALL (Default)**; tap **ALL** (top right) to re-enable every channel, and control **In** from **Port Routing**.
 
 > Example: your amp on TRS 1 listens on channel 1 and your delay on
 > TRS 2 on channel 2. Allow only channel 1 on TRS 1 and only channel 2
@@ -2245,19 +2246,19 @@ Choose what a single tap on the touchscreen does on library and control
 grids:
 
 - **Preset Library:**
-    - **Edit (Single Touch)** *(default)* — tapping a Preset tile opens
+    - **Edit (Single Touch) (Default)** — tapping a Preset tile opens
     it straight in **Preset Editor** (fast when programming).
     - **Send (Single Touch) / Edit (Double Touch)** — tapping a tile
     sends the Preset; double-tapping opens **Preset Editor** (handy
     for auditioning sounds live).
 - **Control Screens:** Same two choices for controller grids (**FS**,
-**XY**, **EC**, **MIDI In**). Default is **Edit (Single Touch)**.
-- **Playing Song:** Same two choices for Song Preset tiles. Default is
-**Edit (Single Touch)**. Switch to **Send** when you want a single touch
-to play the Preset and a double touch to open the editor.
+**XY**, **EC**, **MIDI In**) — **Edit (Single Touch) (Default)**.
+- **Playing Song:** Same two choices for Song Preset tiles — **Edit (Single Touch) (Default)**. Switch to **Send**
+when you want a single touch to play the Preset and a double touch to
+open the editor.
 - **Song/Setlist Library:** Applies to **Song Library**, **Playing
 Setlist**, and **Setlist Library**.
-    - **Edit (Single Touch)** *(default)* — a tap opens the Song or
+    - **Edit (Single Touch) (Default)** — a tap opens the Song or
     Setlist.
     - **Select (Single Touch) / Edit (Double Touch)** — a tap loads
     the Song or Setlist as the active one while you stay on the list; a
@@ -2267,21 +2268,21 @@ Setlist**, and **Setlist Library**.
 
 Defaults used whenever you edit or add steps in **Preset Editor**:
 
-- **Send on Slider Move:** **Off** *(default)* or **On** — when **On**,
+- **Send on Slider Move:** **Off (Default)** or **On** — when **On**,
 dragging a value slider in **Preset Editor** (for **CC**, **Counter CC**,
 **PC**, **Note**, **Aftertouch**, **Pitch Bend**, **CV**, **Song Select**,
 or **Catalog** steps) sends live MIDI immediately as you move it, so you
 can dial in levels, gain, or mix by ear without leaving the editor.
-- **Default MIDI Channel:** **Last Used** *(default)* or a fixed channel
+- **Default MIDI Channel:** **Last Used (Default)** or a fixed channel
 (**Ch 1**–**Ch 16**) — sets the starting channel on newly added MIDI
 steps. **Last Used** copies the channel from your previous step so
 multi-message Presets for one pedal take fewer taps.
-- **Default CC Value:** **0 (Off / Min)** *(default)*, **64 (Mid)**, or
+- **Default CC Value:** **0 (Off / Min) (Default)**, **64 (Mid)**, or
 **127 (On / Max)** — sets the initial value whenever you create a new
 **CC** step (handy if most of your CCs turn effects **On** at `127`).
 - **Default New Step Type:** Controls what happens when you tap **+** to
 add a step in **Preset Editor**:
-    - **Ask Every Time** *(default)* — opens **Select a Type** so you
+    - **Ask Every Time (Default)** — opens **Select a Type** so you
     pick the step type each time.
     - **CC** / **PC** / **Note On** — skips the picker and inserts that
     step type directly (tap **Type** anytime to change it).
@@ -2295,14 +2296,14 @@ tabs sit along the left side (**Stage**, **Banks**, **Songs**, and
 
 #### Stage
 
-- **Playing Mode:** Switch between **Bank Mode** and **Song Mode** (same
+- **Playing Mode:** **Bank Mode (Default)** or **Song Mode** (same
 as tapping **BANK MODE** / **SONG MODE** in the title bar).
-- **Touch Lock:** **Off** *(default)* or **On** — when **On**, after
+- **Touch Lock:** **Off (Default)** or **On** — when **On**, after
 **5 seconds** of no touch, the touchscreen locks so a stray tap cannot
 change anything (footswitches, XY/EC, and MIDI In keep working). When
 locked, the top-left **Back (`<`)** chevron turns **yellow** —
 **double-tap** it to unlock.
-- **Save Lock:** **Off** *(default)* or **On** — stage protection for
+- **Save Lock:** **Off (Default)** or **On** — stage protection for
 your saved rig. While **On**, flash storage is held read-only (a
 **yellow** **Save Lock** indicator shows in the title bar): accidental
 edits or counter drifts during a gig are not written to flash (any
@@ -2314,12 +2315,12 @@ blocked until you turn **Save Lock** back **Off**.
 Applies when switching Banks in **Bank Mode**:
 
 - **Reset States on Bank Change:** Resets **Toggle** and **Rotation**
-states across the Bank you're entering (**Off** *(default)*, **To On**,
-**To Off**, **To On+Send**, or **To Off+Send**; **Momentary** Presets
+states across the Bank you're entering — **Off (Default)**, **To On**,
+**To Off**, **To On+Send**, or **To Off+Send** (**Momentary** Presets
 are left alone). See [Summary of All Reset Layers](#_reset_layers).
 - **Default on Bank Enter:** Automatic Preset recall whenever you switch
 to another Bank:
-    - **Off** *(default)* — switching Banks does not send a Preset until
+    - **Off (Default)** — switching Banks does not send a Preset until
     you press a button.
     - **1st Preset in Bank** — automatically loads slot **1** of the new
     Bank.
@@ -2339,7 +2340,7 @@ Applies in **Song Mode**:
 - **Reset States on Song Change:** What happens to Preset **Toggle** and
 **Rotation** states in a Song when you load that Song (**Momentary**
 Presets are left alone):
-    - **Off** *(default)*: States stay as they are.
+    - **Off (Default):** States stay as they are.
     - **To On:** All Toggle Presets reset to **On** and Rotation Presets
     reset to **R1**, silently (next press fires that starting state).
     - **To Off:** All Toggle Presets reset to **Off** and Rotation Presets
@@ -2349,20 +2350,17 @@ Presets are left alone):
     - **To Off+Send:** Resets and sends each Preset's **Off** (or **R1**)
     messages right away.
 - **Default on Song Enter:** Automatic Preset recall whenever you load a
-Song — **Off** *(default)* or **1st Preset in Song** (loads slot 1
+Song — **Off (Default)** or **1st Preset in Song** (loads slot 1
 automatically). Any individual Song can override this in **Songs ›
 Playing Song → Song Options → On Enter** (**Default (Play Setting)**,
 **Off**, **Song Preset**, or **Global Preset**, plus optional **On Exit**).
 - **At Song Ends:** What happens when you scroll past the end (or
-beginning) of the current Song — **Off** *(default)*, **Wrap Back**, or
-**Next Song**.
+beginning) of the current Song — **Off**, **Wrap Back**, or **Next Song (Default)**.
 - **At Setlist Ends:** What happens when you scroll past the end (or
-beginning) of the current Setlist — **Off** *(default)*, **Wrap Back**,
-or **Next Setlist**.
+beginning) of the current Setlist — **Off**, **Wrap Back**, or **Next Setlist (Default)**.
 - **Slot Arrange:** How **Playing Song** and **Playing Setlist** handle
 empty slots when you add, insert, or remove entries — **Auto Rearrange
-(No Empty Slots)** *(default on new units)* or **Free (Keep Empty
-Slots)**.
+(No Empty Slots) (Default on new units)** or **Free (Keep Empty Slots)**.
 
 Each Song's own **On Enter**, **On Exit**, **Song BPM**, and **Playing
 Song** **Layout** (**Grid**, **List**, or **Stage List**) are set on
@@ -2371,9 +2369,9 @@ Song** **Layout** (**Grid**, **List**, or **Stage List**) are set on
 #### Timing
 
 - **Double Tap Timing:** The maximum gap between two presses that still
-counts as a **Double Tap** (**150–500 ms**, default **300 ms**).
+counts as a **Double Tap** (**150–500 ms**, **300 ms (Default)**).
 - **Wait for Double Tap:**
-    - **On (Double skips 1st Tap)** *(default)* — waits for the
+    - **On (Double skips 1st Tap) (Default)** — waits for the
     double-tap window before firing **1st Tap**, so a **Double Tap**
     runs cleanly without firing **1st Tap** first.
     - **Off (Double fires 1st Tap too)** — fires **1st Tap** immediately
@@ -2381,10 +2379,9 @@ counts as a **Double Tap** (**150–500 ms**, default **300 ms**).
     **Double Tap** (buttons that have *only* a **Double Tap** action and
     no 1st Tap still fire immediately without waiting).
 - **Hold Timing:** How long a button must be held to fire its **Hold**
-action (**300–2000 ms**, default **500 ms**).
+action (**300–2000 ms**, **500 ms (Default)**).
 - **Hold Repeat Timing:** While a button stays held, how often its
-action repeats (**300–2000 ms**, default **1000 ms**, or **Off** for
-no repeat).
+action repeats (**300–2000 ms** or **Off**, **1000 ms (Default)**).
 
 ### Look
 
@@ -2394,7 +2391,7 @@ palette across three tabs (**Themes**, **Tiles**, and **Colors**):
 #### Themes
 
 - **Theme:**
-    - **Default** *(default)* — full color palette across tiles, Presets,
+    - **Default** *(factory default)* — full color palette across tiles, Presets,
     and MIDI channels.
     - **Monochrome** — clean high-contrast monochrome styling across
     screens and tiles (the **Colors** tab below still displays your real
@@ -2403,7 +2400,7 @@ palette across three tabs (**Themes**, **Tiles**, and **Colors**):
 
 #### Tiles
 
-- **Dynamic Tiles (A/B & Rotation):** **On** *(default)* or **Off** —
+- **Dynamic Tiles (A/B & Rotation):** **On (Default)** or **Off** —
 controls how **A/B Toggle** and **Rotation** Presets display on
 **Control** screens, **Preset Library**, and **Playing Song**:
     - When **On**, the tile automatically inherits the **name and color**
@@ -2426,7 +2423,7 @@ controls how **A/B Toggle** and **Rotation** Presets display on
 the on-screen tile briefly flashes the Double Tap label and then snaps
 back to the tap you were on (**1st**, **2nd**, or **3rd**) — visual
 only, without resetting your multi-tap position:
-    - **Auto (Hide Non-Preset)** *(default)* — snaps back for any
+    - **Auto (Hide Non-Preset) (Default)** — snaps back for any
     non-preset action (Bank +, Tap Tempo, Clock, Direct MIDI, Relay,
     LFO, etc.), while staying on the Double Tap label when it recalled
     a Preset.
@@ -2434,9 +2431,7 @@ only, without resetting your multi-tap position:
     Presets and Per-Preset Tap Markers.
     - **Off** — stays on the **Double Tap** label until you press the
     button again.
-- **Auto-Hide Hold Tile:** Same three choices (**Auto (Hide
-Non-Preset)**, **Always**, **Off**) for what the tile displays after a
-**Hold** action fires.
+- **Auto-Hide Hold Tile:** Same three choices — **Auto (Hide Non-Preset) (Default)**, **Always**, or **Off** — for what the tile displays after a **Hold** action fires.
 
 #### Colors
 
